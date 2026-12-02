@@ -25,7 +25,7 @@ export function SkillCard({ skill, lang, reasons }: { skill: Skill; lang: Lang; 
         </div>
         <div className="tile-hover">
           <div className="cmd">
-            <code>{installCommand(skill)}</code>
+            <code translate="no">{installCommand(skill)}</code>
             <CopyButton text={installCommand(skill)} label={t.copy} done={t.copied} />
           </div>
         </div>
@@ -49,7 +49,7 @@ export function SkillCard({ skill, lang, reasons }: { skill: Skill; lang: Lang; 
         <span className="owner">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={avatarUrl(owner, 40)} alt="" width={20} height={20} loading="lazy" />
-          <span>{owner}</span>
+          <span translate="no">{owner}</span>
         </span>
         <span className="stats">
           {skill.installs > 0 && (

@@ -169,7 +169,7 @@ export function AuthButton({ lang }: { lang: Lang }) {
                     if (!error) setSent(true);
                   }}
                 >
-                  <input type="email" required placeholder="test@example.com" value={email} onChange={(e) => setEmail(e.target.value)} aria-label="Email" />
+                  <input type="email" name="email" autoComplete="email" spellCheck={false} required placeholder="test@example.com…" value={email} onChange={(e) => setEmail(e.target.value)} aria-label="Email" />
                   <button type="submit" className="btn-outline btn-sm">
                     {c.devSend}
                   </button>

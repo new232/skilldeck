@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import { bt, type RequestRow } from "@/lib/board";
 import { topicName, type Lang } from "@/lib/i18n";
 import { supabase, timeAgo } from "@/lib/supabase";
@@ -15,8 +16,21 @@ export function RequestList({ lang }: { lang: Lang }) {
   const [rows, setRows] = useState<RequestRow[] | null>(null);
   const [counts, setCounts] = useState<{ open: number; solved: number } | null>(null);
   const [failed, setFailed] = useState(false);
-  const [filter, setFilter] = useState<Filter>("all");
-  const [sort, setSort] = useState<Sort>("new");
+  // 필터·정렬은 주소(?status=&sort=)에 담아서 새로고침·공유해도 그대로예요
+  const router = useRouter();
+  const params = useSearchParams();
+  const pStatus = params.get("status");
+  const filter: Filter = pStatus === "open" || pStatus === "solved" ? pStatus : "all";
+  const sort: Sort = params.get("sort") === "metoo" ? "metoo" : "new";
+  const setParam = (k: string, v: string, def: string) => {
+    const sp = new URLSearchParams(params.toString());
+    if (v === def) sp.delete(k);
+    else sp.set(k, v);
+    const qs = sp.toString();
+    router.replace(qs ? `?${qs}` : "?", { scroll: false });
+  };
+  const setFilter = (f: Filter) => setParam("status", f, "all");
+  const setSort = (s: Sort) => setParam("sort", s, "new");
 
   useEffect(() => {
     if (!sb) return;

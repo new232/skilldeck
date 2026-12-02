@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Bricolage_Grotesque, Do_Hyeon, IBM_Plex_Mono, IBM_Plex_Sans_KR } from "next/font/google";
@@ -14,6 +14,13 @@ const plexKr = IBM_Plex_Sans_KR({ weight: ["400", "500", "700"], subsets: ["lati
 const bricolage = Bricolage_Grotesque({ weight: ["500", "700", "800"], subsets: ["latin"], variable: "--font-bricolage", display: "swap" });
 const doHyeon = Do_Hyeon({ weight: "400", subsets: ["latin"], variable: "--font-dohyeon", display: "swap", preload: false });
 const plexMono = IBM_Plex_Mono({ weight: ["400", "500"], subsets: ["latin"], variable: "--font-plex-mono", display: "swap" });
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#eff0f5" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1018" },
+  ],
+};
 
 export function generateStaticParams() {
   return LANGS.map((lang) => ({ lang }));
@@ -41,6 +48,9 @@ export default async function LangLayout({ children, params }: { children: React
   return (
     <html lang={lang} className={`${plexKr.variable} ${bricolage.variable} ${doHyeon.variable} ${plexMono.variable}`}>
       <body>
+        <a href="#main" className="skip-link">
+          {lang === "ko" ? "본문으로 건너뛰기" : "Skip to content"}
+        </a>
         <header className="site-header">
           <div className="wrap-wide header-inner">
             <Link href={`/${lang}/`} className="logo">
@@ -66,7 +76,9 @@ export default async function LangLayout({ children, params }: { children: React
             </div>
           </div>
         </header>
-        <main>{children}</main>
+        <main id="main" tabIndex={-1}>
+          {children}
+        </main>
         <footer className="site-footer">
           <div className="wrap-wide footer-inner">
             <div className="footer-brand">

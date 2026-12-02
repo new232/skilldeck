@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { RequestList } from "@/components/board/RequestList";
 import { bt } from "@/lib/board";
 import { isLang, type Lang } from "@/lib/i18n";
@@ -26,7 +27,9 @@ export default async function RequestsPage({ params }: { params: Promise<{ lang:
             {t.newRequest}
           </Link>
         </div>
-        <RequestList lang={lang} />
+        <Suspense fallback={<p className="board-note">{t.loading}</p>}>
+          <RequestList lang={lang} />
+        </Suspense>
       </div>
     </div>
   );

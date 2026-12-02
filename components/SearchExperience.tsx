@@ -20,7 +20,15 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
   const urlTopic = params.get("topic") ?? "";
 
   const [draft, setDraft] = useState(urlQ);
-  const [sort, setSort] = useState<Sort>("relevance");
+  const pSort = params.get("sort");
+  const sort: Sort = pSort === "installs" || pSort === "stars" ? pSort : "relevance";
+  const setSort = (s: Sort) => {
+    const sp = new URLSearchParams(params.toString());
+    if (s === "relevance") sp.delete("sort");
+    else sp.set("sort", s);
+    const qs = sp.toString();
+    router.replace(qs ? `?${qs}` : "?", { scroll: false });
+  };
   const [limit, setLimit] = useState(PAGE);
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
@@ -172,7 +180,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
       </div>
 
       <section className="wrap-wide gallery" ref={resultsRef}>
-        <div className="results-head">
+        <div className="results-head" aria-live="polite">
           <h2>
             {title}
             <span className="n">{t.results(shown.length)}</span>

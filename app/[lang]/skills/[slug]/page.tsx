@@ -51,7 +51,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={avatarUrl(owner, 64)} alt="" width={32} height={32} />
                 <div>
-                  <span className="mono">{s.source}</span>
+                  <span className="mono" translate="no">{s.source}</span>
                   <span className="sub mono">{s.skillId}</span>
                 </div>
               </div>
@@ -103,7 +103,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
                 ))}
               </ol>
               <div className="cmd cmd-lg">
-                <code>{cmd}</code>
+                <code translate="no">{cmd}</code>
                 <CopyButton text={cmd} label={t.copy} done={t.copied} />
               </div>
 

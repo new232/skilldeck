@@ -161,7 +161,7 @@ export function RequestView({ lang }: { lang: Lang }) {
                   <span className="muted small">{timeAgo(a.created_at, lang)}</span>
                 </div>
                 {skill && <SkillLink skill={skill} lang={lang} />}
-                {a.kind === "existing" && !skill && a.skill_id && <code className="small">{a.skill_id}</code>}
+                {a.kind === "existing" && !skill && a.skill_id && <code className="small" translate="no">{a.skill_id}</code>}
                 {a.repo_url && (
                   <a href={a.repo_url} target="_blank" rel="noopener noreferrer nofollow ugc" className="text-link small">
                     {a.repo_url.replace("https://github.com/", "github.com/")}
@@ -245,6 +245,15 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
       onSubmit={async (e) => {
         e.preventDefault();
         setError("");
+        if (!canSend) {
+          setError(
+            kind === "existing"
+              ? lang === "ko" ? "알려줄 스킬을 목록에서 골라 주세요." : "Pick a skill from the list."
+              : lang === "ko" ? "댓글 내용을 2자 이상 적어 주세요." : "Write at least 2 characters."
+          );
+          document.getElementById(kind === "existing" ? "skill-q" : "answer-body")?.focus();
+          return;
+        }
         if (repo && !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(repo.trim())) {
           setError(lang === "ko" ? "GitHub 저장소 주소는 https://github.com/아이디/저장소 형식이어야 해요." : "Use a GitHub address like https://github.com/you/repo.");
           return;
@@ -289,7 +298,7 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
               <label className="sr-only" htmlFor="skill-q">
                 {t.pickSkill}
               </label>
-              <input id="skill-q" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.pickSkillPh} />
+              <input id="skill-q" name="skill-search" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.pickSkillPh} />
               <ul className="pick-list">
                 {candidates.map(({ skill }) => (
                   <li key={skill.id}>
@@ -310,13 +319,13 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
       {kind === "build" && (
         <label className="field">
           <span>{t.repoLabel}</span>
-          <input id="repo-url" value={repo} onChange={(e) => setRepo(e.target.value)} placeholder={t.repoPh} inputMode="url" />
+          <input id="repo-url" name="repo-url" type="url" autoComplete="off" spellCheck={false} value={repo} onChange={(e) => setRepo(e.target.value)} placeholder={t.repoPh} />
         </label>
       )}
 
       <label className="field">
         <span className="sr-only">{kind === "comment" ? t.kindComment : t.notePh}</span>
-        <textarea id="answer-body" rows={3} maxLength={2000} value={body} onChange={(e) => setBody(e.target.value)} placeholder={kind === "comment" ? t.commentPh : t.notePh} />
+        <textarea id="answer-body" name="answer" autoComplete="off" rows={3} maxLength={2000} value={body} onChange={(e) => setBody(e.target.value)} placeholder={kind === "comment" ? t.commentPh : t.notePh} />
       </label>
 
       {error && (
@@ -325,7 +334,7 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
         </p>
       )}
       <div className="form-actions">
-        <button type="submit" className="btn" disabled={busy || !canSend}>
+        <button type="submit" className="btn" disabled={busy}>
           {t.send}
         </button>
       </div>
@@ -356,7 +365,7 @@ function ReportButton({ lang, type, targetId }: { lang: Lang; type: "request" | 
         else setDone(true);
       }}
     >
-      <input required minLength={2} maxLength={500} value={reason} onChange={(e) => setReason(e.target.value)} placeholder={t.reportPh} aria-label={t.report} />
+      <input name="reason" autoComplete="off" required minLength={2} maxLength={500} value={reason} onChange={(e) => setReason(e.target.value)} placeholder={t.reportPh} aria-label={t.report} />
       <button type="submit" className="btn-outline btn-sm">
         {t.reportSend}
       </button>

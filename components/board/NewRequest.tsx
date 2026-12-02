@@ -53,11 +53,11 @@ export function NewRequest({ lang }: { lang: Lang }) {
       >
         <label className="field">
           <span>{t.titleLabel}</span>
-          <input id="req-title" required minLength={5} maxLength={120} value={title} onChange={(e) => setTitle(e.target.value)} placeholder={t.titlePh} />
+          <input id="req-title" name="title" autoComplete="off" required minLength={5} maxLength={120} value={title} onChange={(e) => setTitle(e.target.value)} placeholder={t.titlePh} />
         </label>
         <label className="field">
           <span>{t.bodyLabel}</span>
-          <textarea id="req-body" rows={5} maxLength={4000} value={body} onChange={(e) => setBody(e.target.value)} placeholder={t.bodyPh} />
+          <textarea id="req-body" name="body" autoComplete="off" rows={5} maxLength={4000} value={body} onChange={(e) => setBody(e.target.value)} placeholder={t.bodyPh} />
         </label>
         <fieldset className="field">
           <legend>{t.topicsLabel}</legend>
@@ -94,7 +94,7 @@ export function NewRequest({ lang }: { lang: Lang }) {
 
         <div className="form-actions">
           {me ? (
-            <button type="submit" className="btn" disabled={busy || title.trim().length < 5}>
+            <button type="submit" className="btn" disabled={busy}>
               {busy ? t.posting : t.post}
             </button>
           ) : me === null ? (

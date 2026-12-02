@@ -128,6 +128,17 @@ ANTHROPIC_API_KEY=... GITHUB_TOKEN=$(gh auth token) python3 scripts/refresh_cata
 
 자동 패턴 검사라서 놓치거나 잘못 표시할 수 있어요. 사이트 이용약관에 이 한계를 적어 두었어요.
 
+## 테스트
+
+실제 브라우저로 사이트 전체를 눌러 보는 테스트예요 (Anthropic `webapp-testing` 스킬 방식). 페이지 열림, 검색과 형태소 분석, 필터·정렬 주소 유지, 복사, 언어 전환, 키보드 접근, 게시판, 휴대폰 화면 넘침까지 32가지를 확인해요.
+
+```bash
+pip install playwright==1.49.1 && python -m playwright install chromium
+python tests/e2e_site.py http://localhost:3000
+```
+
+UI 점검은 Vercel `web-design-guidelines` 스킬 규칙(접근성, 포커스, 폼, 애니메이션, 다크 모드 등)으로 했어요.
+
 ## 검색 방식
 
 `lib/korean.ts`의 가벼운 한국어 형태소 분석기가 조사와 어미를 떼서 줄기를 남기고(“요약해주는” → “요약”), 두 글자 조각으로 붙여 쓴 말도 이어요. `lib/search.ts`는 줄기 일치(희귀한 말일수록 높은 점수, BM25 방식), 주제 사전, 모델 이름을 합쳐 순위를 매겨요.

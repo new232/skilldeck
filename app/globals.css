@@ -601,6 +601,8 @@ select {
   opacity: 0.7;
 }
 .sort-select select {
+  color: var(--ink);
+  background-color: var(--card);
   appearance: none;
   border: 1.5px solid var(--ink);
   border-radius: 999px;
@@ -2277,5 +2279,41 @@ dialog.signin::backdrop {
 @media (min-width: 481px) {
   .lang-short {
     display: none;
+  }
+}
+
+/* ---------- 웹 인터페이스 지침 반영 ---------- */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: calc(12px + env(safe-area-inset-top, 0px));
+}
+main:focus {
+  outline: none;
+}
+button,
+a,
+select,
+.pill,
+.chip {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+dialog.signin {
+  overscroll-behavior: contain;
+}
+@media (pointer: fine) {
+  html {
+    overscroll-behavior-y: none;
   }
 }
