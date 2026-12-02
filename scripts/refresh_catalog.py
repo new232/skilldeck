@@ -61,13 +61,17 @@ QUERIES: dict[str, list[str]] = {
     "데이터": ["data analysis", "sql"],
     "영상": ["video", "remotion"],
     "이미지": ["image generation"],
+    "변환": ["markitdown", "to markdown", "pdf to markdown", "convert", "transcript", "speech to text", "hwp"],
+    "에이전트연결": ["codex", "second opinion", "handoff", "subagent", "parallel agents", "orchestration", "multi agent"],
+    "기억": ["memory", "remember", "claude.md"],
 }
-GITHUB_REPO_QUERIES = ["topic:agent-skills", "topic:claude-skills", "topic:claude-code-skills", "topic:skills-sh", "SKILL.md agent skills in:readme"]
-TOPICS = ["토큰절약", "게임", "이펙트", "애니메이션", "3D", "문서", "웹", "디자인", "테스트", "디버깅", "개발", "글쓰기", "마케팅", "연동", "입문", "스킬제작", "데이터", "영상", "이미지", "브라우저", "기획", "앱", "오픈모델"]
+GITHUB_REPO_QUERIES = ["topic:agent-skills", "topic:claude-skills", "topic:claude-code-skills", "topic:skills-sh", "SKILL.md agent skills in:readme", "codex claude skill second opinion", "multi-agent skills claude codex"]
+TOPICS = ["토큰절약", "게임", "이펙트", "애니메이션", "3D", "문서", "변환", "에이전트연결", "기억", "웹", "디자인", "테스트", "디버깅", "개발", "글쓰기", "마케팅", "연동", "입문", "스킬제작", "데이터", "영상", "이미지", "브라우저", "기획", "앱", "오픈모델"]
 OFFICIAL = {
     "anthropics/skills", "vercel-labs/skills", "vercel-labs/agent-skills", "remotion-dev/skills", "supabase/agent-skills",
     "microsoft/playwright-cli", "microsoft/azure-skills", "prisma/skills", "firebase/agent-skills", "shadcn-ui/ui",
     "obsidianmd/obsidian-skills", "nousresearch/hermes-agent", "google-gemini/gemini-skills", "cloudflare/skills",
+    "firecrawl/anydoc", "firecrawl/firecrawl-workflows", "elevenlabs/skills", "anthropics/claude-plugins-official", "github/awesome-copilot",
 }
 SCRIPT_EXT = (".sh", ".bash", ".py", ".js", ".mjs", ".cjs", ".ts", ".ps1", ".rb")
 
@@ -123,7 +127,14 @@ def gh_file(source: str, path: str) -> str | None:
 def skill_files(source: str, skill_id: str) -> tuple[str | None, list[str]]:
     """SKILL.md 경로와, 같은 폴더 아래의 스크립트 파일 경로들."""
     tree = repo_tree(source)
-    cands = [t["path"] for t in tree if t["path"].lower().endswith(f"/{skill_id.lower()}/skill.md") or (t["path"].lower() == "skill.md" and source.split("/")[1].lower() == skill_id.lower())]
+    sid = skill_id.lower()
+    cands = [
+        t["path"]
+        for t in tree
+        if t["path"].lower().endswith(f"/{sid}/skill.md")  # skills/<id>/SKILL.md
+        or t["path"].lower() == f"{sid}/skill.md"  # 저장소 맨 위의 <id>/SKILL.md
+        or (t["path"].lower() == "skill.md" and source.split("/")[1].lower() == sid)  # 저장소 자체가 스킬
+    ]
     if not cands:
         return None, []
     md = sorted(cands, key=len)[0]

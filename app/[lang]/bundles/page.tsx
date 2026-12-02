@@ -25,7 +25,7 @@ export default async function BundlesPage({ params }: { params: Promise<{ lang: 
               <Link key={b.slug} href={`/${lang}/bundles/${b.slug}/`} className="bundle-card">
                 <div className="collage" aria-hidden="true">
                   {list.slice(0, 3).map((s) => (
-                    <SkillCover key={s.id} skill={s} />
+                    <SkillCover key={s.id} skill={s} bare />
                   ))}
                 </div>
                 <div className="bundle-text">

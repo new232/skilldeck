@@ -21,7 +21,7 @@ const copy = {
     colWhere: "출처",
     howTitle: "어떻게 고르나요",
     how: [
-      "주제 15개(토큰 절약, 게임, 이펙트, 3D, 문서, 웹, 디자인, 테스트, 코딩, 글쓰기, 연동, 입문, 오픈 모델, 데이터, 영상·이미지)마다 검색어 2~6개로 skills.sh를 검색해요.",
+      "주제 20개(토큰 절약, 게임, 이펙트, 3D, 문서, 파일 변환, 웹, 디자인, 테스트, 코딩, 글쓰기, 마케팅, 연동, 입문, 오픈 모델, 데이터, 영상, 이미지, 에이전트 연결, 기억·인수인계)마다 검색어 2~7개로 skills.sh를 검색하고, GitHub에서 별이 많은 스킬 저장소도 함께 찾아요.",
       "이름이 같은 스킬은 설치 수가 가장 많은 하나만 남겨요. 남의 저장소에 그대로 복사한 스킬이 많아서예요.",
       "주제마다 설치 수 상위 11개를 골라요. 그래서 설치 수가 적은 분야(예: 게임)도 빠지지 않아요.",
       "설명을 확인할 수 없거나, 은퇴했거나, 입문자에게 너무 특수한 스킬(클라우드 관리 도구, 연구용 등)은 빼요.",
@@ -47,7 +47,7 @@ const copy = {
     colWhere: "Source",
     howTitle: "How we choose",
     how: [
-      "For 15 topics (saving tokens, games, effects, 3D, documents, web, design, testing, coding, writing, integrations, beginners, open models, data, video and images) we search skills.sh with 2–6 queries each.",
+      "For 20 topics (saving tokens, games, effects, 3D, documents, file conversion, web, design, testing, coding, writing, marketing, integrations, beginners, open models, data, video, images, agent teamwork, memory and handoff) we search skills.sh with 2–7 queries each, and also look for well-starred skill repositories on GitHub.",
       "Skills with the same name are merged, keeping the most installed one, because many are straight copies in other repositories.",
       "We keep the 11 most installed per topic, so smaller areas such as games still make the list.",
       "We drop skills whose description can't be checked, retired skills, and ones too specialized for beginners (cloud admin tools, research tooling).",

@@ -18,6 +18,9 @@ export const TOPICS: Record<string, { ko: string; en: string }> = {
   게임: { ko: "게임", en: "Games" },
   "3D": { ko: "3D", en: "3D" },
   문서: { ko: "문서", en: "Documents" },
+  변환: { ko: "변환", en: "Conversion" },
+  에이전트연결: { ko: "에이전트 연결", en: "Agent teamwork" },
+  기억: { ko: "기억·인수인계", en: "Memory & handoff" },
   글쓰기: { ko: "글쓰기", en: "Writing" },
   마케팅: { ko: "마케팅", en: "Marketing" },
   기획: { ko: "기획", en: "Planning" },
@@ -38,8 +41,8 @@ export function topicName(tag: string, lang: Lang): string {
 
 export const dict = {
   ko: {
-    siteName: "스킬 찾기",
-    tagline: "AI 에이전트 스킬, 쉬운 말로 찾기",
+    siteName: "스킬덱",
+    tagline: "AI 에이전트에게 줄 스킬 카드, 쉬운 말로 찾기",
     navBundles: "꾸러미",
     navAbout: "선정 기준",
     navAll: "전체 스킬",
@@ -119,8 +122,8 @@ export const dict = {
     footerNote: "이 사이트는 skills.sh와 GitHub의 공개 정보를 모아 쉬운 말로 다시 정리해요. 스킬 자체는 각 제작자의 것이에요.",
   },
   en: {
-    siteName: "Skill Finder",
-    tagline: "Find AI agent skills in plain words",
+    siteName: "SkillDeck",
+    tagline: "Find skill cards for your AI agent, in plain words",
     navBundles: "Bundles",
     navAbout: "How we pick",
     navAll: "All skills",

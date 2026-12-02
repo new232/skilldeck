@@ -1,36 +1,53 @@
+import type { CSSProperties } from "react";
 import type { Skill } from "@/lib/catalog";
+import { TopicArt } from "./TopicArt";
 
 /**
- * 스킬마다 이미지가 없어서, 주제 색 + 기하 패턴 + 스킬 이름으로 표지를 만들어요.
- * 같은 스킬은 항상 같은 표지가 나와요 (id 해시 기반).
+ * 스킬 카드 표지: 주제 색 바탕 + 주제 그림(오른쪽 위) + 스킬 이름(왼쪽 아래).
+ * 그림만 봐도 "영상 스킬", "문서 스킬"을 알 수 있게 했어요.
+ * 색은 CSS 변수로 넘겨서 다크 모드에서는 어두운 표지로 바뀌어요 (globals.css의 .cover).
+ * 표지는 장식이라 화면 낭독기에는 숨기고, 카드 제목이 내용을 전해요.
  */
-const PALETTE: Record<string, [string, string, string]> = {
-  // [바탕, 패턴, 글자]
-  토큰절약: ["#dff3e6", "#2e9e5b", "#0d3b22"],
-  게임: ["#ffe9da", "#ff6b2c", "#4a1a04"],
-  이펙트: ["#fff3c4", "#f2a900", "#3d2b00"],
-  애니메이션: ["#efe4ff", "#8b5cf6", "#2b1260"],
-  "3D": ["#ddefff", "#1c7ed6", "#0a2e52"],
-  문서: ["#e9eef5", "#4b5d73", "#18222f"],
-  웹: ["#e2e8ff", "#2b44e8", "#0f1a63"],
-  디자인: ["#ffe1ea", "#e8457a", "#561127"],
-  테스트: ["#dcf7f2", "#12a594", "#063f38"],
-  디버깅: ["#ffe3e3", "#e5484d", "#55100f"],
-  개발: ["#e8ebf0", "#11151b", "#11151b"],
-  글쓰기: ["#fbecd9", "#b86e2b", "#40230a"],
-  마케팅: ["#ffe6f1", "#d6336c", "#4d0d26"],
-  연동: ["#dff3ff", "#0c8ce9", "#05304f"],
-  입문: ["#fff6cf", "#e0a800", "#3d2e00"],
-  스킬제작: ["#ebe4ff", "#6741d9", "#22125c"],
-  데이터: ["#ddf5ea", "#0b8f5a", "#05331f"],
-  영상: ["#ffe4dc", "#f0541e", "#4d1704"],
-  이미지: ["#ece8ff", "#7048e8", "#22125c"],
-  브라우저: ["#e2eeff", "#3b82f6", "#0d2a57"],
-  기획: ["#e4f4e0", "#4c9a2a", "#17330b"],
-  앱: ["#e5ecff", "#4263eb", "#111f5c"],
-  오픈모델: ["#eef1df", "#6b8e23", "#252f0b"],
+const PALETTE: Record<string, [string, string]> = {
+  // [바탕, 진한 색]
+  토큰절약: ["#dff3e6", "#1f8a4c"],
+  게임: ["#ffe9da", "#e2561b"],
+  이펙트: ["#fff3c4", "#c98a00"],
+  애니메이션: ["#efe4ff", "#7c4ddb"],
+  "3D": ["#ddefff", "#1c6fc0"],
+  문서: ["#e9eef5", "#46586d"],
+  변환: ["#dcf3fa", "#0e7490"],
+  에이전트연결: ["#e8e6ff", "#4f46e5"],
+  기억: ["#fdeee0", "#b45309"],
+  웹: ["#e2e8ff", "#2b44e8"],
+  디자인: ["#ffe1ea", "#d23a6c"],
+  테스트: ["#dcf7f2", "#0f8f80"],
+  디버깅: ["#ffe3e3", "#d23f45"],
+  개발: ["#e6e9ef", "#2a2f3a"],
+  글쓰기: ["#fbecd9", "#a85f20"],
+  마케팅: ["#ffe6f1", "#c42c63"],
+  연동: ["#dff3ff", "#0b7fd4"],
+  입문: ["#fff6cf", "#b88700"],
+  스킬제작: ["#ebe4ff", "#5b38c9"],
+  데이터: ["#ddf5ea", "#0a8152"],
+  영상: ["#ffe4dc", "#de4a16"],
+  이미지: ["#ece8ff", "#6342d6"],
+  브라우저: ["#e2eeff", "#2f72e0"],
+  기획: ["#e4f4e0", "#45892a"],
+  앱: ["#e5ecff", "#3a5ad6"],
+  오픈모델: ["#eef1df", "#5f7f1f"],
 };
-const FALLBACK: [string, string, string] = ["#e8ebf0", "#11151b", "#11151b"];
+const FALLBACK: [string, string] = ["#e6e9ef", "#2a2f3a"];
+
+function hexToRgb(h: string) {
+  const n = parseInt(h.slice(1), 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+function mix(a: string, b: string, t: number) {
+  const A = hexToRgb(a);
+  const B = hexToRgb(b);
+  return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, "0")).join("");
+}
 
 function hash(s: string): number {
   let h = 2166136261;
@@ -41,72 +58,89 @@ function hash(s: string): number {
   return h >>> 0;
 }
 
-function Pattern({ kind, color, seed }: { kind: number; color: string; seed: number }) {
-  const r = (n: number) => ((seed >> n) & 0xff) / 255;
-  switch (kind) {
-    case 0: // 동심원
-      return (
-        <g fill="none" stroke={color} strokeWidth="10" opacity="0.9">
-          {[40, 80, 120, 160, 200].map((rad) => (
-            <circle key={rad} cx={260 + r(1) * 100} cy={60 + r(5) * 80} r={rad} />
-          ))}
-        </g>
-      );
-    case 1: // 점 격자
-      return (
-        <g fill={color}>
-          {Array.from({ length: 7 }, (_, i) =>
-            Array.from({ length: 6 }, (_, j) => <circle key={`${i}-${j}`} cx={170 + i * 34} cy={24 + j * 34} r={4 + ((i + j + Math.round(r(3) * 4)) % 4) * 3} />),
-          )}
-        </g>
-      );
-    case 2: // 사선 띠
-      return (
-        <g fill={color} opacity="0.95">
-          {[0, 1, 2, 3].map((i) => (
-            <rect key={i} x={150 + i * 70} y={-80} width="34" height="420" transform={`rotate(${28 + r(2) * 20} 280 150)`} />
-          ))}
-        </g>
-      );
-    default: // 겹친 도형
-      return (
-        <g>
-          <circle cx={300 + r(4) * 40} cy={90} r={92} fill={color} />
-          <rect x={190 + r(6) * 30} y={40 + r(2) * 30} width="120" height="120" rx="18" fill={color} opacity="0.55" transform={`rotate(${r(1) * 40 - 20} 250 100)`} />
-          <circle cx={210} cy={210} r={26} fill="none" stroke={color} strokeWidth="10" />
-        </g>
-      );
-  }
+// 바탕의 잔잔한 무늬 세 가지. 그림을 가리지 않을 만큼만 옅게.
+function Texture({ kind, H }: { kind: number; H: number }) {
+  if (kind === 0)
+    return (
+      <g fill="var(--cv-fg)" opacity="0.14">
+        {Array.from({ length: 12 }, (_, i) => Array.from({ length: 8 }, (_, j) => <circle key={`${i}-${j}`} cx={16 + i * 34} cy={14 + j * 34} r="2.2" />))}
+      </g>
+    );
+  if (kind === 1)
+    return (
+      <g stroke="var(--cv-fg)" opacity="0.12" strokeWidth="2">
+        {Array.from({ length: 14 }, (_, i) => (
+          <path key={i} d={`M${-100 + i * 40} ${H} L${i * 40 + 60} 0`} />
+        ))}
+      </g>
+    );
+  return (
+    <g fill="none" stroke="var(--cv-fg)" opacity="0.13" strokeWidth="2">
+      {[60, 110, 160, 210].map((r) => (
+        <circle key={r} cx="330" cy="70" r={r} />
+      ))}
+    </g>
+  );
 }
 
-export function SkillCover({ skill, className, large = false }: { skill: Skill; className?: string; large?: boolean }) {
-  const [bg, fg, ink] = PALETTE[skill.topics[0]] ?? FALLBACK;
+export function SkillCover({ skill, className, large = false, bare = false }: { skill: Skill; className?: string; large?: boolean; bare?: boolean }) {
+  const [bg, fg] = PALETTE[skill.topics[0]] ?? FALLBACK;
   const seed = hash(skill.id);
-  const kind = seed % 4;
+  const H = large ? 225 : 300; // 상세 페이지는 16:9
+  const vars = {
+    "--cv-bg": bg,
+    "--cv-fg": fg,
+    "--cv-ink": mix(fg, "#000000", 0.45),
+    "--cv-soft": mix(bg, "#ffffff", 0.6),
+    "--cv-bg-d": mix(fg, "#0f1018", 0.78),
+    "--cv-fg-d": mix(fg, "#ffffff", 0.35),
+    "--cv-ink-d": "#f1f2f8",
+    "--cv-soft-d": mix(fg, "#0f1018", 0.62),
+  } as CSSProperties;
+
   const name = skill.skillId.replace(/[-_]+/g, " ");
   const big = name.length <= 14;
-  const words = name.split(" ");
-  // 긴 이름은 두 줄로
   const lines: string[] = [];
-  for (const w of words) {
+  for (const w of name.split(" ")) {
     const last = lines[lines.length - 1];
     if (last !== undefined && (last + " " + w).length <= (big ? 14 : 20)) lines[lines.length - 1] = last + " " + w;
     else lines.push(w);
   }
   const shown = lines.slice(0, 2);
   if (lines.length > 2) shown[1] = shown[1].slice(0, 16) + "…";
-  const fs = large ? (big ? 34 : 26) : big ? 40 : 30;
-  const H = large ? 225 : 300; // 상세 페이지는 16:9
+  const fs = large ? (big ? 34 : 26) : big ? 38 : 29;
+  const artSize = large ? 150 : 150;
+
   return (
-    <svg className={className} viewBox={`0 0 400 ${H}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label={skill.skillId}>
-      <rect width="400" height={H} fill={bg} />
-      <Pattern kind={kind} color={fg} seed={seed} />
-      <rect x="0" y={H - 130} width="400" height="130" fill={bg} opacity="0.72" />
-      {shown.map((l, i) => (
-        <text key={i} x="22" y={H - 24 - (shown.length - 1 - i) * (fs + 4)} fontFamily="var(--f-display)" fontWeight="700" fontSize={fs} letterSpacing="-1" fill={ink}>
+    <svg
+      className={`cover${className ? " " + className : ""}`}
+      viewBox={`0 0 400 ${H}`}
+      preserveAspectRatio="xMidYMid slice"
+      aria-hidden="true"
+      focusable="false"
+      style={vars}
+    >
+      <rect width="400" height={H} fill="var(--cv-bg)" />
+      <Texture kind={seed % 3} H={H} />
+      <TopicArt topic={skill.topics[0]} fg="var(--cv-fg)" soft="var(--cv-soft)" x={400 - artSize - 26} y={large ? 18 : 24} size={artSize} />
+      {skill.topics[1] && (
+        <TopicArt topic={skill.topics[1]} fg="var(--cv-fg)" soft="var(--cv-soft)" x={400 - artSize - 70} y={large ? 120 : 130} size={54} />
+      )}
+      {!bare &&
+        shown.map((l, i) => (
+        <text
+          key={i}
+          x="22"
+          y={H - 24 - (shown.length - 1 - i) * (fs + 4)}
+          fontFamily="var(--f-display)"
+          fontWeight="800"
+          fontSize={fs}
+          letterSpacing="-1"
+          fill="var(--cv-ink)"
+        >
           {l}
         </text>
-      ))}
+        ))}
     </svg>
   );
 }

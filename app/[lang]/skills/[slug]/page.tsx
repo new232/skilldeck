@@ -3,6 +3,7 @@ import { Icon } from "@/components/Icon";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CopyButton } from "@/components/CopyButton";
+import { CopyLink } from "@/components/CopyLink";
 import { SkillCard } from "@/components/SkillCard";
 import { SkillCover } from "@/components/SkillCover";
 import { avatarUrl, installCommand, ownerOf, related, skillBySlug, skills, slugOf } from "@/lib/catalog";
@@ -107,6 +108,47 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
                 <code translate="no">{cmd}</code>
                 <CopyButton text={cmd} label={t.copy} done={t.copied} />
               </div>
+
+              <div className="mobile-note">
+                <strong>{lang === "ko" ? "설치는 컴퓨터에서 해요" : "Install on a computer"}</strong>
+                <span>{lang === "ko" ? "휴대폰에서는 설치할 수 없어요. 주소를 복사해 두었다가 컴퓨터에서 열어 주세요." : "Skills can't be installed from a phone. Copy this page's link and open it on your computer."}</span>
+                <CopyLink label={lang === "ko" ? "페이지 주소 복사" : "Copy page link"} done={t.copied} />
+              </div>
+
+              <details className="help">
+                <summary>{lang === "ko" ? "터미널이 처음이라면" : "New to the terminal?"}</summary>
+                {lang === "ko" ? (
+                  <ol>
+                    <li>
+                      설치 명령은 <strong>Node.js</strong>가 있어야 돌아가요.{" "}
+                      <a href="https://nodejs.org/ko/download" target="_blank" rel="noopener noreferrer">
+                        nodejs.org
+                      </a>
+                      에서 LTS 버전을 내려받아 설치해 주세요. 한 번만 하면 돼요.
+                    </li>
+                    <li>
+                      맥: <kbd>⌘</kbd> + <kbd>Space</kbd>를 누르고 “터미널”을 검색해 열어요. 윈도우: 시작 메뉴에서 “PowerShell”을 검색해 열어요.
+                    </li>
+                    <li>위의 명령을 복사해서 붙여넣고 Enter를 눌러요. 질문이 나오면 쓰는 에이전트(예: Claude Code)를 골라요.</li>
+                    <li>에이전트를 다시 열면 스킬이 적용돼요. 평소처럼 일을 시키면 필요할 때 알아서 써요.</li>
+                  </ol>
+                ) : (
+                  <ol>
+                    <li>
+                      The install command needs <strong>Node.js</strong>. Download the LTS version from{" "}
+                      <a href="https://nodejs.org/en/download" target="_blank" rel="noopener noreferrer">
+                        nodejs.org
+                      </a>{" "}
+                      and install it. You only do this once.
+                    </li>
+                    <li>
+                      Mac: press <kbd>⌘</kbd> + <kbd>Space</kbd> and search for “Terminal”. Windows: search for “PowerShell” in the Start menu.
+                    </li>
+                    <li>Paste the command above and press Enter. When asked, pick the agent you use (for example, Claude Code).</li>
+                    <li>Restart your agent. It uses the skill on its own when a task calls for it.</li>
+                  </ol>
+                )}
+              </details>
 
               <div className="stat-row">
                 {s.installs > 0 && (

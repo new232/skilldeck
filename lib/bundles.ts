@@ -38,6 +38,18 @@ export const bundles: Bundle[] = [
     topics: ["게임"],
   },
   {
+    slug: "agent-team",
+    ko: { title: "에이전트 함께 쓰기", sub: "Claude ↔ Codex, 인수인계, 병렬 작업", intro: "Claude가 Codex에게 두 번째 의견을 묻거나, 지금 작업을 다른 에이전트에게 넘기거나, 여러 에이전트에게 일을 나눠 맡길 때 쓰는 스킬이에요. 대화가 길어져 맥락이 끊길 때 쓰는 기억·인수인계 스킬도 함께 모았어요." },
+    en: { title: "Agents working together", sub: "Claude ↔ Codex, handoffs, parallel work", intro: "Skills for having Claude ask Codex for a second opinion, handing work to another agent, or splitting work across several agents. Memory and handoff skills for long conversations are here too." },
+    topics: ["에이전트연결", "기억"],
+  },
+  {
+    slug: "convert",
+    ko: { title: "파일 변환", sub: "PDF·워드·한글·웹 → 마크다운, 음성 ↔ 글", intro: "AI는 마크다운 같은 텍스트를 가장 잘 읽어요. PDF·워드·한글 문서·웹페이지를 텍스트로 바꾸면 결과가 좋아지고 토큰도 아껴요. 녹음을 글로, 글을 음성으로 바꾸는 스킬도 모았어요." },
+    en: { title: "File conversion", sub: "PDF, Word, HWP, web → Markdown, speech ↔ text", intro: "AI reads plain text like Markdown best. Converting PDFs, Word and HWP files and web pages to text gives better results and saves tokens. Speech-to-text and text-to-speech skills are here too." },
+    topics: ["변환"],
+  },
+  {
     slug: "video",
     ko: { title: "영상 만들기", sub: "홍보 영상, 자막, AI 영상", intro: "코드나 AI로 홍보 영상, 설명 영상, 자막을 만드는 스킬이에요." },
     en: { title: "Make videos", sub: "Promos, captions, AI video", intro: "Make promo videos, explainers and captions with code or AI." },

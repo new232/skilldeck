@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Bricolage_Grotesque, Do_Hyeon, IBM_Plex_Mono, IBM_Plex_Sans_KR } from "next/font/google";
 import { AuthButton } from "@/components/AuthButton";
 import { LangSwitch } from "@/components/LangSwitch";
+import { LogoMark } from "@/components/Logo";
 import { bt } from "@/lib/board";
 import { catalog } from "@/lib/catalog";
 import { dict, isLang, LANGS, type Lang } from "@/lib/i18n";
@@ -35,8 +36,15 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: { default: `${SITE.name[l]} · ${t.tagline}`, template: `%s · ${SITE.name[l]}` },
     description: t.heroLede,
     alternates: { canonical: `/${l}/`, languages: { ko: "/ko/", en: "/en/" } },
-    openGraph: { type: "website", siteName: SITE.name[l], title: `${SITE.name[l]} · ${t.tagline}`, description: t.heroLede, locale: l === "ko" ? "ko_KR" : "en_US" },
-    twitter: { card: "summary", title: SITE.name[l], description: t.heroLede },
+    openGraph: {
+      type: "website",
+      siteName: SITE.name[l],
+      title: `${SITE.name[l]} · ${t.tagline}`,
+      description: t.heroLede,
+      locale: l === "ko" ? "ko_KR" : "en_US",
+      images: [{ url: `/og-${l}.png`, width: 1200, height: 630, alt: `${SITE.name[l]} · ${t.tagline}` }],
+    },
+    twitter: { card: "summary_large_image", title: SITE.name[l], description: t.heroLede, images: [`/og-${l}.png`] },
   };
 }
 
@@ -54,12 +62,7 @@ export default async function LangLayout({ children, params }: { children: React
         <header className="site-header">
           <div className="wrap-wide header-inner">
             <Link href={`/${lang}/`} className="logo">
-              <span className="logo-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round">
-                  <circle cx="10.5" cy="10.5" r="6" />
-                  <path d="m19.5 19.5-4.2-4.2" />
-                </svg>
-              </span>
+              <LogoMark size={32} />
               <span className="logo-text">{SITE.name[lang]}</span>
             </Link>
             <nav className="nav" aria-label="Main">
@@ -83,12 +86,7 @@ export default async function LangLayout({ children, params }: { children: React
           <div className="wrap-wide footer-inner">
             <div className="footer-brand">
               <span className="logo">
-                <span className="logo-mark" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round">
-                    <circle cx="10.5" cy="10.5" r="6" />
-                    <path d="m19.5 19.5-4.2-4.2" />
-                  </svg>
-                </span>
+                <LogoMark size={28} />
                 {SITE.name[lang]}
               </span>
               <p>{t.footerNote}</p>

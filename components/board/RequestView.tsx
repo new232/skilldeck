@@ -81,11 +81,6 @@ export function RequestView({ lang }: { lang: Lang }) {
               {topicName(tag, lang)}
             </span>
           ))}
-          {req.agents.map((a) => (
-            <span key={a} className="badge">
-              {a === "기타" && lang === "en" ? "Other" : a}
-            </span>
-          ))}
         </div>
         <h1>{req.title}</h1>
         <div className="req-byline">
@@ -97,6 +92,16 @@ export function RequestView({ lang }: { lang: Lang }) {
           <span className="muted">{timeAgo(req.created_at, lang)}</span>
         </div>
         {req.body && <p className="req-body">{req.body}</p>}
+        {req.agents.length > 0 && (
+          <p className="req-agents">
+            <span className="muted">{lang === "ko" ? "쓰는 에이전트" : "Uses"}</span>
+            {req.agents.map((a) => (
+              <span key={a} className="agent-tag" translate="no">
+                {a === "기타" && lang === "en" ? "Other" : a}
+              </span>
+            ))}
+          </p>
+        )}
 
         <div className="req-actions">
           {me ? (
@@ -110,9 +115,9 @@ export function RequestView({ lang }: { lang: Lang }) {
             >
               {t.metoo} <span className="count">{req.metoo_count}</span>
             </button>
-          ) : (
+          ) : req.metoo_count > 0 ? (
             <span className="muted">{t.metooCount(req.metoo_count)}</span>
-          )}
+          ) : null}
           {isAuthor && req.status === "solved" && (
             <button type="button" className="btn-ghost" onClick={() => run(sb.from("requests").update({ status: "open", accepted_answer_id: null }).eq("id", req.id))}>
               {t.reopen}
@@ -234,6 +239,7 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
   const [body, setBody] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [sent, setSent] = useState(false);
 
   // 검색어가 없으면 요청 내용으로 후보를 먼저 보여줘요
   const candidates = useMemo(() => search(skills, q.trim() || requestText).hits.slice(0, 6), [q, requestText]);
@@ -273,6 +279,8 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
         setRepo("");
         setBody("");
         await onDone();
+        setSent(true);
+        setTimeout(() => setSent(false), 4000);
       }}
     >
       <div className="seg" role="tablist">
@@ -337,6 +345,9 @@ function AnswerForm({ lang, requestId, requestText, onDone }: { lang: Lang; requ
         <button type="submit" className="btn" disabled={busy}>
           {t.send}
         </button>
+        <span className="form-ok" role="status">
+          {sent ? (lang === "ko" ? "답변을 올렸어요" : "Answer posted") : ""}
+        </span>
       </div>
     </form>
   );

@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   distDir: process.env.NEXT_DIST_DIR || ".next",
   trailingSlash: true,
   images: { unoptimized: true },
+  // 두 개의 루트 레이아웃(언어별 페이지, 언어 이동 페이지)을 쓰기 때문에 404는 사이트 전체용 파일로 만들어요
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;

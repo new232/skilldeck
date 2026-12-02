@@ -1,4 +1,4 @@
-export const metadata = { title: "스킬 찾기 · Skill Finder" };
+export const metadata = { title: "스킬덱 · SkillDeck" };
 
 export default function RootRedirectLayout({ children }: { children: React.ReactNode }) {
   return (

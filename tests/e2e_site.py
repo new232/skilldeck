@@ -70,14 +70,43 @@ with sync_playwright() as p:
     check("검색: 형태소 핵심어 표시", page.locator(".understood .kw", has_text="토큰").count() >= 1)
 
     # 4. 주제 필터와 정렬이 주소에 남는지
-    page.locator(".filterbar .pill", has_text="토큰 절약").click()
+    page.locator(".topic-row .pill", has_text="토큰 절약").click()
     page.wait_for_function("location.search.includes('topic=')")
     check("주제 필터 → 주소에 topic", "topic" in qs(page))
-    page.select_option(".filterbar select", "stars")
+    page.select_option("#sort", "stars")
     page.wait_for_function("location.search.includes('sort=stars')")
     page.reload()
     page.wait_for_load_state("networkidle")
-    check("정렬 → 새로고침해도 유지", page.locator(".filterbar select").input_value() == "stars")
+    check("정렬 → 새로고침해도 유지", page.locator("#sort").input_value() == "stars")
+
+    # 4-1. 비핸스식 검색: 입력하면 제안이 펼쳐지고, 최근 검색이 남아요
+    page.goto(BASE + "/ko/")
+    page.wait_for_load_state("networkidle")
+    page.click("#q")
+    check("제안: 최근 검색 표시", page.locator(".sbox-recent", has_text="토큰 줄여주는 거").count() >= 1)
+    page.fill("#q", "게임")
+    page.wait_for_selector(".sbox-list")
+    check("제안: 주제·스킬 바로가기", page.locator(".sbox-topic").count() >= 1 and page.locator(".sbox-skill").count() >= 1)
+    page.keyboard.press("ArrowDown")
+    page.keyboard.press("ArrowDown")
+    page.keyboard.press("Enter")
+    page.wait_for_function("location.search.includes('topic=')")
+    check("제안: 키보드로 주제 고르기", "topic" in qs(page), page.url)
+
+    # 4-2. 필터 패널 + 여러 주제
+    page.goto(BASE + "/ko/")
+    page.wait_for_load_state("networkidle")
+    page.click(".filter-btn")
+    page.wait_for_selector("dialog.fpanel[open]")
+    page.locator(".fpanel .pill", has_text="게임").click()
+    page.locator(".fpanel .pill", has_text="이펙트").click()
+    page.wait_for_function("decodeURIComponent(location.search).includes(',')")
+    page.locator(".fpanel .fcheck", has_text="스크립트 실행이 없는").click()
+    page.wait_for_function("location.search.includes('safe=1')")
+    page.locator(".fpanel-foot .btn").click()
+    check("필터 패널: 닫히고 개수 배지", page.locator("dialog.fpanel[open]").count() == 0 and page.locator(".filter-count").inner_text() == "3")
+    check("필터 패널: 적용된 필터 칩", page.locator(".applied-chip", has_text="확인 표시 없음").count() == 1)
+    page.keyboard.press("Escape")
 
     # 5. 설치 명령 복사
     page.goto(BASE + "/ko/skills/anthropics--skills--pdf/")

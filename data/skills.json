@@ -1,7 +1,7 @@
 {
  "updatedAt": "2026-12-02",
  "source": "skills.sh 검색 API + GitHub SKILL.md",
- "count": 113,
+ "count": 137,
  "items": [
   {
    "id": "vercel-labs/skills/find-skills",
@@ -227,6 +227,30 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "mattpocock/skills/handoff",
+   "name": "handoff",
+   "source": "mattpocock/skills",
+   "skillId": "handoff",
+   "installs": 1200798,
+   "stars": 337396,
+   "ko": "지금 대화를 정리해서 다른 에이전트가 이어받을 수 있게 넘겨줘요",
+   "en": "Packs the current conversation into a handoff doc another agent can pick up",
+   "desc": "Compact the current conversation into a handoff document for another agent to pick up.",
+   "topics": [
+    "에이전트연결",
+    "기억"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "anthropics/skills/frontend-design",
@@ -570,9 +594,9 @@
    "ko": "사진 한 장을 움직이는 영상으로 바꿔요",
    "desc": "Animate any still image on RunComfy — this skill is a smart router that matches the user's intent to the right i2v model in the RunComfy catalog. Picks…",
    "topics": [
+    "변환",
     "영상",
-    "이미지",
-    "애니메이션"
+    "이미지"
    ],
    "tools": [],
    "official": false,
@@ -847,6 +871,29 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "mattpocock/skills/claude-handoff",
+   "name": "claude-handoff",
+   "source": "mattpocock/skills",
+   "skillId": "claude-handoff",
+   "installs": 521455,
+   "stars": 337396,
+   "ko": "지금 작업을 새 백그라운드 에이전트에게 넘겨 바로 이어서 하게 해요",
+   "en": "Hands the current work to a fresh background agent that continues right away",
+   "desc": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+   "topics": [
+    "에이전트연결"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "heygen-com/hyperframes/figma",
@@ -1368,6 +1415,32 @@
    "via": "skills.sh"
   },
   {
+   "id": "stablyai/orca/orchestration",
+   "name": "orchestration",
+   "source": "stablyai/orca",
+   "skillId": "orchestration",
+   "installs": 362011,
+   "stars": 150295,
+   "ko": "여러 에이전트(Claude·Codex 등)를 일꾼으로 돌리고 결과를 모아 와요 (Orca 필요)",
+   "en": "Runs several worker agents (Claude, Codex and more) and collects the results (needs Orca)",
+   "desc": "Run work in separate Orca worker agents and get their results back. Use when the user invokes /orchestration, asks for Orca workers or supervision (monitor, task DAGs, ask/reply, decision gates), or asks to split, parallelize or fan out cod",
+   "topics": [
+    "에이전트연결"
+   ],
+   "tools": [
+    "Claude",
+    "Codex"
+   ],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "obra/superpowers/systematic-debugging",
    "name": "systematic-debugging",
    "source": "obra/superpowers",
@@ -1583,6 +1656,30 @@
    "via": "skills.sh"
   },
   {
+   "id": "obra/superpowers/subagent-driven-development",
+   "name": "subagent-driven-development",
+   "source": "obra/superpowers",
+   "skillId": "subagent-driven-development",
+   "installs": 273704,
+   "stars": 330841,
+   "ko": "계획을 작은 일로 나눠 하위 에이전트들이 하나씩 처리하게 해요",
+   "en": "Splits a plan into tasks that sub-agents carry out one by one",
+   "desc": "Use when executing implementation plans with independent tasks in the current session",
+   "topics": [
+    "에이전트연결",
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "coreyhaines31/marketingskills/seo-audit",
    "name": "seo-audit",
    "source": "coreyhaines31/marketingskills",
@@ -1655,6 +1752,30 @@
    "via": "skills.sh"
   },
   {
+   "id": "obra/superpowers/dispatching-parallel-agents",
+   "name": "dispatching-parallel-agents",
+   "source": "obra/superpowers",
+   "skillId": "dispatching-parallel-agents",
+   "installs": 252251,
+   "stars": 330841,
+   "ko": "서로 상관없는 일 여러 개를 에이전트 여러 명에게 동시에 맡겨요",
+   "en": "Sends several independent tasks to multiple agents at once",
+   "desc": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+   "topics": [
+    "에이전트연결",
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "obra/superpowers/writing-skills",
    "name": "writing-skills",
    "source": "obra/superpowers",
@@ -1678,6 +1799,32 @@
     ]
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "obra/superpowers/using-git-worktrees",
+   "name": "using-git-worktrees",
+   "source": "obra/superpowers",
+   "skillId": "using-git-worktrees",
+   "installs": 251344,
+   "stars": 330841,
+   "ko": "작업마다 따로 떨어진 폴더를 만들어 서로 꼬이지 않게 해요",
+   "en": "Gives each piece of work its own isolated folder so changes don't collide",
+   "desc": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+   "topics": [
+    "개발",
+    "에이전트연결"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "global-install"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "anthropics/skills/pdf",
@@ -1970,6 +2117,79 @@
    "via": "skills.sh"
   },
   {
+   "id": "addyosmani/agent-skills/security-and-hardening",
+   "name": "security-and-hardening",
+   "source": "addyosmani/agent-skills",
+   "skillId": "security-and-hardening",
+   "installs": 96756,
+   "stars": 121928,
+   "ko": "로그인·입력 처리·저장 부분의 보안 약점을 찾아 고쳐요",
+   "en": "Finds and fixes security weaknesses in sign-in, input handling and storage",
+   "desc": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten.",
+   "topics": [
+    "테스트",
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "addyosmani/agent-skills/git-workflow-and-versioning",
+   "name": "git-workflow-and-versioning",
+   "source": "addyosmani/agent-skills",
+   "skillId": "git-workflow-and-versioning",
+   "installs": 81604,
+   "stars": 121928,
+   "ko": "커밋·브랜치·충돌 해결·PR까지 git 작업을 깔끔하게 정리해요",
+   "en": "Keeps git tidy: commits, branches, conflicts and pull requests",
+   "desc": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR),",
+   "topics": [
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "addyosmani/agent-skills/ci-cd-and-automation",
+   "name": "ci-cd-and-automation",
+   "source": "addyosmani/agent-skills",
+   "skillId": "ci-cd-and-automation",
+   "installs": 79970,
+   "stars": 121928,
+   "ko": "테스트와 배포가 자동으로 돌아가게 CI/CD를 설정해요",
+   "en": "Sets up CI/CD so tests and deployments run automatically",
+   "desc": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
+   "topics": [
+    "개발",
+    "연동"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill/banner-design",
    "name": "banner-design",
    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1993,6 +2213,29 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "github/awesome-copilot/git-commit",
+   "name": "git-commit",
+   "source": "github/awesome-copilot",
+   "skillId": "git-commit",
+   "installs": 49601,
+   "stars": 41759,
+   "ko": "바뀐 내용을 보고 커밋 메시지를 써서 알맞게 나눠 커밋해요",
+   "en": "Reads your changes, writes commit messages and splits them into clean commits",
+   "desc": "Use this skill when the user wants to make a Git commit or split changes into more than one commit. Also use it when the user types \"/commit\" or asks for a conventional commit. The skill examines the diff, stages the related files, writes a",
+   "topics": [
+    "개발"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "jane-o-o-o-o/agent-pulse-skill/agent-pulse",
@@ -2130,6 +2373,7 @@
    "ko": "마크다운을 예쁜 HTML로 바꿔요",
    "desc": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Us",
    "topics": [
+    "변환",
     "문서"
    ],
    "tools": [],
@@ -2153,6 +2397,7 @@
    "ko": "웹페이지·유튜브 자막을 마크다운으로 가져와요. 통째로 읽는 것보다 토큰이 적게 들어요",
    "desc": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via inter",
    "topics": [
+    "변환",
     "문서",
     "토큰절약"
    ],
@@ -2190,6 +2435,32 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "elevenlabs/skills/text-to-speech",
+   "name": "text-to-speech",
+   "source": "elevenlabs/skills",
+   "skillId": "text-to-speech",
+   "installs": 26777,
+   "stars": 602,
+   "ko": "글을 자연스러운 목소리 음성으로 바꿔요 (ElevenLabs 유료 키 필요)",
+   "en": "Turns text into natural-sounding speech (needs an ElevenLabs key)",
+   "desc": "Convert text to speech using ElevenLabs voice AI. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.",
+   "topics": [
+    "변환",
+    "영상"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "higgsfield-ai/skills/higgsfield-game-generation",
@@ -2336,6 +2607,58 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "jimliu/baoyu-skills/baoyu-youtube-transcript",
+   "name": "baoyu-youtube-transcript",
+   "source": "jimliu/baoyu-skills",
+   "skillId": "baoyu-youtube-transcript",
+   "installs": 23698,
+   "stars": 28148,
+   "ko": "유튜브 주소만 주면 자막을 가져와요. 번역과 챕터 정리도 돼요",
+   "en": "Pulls YouTube subtitles from a link, with translation and chapters",
+   "desc": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube tr",
+   "topics": [
+    "변환",
+    "영상"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "openclaw/openclaw/summarize",
+   "name": "summarize",
+   "source": "openclaw/openclaw",
+   "skillId": "summarize",
+   "installs": 22604,
+   "stars": 395546,
+   "ko": "웹페이지·유튜브·팟캐스트·PDF를 요약하거나 받아 적어요",
+   "en": "Summarizes or transcribes web pages, YouTube, podcasts and PDFs",
+   "desc": "Summarize or transcribe URLs, YouTube/videos, podcasts, articles, transcripts, PDFs, and local files.",
+   "topics": [
+    "변환",
+    "글쓰기"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/level-design",
@@ -2528,6 +2851,32 @@
    "via": "skills.sh"
   },
   {
+   "id": "elevenlabs/skills/speech-to-text",
+   "name": "speech-to-text",
+   "source": "elevenlabs/skills",
+   "skillId": "speech-to-text",
+   "installs": 19212,
+   "stars": 602,
+   "ko": "회의 녹음이나 영상 속 말을 글로 받아 적고 자막을 만들어요 (ElevenLabs 키 필요)",
+   "en": "Transcribes meetings, audio and video into text and subtitles (needs an ElevenLabs key)",
+   "desc": "Transcribe audio to text using ElevenLabs Scribe v3. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content.",
+   "topics": [
+    "변환",
+    "문서"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-physics",
    "name": "godot-physics",
    "source": "gamedev-skills/awesome-gamedev-agent-skills",
@@ -2574,6 +2923,32 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "anthropics/claude-plugins-official/claude-md-improver",
+   "name": "claude-md-improver",
+   "source": "anthropics/claude-plugins-official",
+   "skillId": "claude-md-improver",
+   "installs": 16368,
+   "stars": 48937,
+   "ko": "CLAUDE.md(에이전트 설명서)를 점검하고 더 좋게 고쳐요",
+   "en": "Audits and improves your CLAUDE.md files",
+   "desc": "Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted ",
+   "topics": [
+    "기억",
+    "입문"
+   ],
+   "tools": [
+    "Claude"
+   ],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/unity-physics",
@@ -2623,6 +2998,29 @@
    "via": "skills.sh"
   },
   {
+   "id": "rohitg00/agentmemory/remember",
+   "name": "remember",
+   "source": "rohitg00/agentmemory",
+   "skillId": "remember",
+   "installs": 15319,
+   "stars": 30732,
+   "ko": "중요한 결정이나 배운 점을 저장해 두고 다음 대화에서도 꺼내 써요",
+   "en": "Saves decisions and lessons to long-term memory so later sessions can use them",
+   "desc": "Save an insight, decision, or learning to agentmemory's long-term storage with searchable concept tags. Use when the user says \"remember this\", \"save this\", \"note that\", \"don't forget\", or wants to preserve knowledge for future sessions.",
+   "topics": [
+    "기억"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
    "id": "blader/humanizer/humanizer",
    "name": "humanizer",
    "source": "blader/humanizer",
@@ -2644,6 +3042,84 @@
     "flags": []
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "nomadamas/k-skill/hwp",
+   "name": "hwp",
+   "source": "nomadamas/k-skill",
+   "skillId": "hwp",
+   "installs": 14854,
+   "stars": 8602,
+   "ko": "한글(HWP·HWPX) 문서를 마크다운·JSON으로 읽고, 마크다운을 한글 문서로도 바꿔요",
+   "en": "Reads Korean HWP/HWPX documents into Markdown or JSON, and turns Markdown back into HWPX",
+   "desc": "Use kordoc for agent-native HWP/HWPX document parsing, JSON extraction, diffing, form-field extraction, and Markdown→HWPX reverse conversion (read/convert only — for binary editing use rhwp-edit).",
+   "topics": [
+    "변환",
+    "문서"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "tw93/waza/read",
+   "name": "read",
+   "source": "tw93/waza",
+   "skillId": "read",
+   "installs": 14826,
+   "stars": 7673,
+   "ko": "웹페이지나 PDF 주소를 주면 깔끔한 마크다운으로 가져오거나 요약해요",
+   "en": "Fetches a web page or PDF and returns clean Markdown or a summary",
+   "desc": "Fetches URLs and PDFs, then summarizes or returns clean Markdown; can also search the web through DeepSeek when built-in search is thin. Use when asked to read, fetch, quote, cite, convert, or save a URL or PDF. Not for local text files alr",
+   "topics": [
+    "변환",
+    "글쓰기"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "global-install",
+     "network",
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "firecrawl/anydoc/convert-documents-to-markdown",
+   "name": "convert-documents-to-markdown",
+   "source": "firecrawl/anydoc",
+   "skillId": "convert-documents-to-markdown",
+   "installs": 14470,
+   "stars": 23804,
+   "ko": "워드·PPT·엑셀·EPUB·PDF 파일을 마크다운으로 바꿔요",
+   "en": "Converts Word, PowerPoint, Excel, EPUB and PDF files to Markdown",
+   "desc": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, pr",
+   "topics": [
+    "변환",
+    "문서"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
   },
   {
    "id": "dontbesilent2025/dbskill/dbs-install-skill",
@@ -2752,6 +3228,144 @@
     ]
    },
    "via": "skills.sh"
+  },
+  {
+   "id": "k-dense-ai/scientific-agent-skills/markitdown",
+   "name": "markitdown",
+   "source": "k-dense-ai/scientific-agent-skills",
+   "skillId": "markitdown",
+   "installs": 2473,
+   "stars": 59238,
+   "ko": "PDF·워드·엑셀·PPT·웹페이지를 AI가 읽기 좋은 마크다운으로 바꿔요",
+   "en": "Turns PDF, Word, Excel, PowerPoint and web pages into Markdown that AI reads well",
+   "desc": "Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. Covers safe local conversion, streams, Office/PDF/data formats, batch workflows, plugins, vision OCR,",
+   "topics": [
+    "변환",
+    "문서",
+    "토큰절약"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "global-install",
+     "runs-scripts"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "Yeachan-Heo/oh-my-codex/ask",
+   "name": "ask",
+   "source": "Yeachan-Heo/oh-my-codex",
+   "skillId": "ask",
+   "installs": 0,
+   "stars": 33887,
+   "ko": "Codex에서 Claude나 Gemini에게 의견을 묻고 답을 정리해 둬요",
+   "en": "Lets Codex ask Claude or Gemini for advice and saves the answer",
+   "desc": "Ask a local external advisor CLI (Claude or Gemini) and capture a reusable artifact",
+   "topics": [
+    "에이전트연결"
+   ],
+   "tools": [
+    "Codex",
+    "Claude",
+    "Gemini"
+   ],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "github",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "feiskyer/claude-code-settings/codex-skill",
+   "name": "codex-skill",
+   "source": "feiskyer/claude-code-settings",
+   "skillId": "codex-skill",
+   "installs": 0,
+   "stars": 1689,
+   "ko": "Claude Code가 Codex(GPT)에게 구현·코드 리뷰·계획 검토를 맡겨요",
+   "en": "Lets Claude Code hand implementation, code review and plan review to Codex (GPT)",
+   "desc": "Leverage OpenAI Codex/GPT models for autonomous code implementation, code review, and plan review. Triggers: \"codex\", \"use gpt\", \"gpt-5\", \"let openai\", \"full-auto\", \"adversarial review\", \"second opinion review\", \"用codex\", \"让gpt实现\", \"对抗式审查\",",
+   "topics": [
+    "에이전트연결",
+    "개발"
+   ],
+   "tools": [
+    "Claude",
+    "Codex"
+   ],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "global-install"
+    ]
+   },
+   "via": "github",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "axtonliu/ai-pair/ai-pair",
+   "name": "ai-pair",
+   "source": "axtonliu/ai-pair",
+   "skillId": "ai-pair",
+   "installs": 0,
+   "stars": 356,
+   "ko": "한 AI가 만들고 Codex·Gemini 두 AI가 검토하는 짝 작업을 해요",
+   "en": "One AI creates while Codex and Gemini review, for code, writing or scripts",
+   "desc": "AI Pair Collaboration Skill. Coordinate multiple AI models to work together: one creates (Author/Developer), two others review (Codex + Gemini). Works for code, articles, video scripts, and any creative task. Trigger: /ai-pair, ai pair, dev",
+   "topics": [
+    "에이전트연결",
+    "글쓰기"
+   ],
+   "tools": [
+    "Claude",
+    "Codex",
+    "Gemini"
+   ],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "github",
+   "collectedAt": "2026-12-02"
+  },
+  {
+   "id": "cathrynlavery/codex-skill/codex",
+   "name": "codex",
+   "source": "cathrynlavery/codex-skill",
+   "skillId": "codex",
+   "installs": 0,
+   "stars": 233,
+   "ko": "Claude Code가 헷갈릴 때 Codex에게 두 번째 의견과 검증을 받아요",
+   "en": "Gets a second opinion and verification from Codex when Claude Code is unsure",
+   "desc": "Use when Claude Code needs a second opinion, verification, or deeper research on technical matters. This includes researching how a library or API works, confirming implementation approaches, verifying technical assumptions, understanding c",
+   "topics": [
+    "에이전트연결"
+   ],
+   "tools": [
+    "Claude",
+    "Codex"
+   ],
+   "official": false,
+   "scripts": true,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "github",
+   "collectedAt": "2026-12-02"
   }
  ]
 }
