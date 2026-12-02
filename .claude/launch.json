@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "skill-finder", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 }
+    { "name": "skill-finder", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 },
+    { "name": "skill-finder-build", "runtimeExecutable": "npx", "runtimeArgs": ["--yes", "serve@14.2.4", "out", "-l", "3001"], "port": 3001 }
   ]
 }

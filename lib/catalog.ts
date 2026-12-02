@@ -14,6 +14,12 @@ export type Skill = {
   official: boolean;
   scripts: boolean;
   collectedAt: string;
+  /** 저장소 GitHub 별 수 */
+  stars?: number;
+  /** 자동 보안 검사 결과 */
+  risk?: { level: "low" | "medium" | "high"; flags: string[] };
+  /** 어디서 찾았는지 */
+  via?: "skills.sh" | "github";
 };
 
 export type Catalog = {
@@ -35,6 +41,14 @@ export function slugOf(s: Pick<Skill, "id">): string {
 const bySlug = new Map(skills.map((s) => [slugOf(s), s]));
 export function skillBySlug(slug: string): Skill | undefined {
   return bySlug.get(slug);
+}
+
+export function ownerOf(s: Pick<Skill, "source">): string {
+  return s.source.split("/")[0];
+}
+
+export function avatarUrl(owner: string, size = 64): string {
+  return `https://github.com/${encodeURIComponent(owner)}.png?size=${size}`;
 }
 
 export function installCommand(s: Skill): string {

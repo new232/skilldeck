@@ -27,7 +27,7 @@ export default async function BundlePage({ params }: { params: Promise<Params> }
   const list = bundleSkills(b);
   return (
     <div className="page">
-      <div className="wrap">
+      <div className="wrap-wide">
         <Link href={`/${lang}/bundles/`} className="crumb">
           ← {t.bundlesTitle}
         </Link>
@@ -39,7 +39,7 @@ export default async function BundlePage({ params }: { params: Promise<Params> }
             <span className="n">{lang === "ko" ? "설치 많은 순" : "most installed first"}</span>
           </h2>
         </div>
-        <div className="grid">
+        <div className="tiles">
           {list.map((s) => (
             <SkillCard key={s.id} skill={s} lang={lang} />
           ))}

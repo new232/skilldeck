@@ -3,8 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CopyButton } from "@/components/CopyButton";
 import { SkillCard } from "@/components/SkillCard";
-import { installCommand, related, skillBySlug, skills, slugOf } from "@/lib/catalog";
-import { dict, fmtNum, isLang, LANGS, title, topicName, type Lang } from "@/lib/i18n";
+import { SkillCover } from "@/components/SkillCover";
+import { avatarUrl, installCommand, ownerOf, related, skillBySlug, skills, slugOf } from "@/lib/catalog";
+import { compactNum, dict, fmtNum, isLang, LANGS, title, topicName, type Lang } from "@/lib/i18n";
+import { flagText, riskLabel } from "@/lib/risk";
 
 type Params = { lang: string; slug: string };
 
@@ -26,43 +28,59 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
   const lang: Lang = raw;
   const t = dict[lang];
   const cmd = installCommand(s);
-  const similar = related(s, 3);
+  const owner = ownerOf(s);
+  const similar = related(s, 4);
+  const risk = s.risk ?? { level: "low", flags: [] };
+  const riskText = riskLabel(risk.level, lang);
 
   return (
     <div className="page">
-      <div className="wrap">
+      <div className="wrap-wide">
         <Link href={`/${lang}/`} className="crumb">
           {t.back}
         </Link>
+
         <div className="detail">
-          <div>
-            <div className="callno">
-              <span>
-                {s.source} / {s.skillId}
-              </span>
+          <div className="detail-main">
+            <div className="detail-cover">
+              <SkillCover skill={s} large />
             </div>
-            <h1>{title(s, lang)}</h1>
-            <div className="badges" style={{ marginBottom: 24 }}>
-              {s.official && <span className="badge official">{t.official}</span>}
-              {s.scripts && <span className="badge scripts">{t.scripts} · {t.scriptsNote}</span>}
-              {s.topics.map((tag) => (
-                <Link key={tag} href={`/${lang}/?topic=${encodeURIComponent(tag)}`} className="badge" style={{ textDecoration: "none" }}>
-                  {topicName(tag, lang)}
-                </Link>
-              ))}
+
+            <div className="detail-head">
+              <div className="owner-line">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={avatarUrl(owner, 64)} alt="" width={32} height={32} />
+                <div>
+                  <span className="mono">{s.source}</span>
+                  <span className="sub mono">{s.skillId}</span>
+                </div>
+              </div>
+              <h1>{title(s, lang)}</h1>
+              <div className="badges">
+                {s.official && <span className="badge official">{t.official}</span>}
+                {riskText && <span className={`badge risk-${risk.level}`}>{riskText}</span>}
+                {s.topics.map((tag) => (
+                  <Link key={tag} href={`/${lang}/?topic=${encodeURIComponent(tag)}`} className="badge badge-link">
+                    {topicName(tag, lang)}
+                  </Link>
+                ))}
+              </div>
             </div>
 
             <section className="panel">
-              <h2>{t.installTitle}</h2>
-              <ol>
-                {t.installSteps.map((step) => (
-                  <li key={step}>{step}</li>
-                ))}
-              </ol>
-              <div className="cmd">
-                <code>{cmd}</code>
-                <CopyButton text={cmd} label={t.copy} done={t.copied} />
-              </div>
+              <h2>{t.riskTitle}</h2>
+              {risk.flags.length === 0 ? (
+                <p className="muted" style={{ margin: 0 }}>
+                  {t.riskNone}
+                </p>
+              ) : (
+                <ul className="risk-list">
+                  {risk.flags.map((f) => (
+                    <li key={f}>{flagText(f, lang)}</li>
+                  ))}
+                </ul>
+              )}
+              <p className="fineprint">{t.riskNote}</p>
             </section>
 
             {s.desc && (
@@ -71,35 +89,67 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
                 <blockquote className="quote" lang="en">
                   {s.desc}
                 </blockquote>
-                <p style={{ margin: "10px 0 0", fontSize: "0.82rem", color: "var(--muted)" }}>{t.originalNote}</p>
+                <p className="fineprint">{t.originalNote}</p>
               </section>
             )}
           </div>
 
-          <aside className="panel">
-            <dl className="facts">
-              <dt>{t.source}</dt>
-              <dd className="mono">{s.source}</dd>
-              <dt>Skill</dt>
-              <dd className="mono">{s.skillId}</dd>
-              <dt>{lang === "ko" ? "설치 수" : "Installs"}</dt>
-              <dd>
-                {fmtNum(s.installs, lang)} <span style={{ color: "var(--muted)", fontSize: "0.82rem" }}>({t.collected(s.collectedAt)})</span>
-              </dd>
-              {s.tools.length > 0 && (
-                <>
-                  <dt>{t.compat}</dt>
-                  <dd>{s.tools.join(", ")}</dd>
-                </>
-              )}
-            </dl>
-            <div className="links">
-              <a href={`https://skills.sh/${s.source}/${s.skillId}`} target="_blank" rel="noopener noreferrer">
-                {t.viewSkills} ↗
-              </a>
-              <a href={`https://github.com/${s.source}`} target="_blank" rel="noopener noreferrer">
-                {t.viewGithub} ↗
-              </a>
+          <aside className="detail-side">
+            <div className="panel sticky">
+              <h2>{t.installTitle}</h2>
+              <ol className="install-steps">
+                {t.installSteps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+              <div className="cmd cmd-lg">
+                <code>{cmd}</code>
+                <CopyButton text={cmd} label={t.copy} done={t.copied} />
+              </div>
+
+              <div className="stat-row">
+                {s.installs > 0 && (
+                  <div>
+                    <strong>{compactNum(s.installs, lang)}</strong>
+                    <span>{lang === "ko" ? "설치" : "installs"}</span>
+                  </div>
+                )}
+                {(s.stars ?? 0) > 0 && (
+                  <div>
+                    <strong>{compactNum(s.stars ?? 0, lang)}</strong>
+                    <span>{t.stars}</span>
+                  </div>
+                )}
+              </div>
+
+              <dl className="facts">
+                <dt>{t.owner}</dt>
+                <dd className="mono">{owner}</dd>
+                {s.installs > 0 && (
+                  <>
+                    <dt>{lang === "ko" ? "설치 수" : "Installs"}</dt>
+                    <dd>
+                      {fmtNum(s.installs, lang)} <span className="muted small">({t.collected(s.collectedAt)})</span>
+                    </dd>
+                  </>
+                )}
+                {s.tools.length > 0 && (
+                  <>
+                    <dt>{t.compat}</dt>
+                    <dd>{s.tools.join(", ")}</dd>
+                  </>
+                )}
+              </dl>
+              <div className="links">
+                {s.via !== "github" && (
+                  <a href={`https://skills.sh/${s.source}/${s.skillId}`} target="_blank" rel="noopener noreferrer">
+                    {t.viewSkills} ↗
+                  </a>
+                )}
+                <a href={`https://github.com/${s.source}`} target="_blank" rel="noopener noreferrer">
+                  {t.viewGithub} ↗
+                </a>
+              </div>
             </div>
           </aside>
         </div>
@@ -109,7 +159,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
             <div className="section-head">
               <h2>{t.relatedTitle}</h2>
             </div>
-            <div className="grid">
+            <div className="tiles">
               {similar.map((x) => (
                 <SkillCard key={x.id} skill={x} lang={lang} />
               ))}
