@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Icon } from "@/components/Icon";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CopyButton } from "@/components/CopyButton";
@@ -143,11 +144,11 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
               <div className="links">
                 {s.via !== "github" && (
                   <a href={`https://skills.sh/${s.source}/${s.skillId}`} target="_blank" rel="noopener noreferrer">
-                    {t.viewSkills} ↗
+                    {t.viewSkills} <Icon name="external" size={14} />
                   </a>
                 )}
                 <a href={`https://github.com/${s.source}`} target="_blank" rel="noopener noreferrer">
-                  {t.viewGithub} ↗
+                  {t.viewGithub} <Icon name="external" size={14} />
                 </a>
               </div>
             </div>

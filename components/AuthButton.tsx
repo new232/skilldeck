@@ -1,5 +1,6 @@
 "use client";
 
+import { Icon } from "./Icon";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import type { Lang } from "@/lib/i18n";
@@ -135,7 +136,7 @@ export function AuthButton({ lang }: { lang: Lang }) {
       >
         <div className="signin-body">
           <button type="button" className="signin-close btn-ghost" aria-label={c.close} onClick={() => dialog.current?.close()}>
-            ✕
+            <Icon name="close" size={18} />
           </button>
           <h2 id="signin-title">{c.title}</h2>
           <p className="muted">{c.lede}</p>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Icon } from "@/components/Icon";
 import { CopyButton } from "@/components/CopyButton";
 import { isLang, type Lang } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
@@ -88,7 +89,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
               )}
               {issueUrl && (
                 <a className="btn" href={issueUrl} target="_blank" rel="noopener noreferrer">
-                  {c.issue} ↗
+                  {c.issue} <Icon name="external" size={15} />
                 </a>
               )}
             </div>

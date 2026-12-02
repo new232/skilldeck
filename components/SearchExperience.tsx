@@ -1,5 +1,6 @@
 "use client";
 
+import { Icon } from "./Icon";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { skills } from "@/lib/catalog";
@@ -128,7 +129,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
                 }}
                 aria-label={t.clear}
               >
-                ✕
+                <Icon name="close" size={18} />
               </button>
             )}
             <button type="submit" className="btn">

@@ -147,11 +147,25 @@ select {
 .mono {
   font-family: var(--f-mono);
 }
+/* 움직임 줄이기: 위치·크기 움직임은 끄고, 색·투명도 변화는 남겨서 상태 변화는 계속 보여요 (emil-design-eng) */
 @media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none !important;
-    transition: none !important;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
+  }
+  .tile:hover,
+  .tile:focus-within,
+  .quest:hover,
+  .deck-card:hover,
+  .deck-card:focus-visible,
+  .provider:hover,
+  .searchbar:focus-within,
+  .tile:hover .tile-cover svg,
+  :is(.btn, .btn-outline, .pill, .chip, .provider, .copy):active {
+    transform: none !important;
   }
 }
 
@@ -2316,4 +2330,145 @@ dialog.signin {
   html {
     overscroll-behavior-y: none;
   }
+}
+
+/* ================================================================
+ * 디자인 스킬 반영 (GitHub: pbakaus/impeccable, emilkowalski/emil-design-eng)
+ * ================================================================ */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* 브라우저가 그리는 부분도 우리 색으로 (impeccable: browser surfaces) */
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+html {
+  caret-color: var(--accent);
+  accent-color: var(--accent);
+  scrollbar-color: var(--line-strong) transparent;
+}
+a {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1.5px;
+}
+.icon {
+  flex: none;
+  vertical-align: -0.15em;
+}
+.links a,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* 옆 막대 대신: 해결된 요청은 옅은 초록 바탕 + 체크 라벨 (impeccable: one-sided bar ban) */
+.quest::before {
+  display: none;
+}
+.quest {
+  padding-left: 18px;
+}
+.quest-solved {
+  background: color-mix(in srgb, var(--good-soft) 55%, var(--card));
+  border-color: color-mix(in srgb, var(--good) 30%, var(--line));
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* 누르면 눌린 느낌 (emil: buttons must feel responsive) */
+.btn,
+.btn-outline,
+.pill,
+.chip,
+.provider,
+.copy,
+.lang-switch a {
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms var(--ease-out);
+}
+:is(.btn, .btn-outline, .pill, .chip, .provider, .copy):active {
+  transform: scale(0.97);
+}
+
+/* 카드가 떠오르는 효과는 마우스가 있는 기기에서만 (emil: touch device hover) */
+.tile,
+.quest,
+.deck-card {
+  transition:
+    transform 180ms var(--ease-out),
+    box-shadow 180ms var(--ease-out),
+    border-color 160ms ease;
+}
+.tile-cover svg {
+  transition: transform 260ms var(--ease-out);
+}
+@media (hover: none) {
+  .tile:hover,
+  .quest:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .tile:hover .tile-cover svg {
+    transform: none;
+  }
+}
+.deck-card {
+  transition-duration: 240ms;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .deck-card {
+    animation-timing-function: var(--ease-out);
+  }
+}
+
+/* 로그인 창: 무에서 튀어나오지 않고 살짝 커지며 나타나요 (emil: never scale(0), @starting-style) */
+dialog.signin {
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out),
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+}
+dialog.signin[open] {
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  dialog.signin[open] {
+    opacity: 0;
+    transform: scale(0.96) translateY(6px);
+  }
+}
+dialog.signin::backdrop {
+  transition: opacity 200ms ease;
+}
+@starting-style {
+  dialog.signin[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* 손가락으로 누르기 충분한 크기 (impeccable audit: touch targets ≥ 24px) */
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  min-width: 32px;
 }

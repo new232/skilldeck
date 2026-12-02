@@ -1,5 +1,6 @@
 "use client";
 
+import { Icon } from "@/components/Icon";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -106,7 +107,12 @@ export function RequestList({ lang }: { lang: Lang }) {
                     {r.title}
                   </Link>
                   <div className="quest-meta">
-                    {r.status === "solved" && <span className="status status-solved">{t.solved}</span>}
+                    {r.status === "solved" && (
+                      <span className="status status-solved">
+                        <Icon name="check" size={13} />
+                        {t.solved}
+                      </span>
+                    )}
                     {r.topics.map((tag) => (
                       <span key={tag} className="badge">
                         {topicName(tag, lang)}
