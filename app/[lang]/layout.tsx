@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Bricolage_Grotesque, Do_Hyeon, IBM_Plex_Mono, IBM_Plex_Sans_KR } from "next/font/google";
+import { AuthButton } from "@/components/AuthButton";
 import { LangSwitch } from "@/components/LangSwitch";
+import { bt } from "@/lib/board";
 import { catalog } from "@/lib/catalog";
 import { dict, isLang, LANGS, type Lang } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
@@ -22,9 +24,12 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const l: Lang = isLang(lang) ? lang : "ko";
   const t = dict[l];
   return {
+    metadataBase: new URL(SITE.url),
     title: { default: `${SITE.name[l]} · ${t.tagline}`, template: `%s · ${SITE.name[l]}` },
     description: t.heroLede,
-    alternates: { languages: { ko: "/ko/", en: "/en/" } },
+    alternates: { canonical: `/${l}/`, languages: { ko: "/ko/", en: "/en/" } },
+    openGraph: { type: "website", siteName: SITE.name[l], title: `${SITE.name[l]} · ${t.tagline}`, description: t.heroLede, locale: l === "ko" ? "ko_KR" : "en_US" },
+    twitter: { card: "summary", title: SITE.name[l], description: t.heroLede },
   };
 }
 
@@ -50,15 +55,14 @@ export default async function LangLayout({ children, params }: { children: React
             <nav className="nav" aria-label="Main">
               <Link href={`/${lang}/`}>{t.navExplore}</Link>
               <Link href={`/${lang}/bundles/`}>{t.navBundles}</Link>
-              <Link href={`/${lang}/about/`} className="hide-sm">
+              <Link href={`/${lang}/requests/`}>{lang === "ko" ? "요청" : "Requests"}</Link>
+              <Link href={`/${lang}/about/`} className="hide-sm hide-md">
                 {t.navAbout}
               </Link>
             </nav>
             <div className="header-actions">
               <LangSwitch lang={lang} />
-              <Link href={`/${lang}/contact/`} className="btn-outline btn-sm hide-sm">
-                {t.navContact}
-              </Link>
+              <AuthButton lang={lang} />
             </div>
           </div>
         </header>
@@ -82,12 +86,14 @@ export default async function LangLayout({ children, params }: { children: React
               <strong>{t.footerAbout}</strong>
               <Link href={`/${lang}/`}>{t.navExplore}</Link>
               <Link href={`/${lang}/bundles/`}>{t.navBundles}</Link>
+              <Link href={`/${lang}/requests/`}>{bt[lang].board}</Link>
               <Link href={`/${lang}/about/`}>{t.navAbout}</Link>
             </nav>
             <nav className="footer-col" aria-label={t.footerHelp}>
               <strong>{t.footerHelp}</strong>
               <Link href={`/${lang}/contact/`}>{t.navContact}</Link>
               <Link href={`/${lang}/terms/`}>{t.navTerms}</Link>
+              <Link href={`/${lang}/privacy/`}>{lang === "ko" ? "개인정보처리방침" : "Privacy"}</Link>
             </nav>
           </div>
         </footer>

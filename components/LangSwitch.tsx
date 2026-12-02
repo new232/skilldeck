@@ -15,7 +15,8 @@ export function LangSwitch({ lang }: { lang: Lang }) {
   return (
     <div className="lang-switch" role="group" aria-label="Language">
       <Link href={to("ko")} aria-current={lang === "ko"} onClick={() => remember("ko")} lang="ko">
-        한국어
+        <span className="lang-long">한국어</span>
+        <span className="lang-short">KO</span>
       </Link>
       <Link href={to("en")} aria-current={lang === "en"} onClick={() => remember("en")} lang="en">
         EN

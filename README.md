@@ -26,22 +26,76 @@ npm run dev
 
 브라우저에서 http://localhost:3000 을 열어요.
 
-## 배포하기: Cloudflare Pages (상업적 이용 가능, 무료로 시작)
+## 배포하기 (처음 한 번, 약 30분)
 
 > Vercel 무료(Hobby) 플랜은 비상업용만 허용돼요. 수익을 낼 계획이면 Cloudflare Pages나 Vercel Pro를 쓰세요. 가입 전에 각 서비스 약관을 확인하세요.
 
-1. `lib/site.ts`에 서비스 이름, 문의 이메일, GitHub 저장소 주소를 채워요.
-2. 이 폴더를 GitHub 저장소로 올려요.
-3. [Cloudflare 대시보드](https://dash.cloudflare.com) → **Workers & Pages → Create → Pages → Connect to Git**에서 저장소를 골라요.
-4. 빌드 설정:
+### 1. 운영 정보 채우기
+
+`lib/site.ts`에 서비스 이름, 문의 이메일, GitHub 저장소 주소, 개인정보 보호책임자를 채워요. 비어 있으면 문의·개인정보 페이지에 "준비 중" 문구가 나가요.
+
+### 2. Supabase (요청 게시판용 데이터베이스와 로그인)
+
+1. [supabase.com](https://supabase.com)에서 새 프로젝트를 만들어요. 지역은 Northeast Asia (Seoul)을 추천해요.
+2. 데이터베이스 만들기: **SQL Editor**에서 `supabase/migrations/` 폴더의 SQL 파일을 **이름 순서대로** 붙여 넣고 실행해요. (또는 `npx supabase link` 후 `npx supabase db push`)
+3. 로그인 켜기 (Google + GitHub)
+
+   GitHub 로그인 켜기:
+   - GitHub → **Settings → Developer settings → OAuth Apps → New OAuth App**
+   - Homepage URL: 내 사이트 주소, Authorization callback URL: `https://<프로젝트ID>.supabase.co/auth/v1/callback`
+   - 만든 Client ID와 Client secret을 Supabase **Authentication → Sign In / Providers → GitHub**에 넣고 켜요.
+   Google 로그인 켜기:
+   - [Google Cloud Console](https://console.cloud.google.com) → **APIs & Services → OAuth consent screen**에서 앱 이름, 지원 이메일, 개인정보처리방침 주소(`https://내도메인/ko/privacy/`)를 넣고 **게시(Publish)** 해요.
+   - **Credentials → Create credentials → OAuth client ID → Web application**
+   - Authorized redirect URI: `https://<프로젝트ID>.supabase.co/auth/v1/callback`
+   - 만든 Client ID와 Client secret을 Supabase **Authentication → Sign In / Providers → Google**에 넣고 켜요.
+4. Supabase **Authentication → URL Configuration**에서 Site URL을 내 사이트 주소로, Redirect URLs에 `https://내도메인/**`를 넣어요.
+5. **Project Settings → API**에서 Project URL과 `anon` public 키를 복사해 둬요. (`service_role` 키는 절대 사이트에 넣지 마세요)
+6. 운영자 지정: 내 계정으로 사이트에 한 번 로그인한 뒤, SQL Editor에서 (로그인한 이메일로 찾아요)
+   ```sql
+   insert into public.admins (user_id) select id from auth.users where email = '내이메일@example.com';
+   ```
+   운영자는 숨김 처리(`update public.requests set hidden = true where id = ...`)와 신고 목록(`select * from public.reports`)을 볼 수 있어요.
+
+### 3. Cloudflare Pages
+
+1. 이 폴더를 GitHub 저장소로 올려요.
+2. [Cloudflare 대시보드](https://dash.cloudflare.com) → **Workers & Pages → Create → Pages → Connect to Git**에서 저장소를 골라요.
+3. 빌드 설정:
    | 항목 | 값 |
    |---|---|
    | Framework preset | Next.js (Static HTML Export) |
    | Build command | `npm run build` |
    | Build output directory | `out` |
-   | 환경변수 `NODE_VERSION` | `22` |
-5. **Save and Deploy**. 이후 main 브랜치에 커밋이 올라올 때마다 자동으로 다시 배포돼요.
+4. 환경변수 (Settings → Environment variables, Production):
+   | 이름 | 값 |
+   |---|---|
+   | `NODE_VERSION` | `22` |
+   | `NEXT_PUBLIC_SITE_URL` | `https://내도메인` |
+   | `NEXT_PUBLIC_SUPABASE_URL` | Supabase Project URL |
+   | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon 키 |
+
+   `NEXT_PUBLIC_DEV_EMAIL_LOGIN`은 **넣지 마세요** (로컬 테스트 전용).
+5. **Save and Deploy**. 이후 main에 커밋이 올라올 때마다 자동으로 다시 배포돼요.
 6. 내 도메인은 Pages 프로젝트의 **Custom domains**에서 연결해요.
+
+## 내 컴퓨터에서 게시판까지 테스트하기
+
+Docker가 켜져 있으면:
+
+```bash
+npx supabase start
+```
+
+`npx supabase status`에 나오는 API URL과 anon key로 `.env.local`을 만들어요 (git에 올라가지 않아요).
+
+```
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
+NEXT_PUBLIC_SUPABASE_ANON_KEY=...
+NEXT_PUBLIC_DEV_EMAIL_LOGIN=1
+```
+
+로컬에서는 GitHub 대신 이메일 링크로 로그인하고, 메일은 http://127.0.0.1:54324 에서 확인해요.
 
 ## 매주 자동 갱신 켜기
 
@@ -74,6 +128,11 @@ ANTHROPIC_API_KEY=... GITHUB_TOKEN=$(gh auth token) python3 scripts/refresh_cata
 
 자동 패턴 검사라서 놓치거나 잘못 표시할 수 있어요. 사이트 이용약관에 이 한계를 적어 두었어요.
 
+## 검색 방식
+
+`lib/korean.ts`의 가벼운 한국어 형태소 분석기가 조사와 어미를 떼서 줄기를 남기고(“요약해주는” → “요약”), 두 글자 조각으로 붙여 쓴 말도 이어요. `lib/search.ts`는 줄기 일치(희귀한 말일수록 높은 점수, BM25 방식), 주제 사전, 모델 이름을 합쳐 순위를 매겨요.
+
 ## 아직 없는 것
 
-- 인기 검색어 순위, 요청 게시판 같은 커뮤니티 기능: 계정과 데이터베이스(예: Supabase)가 필요해요.
+- 운영자 화면 (지금은 Supabase 대시보드에서 숨김·신고 확인)
+- 알림 (내 요청에 답이 달리면 알려주기), 제작자 프로필: 게시판 2단계

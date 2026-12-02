@@ -5,6 +5,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { skills } from "@/lib/catalog";
 import { dict, topicName, TOPICS, type Lang } from "@/lib/i18n";
 import { search, type Hit } from "@/lib/search";
+import { bt } from "@/lib/board";
+import Link from "next/link";
 import { SkillCard } from "./SkillCard";
 
 type Sort = "relevance" | "installs" | "stars";
@@ -175,7 +177,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
             {title}
             <span className="n">{t.results(shown.length)}</span>
           </h2>
-          {analysis && (analysis.topics.length > 0 || analysis.models.length > 0) && (
+          {analysis && (analysis.topics.length > 0 || analysis.models.length > 0 || analysis.keywords.length > 0) && (
             <div className="understood">
               <span>{t.understood}</span>
               {analysis.topics.map((tag) => (
@@ -184,6 +186,15 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
               {analysis.models.map((m) => (
                 <mark key={m}>{m}</mark>
               ))}
+              {analysis.keywords.length > 0 && (
+                <span className="keywords" title={lang === "ko" ? "형태소 분석으로 뽑은 핵심어" : "Keywords from the analysis"}>
+                  {analysis.keywords.map((k) => (
+                    <span key={k} className="kw">
+                      {k}
+                    </span>
+                  ))}
+                </span>
+              )}
             </div>
           )}
         </div>
@@ -206,6 +217,18 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
             {shown.slice(0, limit).map((h) => (
               <SkillCard key={h.skill.id} skill={h.skill} lang={lang} reasons={searching ? h.reasons : undefined} />
             ))}
+          </div>
+        )}
+
+        {searching && (
+          <div className="ask-cta">
+            <div>
+              <strong>{bt[lang].ask(urlQ)}</strong>
+              <p>{bt[lang].askLede}</p>
+            </div>
+            <Link href={`/${lang}/requests/new/?q=${encodeURIComponent(urlQ)}`} className="btn">
+              {bt[lang].newRequest}
+            </Link>
           </div>
         )}
 
