@@ -10,7 +10,7 @@ import { SkillCard } from "./SkillCard";
 type Sort = "relevance" | "installs" | "stars";
 const PAGE = 24;
 
-export function SearchExperience({ lang, heading }: { lang: Lang; heading: React.ReactNode }) {
+export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading: React.ReactNode; aside?: React.ReactNode }) {
   const t = dict[lang];
   const router = useRouter();
   const params = useSearchParams();
@@ -80,7 +80,8 @@ export function SearchExperience({ lang, heading }: { lang: Lang; heading: React
   return (
     <>
       <section className="hero">
-        <div className="wrap hero-inner">
+        <div className="wrap-wide hero-inner">
+          <div className="hero-copy">
           {heading}
           <form
             className="searchbar"
@@ -140,6 +141,8 @@ export function SearchExperience({ lang, heading }: { lang: Lang; heading: React
               </button>
             ))}
           </div>
+          </div>
+          {aside && <div className="hero-aside">{aside}</div>}
         </div>
       </section>
 

@@ -100,7 +100,7 @@ export const dict = {
     hintGeneral: (m: string) => `스킬은 SKILL.md라는 공통 형식이라, 대부분 ${m}를 포함한 여러 에이전트에서 그대로 쓸 수 있어요.`,
     hintUnknown: (w: string) => `‘${w}’라는 모델은 찾지 못했어요. 혹시 Hermes를 말씀하신 건가요?`,
     // 상세
-    back: "← 검색으로",
+    back: "검색으로 돌아가기",
     installTitle: "설치하기",
     installSteps: ["터미널(맥: 터미널 앱, 윈도우: PowerShell)을 열어요.", "아래 명령을 붙여넣고 Enter를 눌러요.", "어떤 에이전트에 설치할지 물어보면 쓰는 에이전트를 골라요."],
     original: "원문 설명",
@@ -115,7 +115,7 @@ export const dict = {
     // 꾸러미
     skillsInBundle: (n: number) => `스킬 ${n}개`,
     // 푸터
-    footerData: (n: number, d: string) => `skills.sh 인기 스킬 ${n}개 · ${d} 수집 · 매주 자동 갱신`,
+    footerData: (n: number, d: string) => `skills.sh와 GitHub에서 모은 스킬 ${n}개. ${d}에 수집했고 매주 월요일에 갱신해요.`,
     footerNote: "이 사이트는 skills.sh와 GitHub의 공개 정보를 모아 쉬운 말로 다시 정리해요. 스킬 자체는 각 제작자의 것이에요.",
   },
   en: {
@@ -180,7 +180,7 @@ export const dict = {
     hintHermes: "There are two things called ‘Hermes’: Nous Research's Hermes models and Hermes Agent, and the Hermes JavaScript engine in React Native apps. Skills that work with Hermes Agent come first.",
     hintGeneral: (m: string) => `Skills use a shared SKILL.md format, so most work as-is in many agents, including ${m}.`,
     hintUnknown: (w: string) => `We couldn't find a model called ‘${w}’. Did you mean Hermes?`,
-    back: "← Back to search",
+    back: "Back to search",
     installTitle: "Install",
     installSteps: ["Open a terminal (Mac: Terminal, Windows: PowerShell).", "Paste the command below and press Enter.", "When asked which agent to install it for, pick the one you use."],
     original: "Original description",
@@ -193,7 +193,7 @@ export const dict = {
     topicsLabel: "Topics",
     collected: (d: string) => `as of ${d}`,
     skillsInBundle: (n: number) => `${n} skills`,
-    footerData: (n: number, d: string) => `${n} popular skills from skills.sh · collected ${d} · refreshed weekly`,
+    footerData: (n: number, d: string) => `${n} skills gathered from skills.sh and GitHub. Collected ${d}, refreshed every Monday.`,
     footerNote: "This site gathers public information from skills.sh and GitHub and rewrites it in plain words. Each skill belongs to its author.",
   },
 } as const;

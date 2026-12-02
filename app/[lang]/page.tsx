@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Suspense } from "react";
+import { HeroDeck } from "@/components/HeroDeck";
 import { SearchExperience } from "@/components/SearchExperience";
 import { SkillCover } from "@/components/SkillCover";
 import { bundles, bundleSkills } from "@/lib/bundles";
-import { catalog } from "@/lib/catalog";
 import { dict, isLang, type Lang } from "@/lib/i18n";
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
@@ -13,18 +13,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
   const heading = (
     <>
-      <p className="eyebrow">{lang === "ko" ? `AI 에이전트 스킬 ${catalog.count}개를 쉬운 말로` : `${catalog.count} AI agent skills, in plain words`}</p>
-      <h1>
-        {lang === "ko" ? (
-          <>
-            무엇을 <span className="accent">하고 싶으세요?</span>
-          </>
-        ) : (
-          <>
-            What do you <span className="accent">want to do?</span>
-          </>
-        )}
-      </h1>
+      <h1>{lang === "ko" ? "무엇을 하고 싶으세요?" : "What do you want to do?"}</h1>
       <p className="lede">{t.heroLede}</p>
     </>
   );
@@ -32,7 +21,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   return (
     <>
       <Suspense fallback={<div style={{ height: 420 }} />}>
-        <SearchExperience lang={lang} heading={heading} />
+        <SearchExperience lang={lang} heading={heading} aside={<HeroDeck lang={lang} />} />
       </Suspense>
 
       <section className="section">
@@ -43,7 +32,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               <p className="section-lede">{t.bundlesLede}</p>
             </div>
             <Link href={`/${lang}/bundles/`} className="text-link">
-              {t.seeAll} →
+              {t.seeAll}
             </Link>
           </div>
           <div className="bundle-grid">

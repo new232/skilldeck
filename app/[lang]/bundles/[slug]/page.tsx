@@ -29,7 +29,7 @@ export default async function BundlePage({ params }: { params: Promise<Params> }
     <div className="page">
       <div className="wrap-wide">
         <Link href={`/${lang}/bundles/`} className="crumb">
-          ← {t.bundlesTitle}
+          {lang === "ko" ? "꾸러미 목록으로" : "All bundles"}
         </Link>
         <h1 className="page-title">{b[lang].title}</h1>
         <p className="page-lede">{b[lang].intro}</p>

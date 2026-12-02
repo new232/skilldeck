@@ -58,7 +58,7 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
         ))}
         <p style={{ marginTop: 32 }}>
           <Link href={`/${lang}/contact/`} className="text-link">
-            {c.contact} →
+            {c.contact}
           </Link>
         </p>
       </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { IBM_Plex_Mono, IBM_Plex_Sans_KR, Space_Grotesk } from "next/font/google";
+import { Bricolage_Grotesque, Do_Hyeon, IBM_Plex_Mono, IBM_Plex_Sans_KR } from "next/font/google";
 import { LangSwitch } from "@/components/LangSwitch";
 import { catalog } from "@/lib/catalog";
 import { dict, isLang, LANGS, type Lang } from "@/lib/i18n";
@@ -9,7 +9,8 @@ import { SITE } from "@/lib/site";
 import "../globals.css";
 
 const plexKr = IBM_Plex_Sans_KR({ weight: ["400", "500", "700"], subsets: ["latin"], variable: "--font-plex-kr", display: "swap", preload: false });
-const grotesk = Space_Grotesk({ weight: ["500", "700"], subsets: ["latin"], variable: "--font-grotesk", display: "swap" });
+const bricolage = Bricolage_Grotesque({ weight: ["500", "700", "800"], subsets: ["latin"], variable: "--font-bricolage", display: "swap" });
+const doHyeon = Do_Hyeon({ weight: "400", subsets: ["latin"], variable: "--font-dohyeon", display: "swap", preload: false });
 const plexMono = IBM_Plex_Mono({ weight: ["400", "500"], subsets: ["latin"], variable: "--font-plex-mono", display: "swap" });
 
 export function generateStaticParams() {
@@ -33,7 +34,7 @@ export default async function LangLayout({ children, params }: { children: React
   const lang: Lang = raw;
   const t = dict[lang];
   return (
-    <html lang={lang} className={`${plexKr.variable} ${grotesk.variable} ${plexMono.variable}`}>
+    <html lang={lang} className={`${plexKr.variable} ${bricolage.variable} ${doHyeon.variable} ${plexMono.variable}`}>
       <body>
         <header className="site-header">
           <div className="wrap-wide header-inner">

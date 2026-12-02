@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 
 const copy = {
   ko: {
-    title: "문의 · 삭제 요청",
+    title: "문의와 삭제 요청",
     lede: "스킬 제작자라면 목록에서 빼거나 설명을 고쳐 달라고 요청할 수 있어요. 잘못된 정보나 위험해 보이는 스킬 신고도 여기로 보내 주세요.",
     kinds: [
       ["삭제 요청", "내 스킬을 목록에서 빼 주세요."],
@@ -23,7 +23,7 @@ const copy = {
     sla: "보통 영업일 기준 7일 안에 답하고, 확인된 삭제 요청은 다음 주간 갱신 전에 반영해요.",
   },
   en: {
-    title: "Contact · Removal requests",
+    title: "Contact and removal requests",
     lede: "If you made a skill, you can ask us to remove it or fix its description. Please also report wrong information or skills that look harmful here.",
     kinds: [
       ["Removal", "Take my skill off the list."],
