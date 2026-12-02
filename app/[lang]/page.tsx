@@ -1,0 +1,69 @@
+import Link from "next/link";
+import { Suspense } from "react";
+import { SearchExperience } from "@/components/SearchExperience";
+import { bundles, bundleSkills } from "@/lib/bundles";
+import { dict, isLang, type Lang } from "@/lib/i18n";
+
+export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
+  const { lang: raw } = await params;
+  const lang: Lang = isLang(raw) ? raw : "ko";
+  const t = dict[lang];
+  const [before, highlight] = lang === "ko" ? ["무엇을 ", "하고 싶으세요?"] : ["What do you ", "want to do?"];
+
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap">
+          <h1>
+            {before}
+            <span className="mark">{highlight}</span>
+          </h1>
+          <p className="lede">{t.heroLede}</p>
+          <Suspense fallback={<div style={{ height: 260 }} />}>
+            <SearchExperience lang={lang} />
+          </Suspense>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <div className="section-head">
+            <h2>{t.bundlesTitle}</h2>
+            <Link href={`/${lang}/bundles/`}>{t.seeAll} →</Link>
+          </div>
+          <p className="section-lede">{t.bundlesLede}</p>
+          <div className="bundle-grid">
+            {bundles.map((b) => (
+              <Link key={b.slug} href={`/${lang}/bundles/${b.slug}/`} className="bundle-card">
+                <strong>{b[lang].title}</strong>
+                <span>{b[lang].sub}</span>
+                <em>{t.skillsInBundle(bundleSkills(b).length)} →</em>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ paddingTop: 8 }}>
+        <div className="wrap">
+          <div className="section-head">
+            <h2>{t.stepsTitle}</h2>
+          </div>
+          <div className="steps">
+            <div className="intro">
+              <h3>{t.whatIsSkill}</h3>
+              <p>{t.whatIsSkillBody}</p>
+            </div>
+            {t.steps.map(([h, p], i) => (
+              <div className="step" key={h}>
+                <span className="num">0{i + 1}</span>
+                <h3>{h}</h3>
+                <p>{p}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
