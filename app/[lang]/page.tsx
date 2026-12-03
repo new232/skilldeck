@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { HeroDeck } from "@/components/HeroDeck";
-import { SearchExperience } from "@/components/SearchExperience";
+import { SearchExperience, SearchFallback } from "@/components/SearchExperience";
 import { SkillCover } from "@/components/SkillCover";
 import { bundles, bundleSkills } from "@/lib/bundles";
 import { dict, isLang, type Lang } from "@/lib/i18n";
@@ -18,12 +18,8 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     </>
   );
 
-  return (
+  const browse = (
     <>
-      <Suspense fallback={<div style={{ height: 420 }} />}>
-        <SearchExperience lang={lang} heading={heading} aside={<HeroDeck lang={lang} />} />
-      </Suspense>
-
       <section className="section">
         <div className="wrap-wide">
           <div className="section-head">
@@ -78,5 +74,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
     </>
+  );
+  const props = { lang, heading, aside: <HeroDeck lang={lang} />, children: browse };
+
+  // 주소의 검색어를 읽는 부분만 브라우저에서 바꿔 그려요. 미리 만든 HTML에는 검색 전 화면이 그대로 들어가요.
+  return (
+    <Suspense fallback={<SearchFallback {...props} />}>
+      <SearchExperience {...props} />
+    </Suspense>
   );
 }

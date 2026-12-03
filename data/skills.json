@@ -25,7 +25,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/hyperframes",
@@ -52,7 +53,8 @@
      "network"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "designed-by-ai/skills/design-mobile-apps",
@@ -78,7 +80,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "vercel-labs/agent-browser/agent-browser",
@@ -104,7 +107,8 @@
      "global-install"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/media-use",
@@ -130,7 +134,8 @@
      "global-install"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/hyperframes-registry",
@@ -155,7 +160,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/grill-with-docs",
@@ -179,7 +185,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/improve-codebase-architecture",
@@ -202,7 +209,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/tdd",
@@ -226,7 +234,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/handoff",
@@ -250,7 +259,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "anthropics/skills/frontend-design",
@@ -274,7 +284,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "101-skills/superpowers/ai-video-generation",
@@ -297,7 +308,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/codebase-design",
@@ -320,7 +332,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/hyperframes-animation",
@@ -345,7 +358,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/diagnosing-bugs",
@@ -368,7 +382,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "remotion-dev/skills/remotion-best-practices",
@@ -393,7 +408,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/code-review",
@@ -416,7 +432,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "vercel-labs/agent-skills/vercel-react-best-practices",
@@ -440,7 +457,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "vercel-labs/agent-skills/web-design-guidelines",
@@ -465,7 +483,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/hyperframes-creative",
@@ -489,7 +508,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/research",
@@ -513,7 +533,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "leonxlnx/taste-skill/design-taste-frontend",
@@ -537,7 +558,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gencraft-labs/skills/video-edit",
@@ -560,7 +582,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gencraft-labs/skills/ai-image-generation",
@@ -583,7 +606,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gencraft-labs/skills/image-to-video",
@@ -608,7 +632,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "microsoft/azure-skills/azure-diagnostics",
@@ -632,7 +657,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "microsoft/azure-skills/azure-ai",
@@ -657,7 +683,8 @@
      "global-install"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/remotion-to-hyperframes",
@@ -681,7 +708,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/general-video",
@@ -704,7 +732,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "juliusbrussee/caveman/caveman",
@@ -727,7 +756,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/writing-for-agents",
@@ -751,7 +781,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/git-guardrails-claude-code",
@@ -777,7 +808,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/writing-beats",
@@ -800,7 +832,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/writing-shape",
@@ -823,7 +856,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/writing-fragments",
@@ -846,7 +880,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/product-launch-video",
@@ -870,7 +905,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/claude-handoff",
@@ -893,7 +929,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "heygen-com/hyperframes/figma",
@@ -919,7 +956,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "supabase/agent-skills/supabase-postgres-best-practices",
@@ -943,7 +981,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/emil-design-eng",
@@ -967,7 +1006,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
@@ -993,7 +1033,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "vercel-labs/agent-skills/vercel-composition-patterns",
@@ -1017,7 +1058,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "remotion-dev/skills/remotion-render",
@@ -1042,7 +1084,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "remotion-dev/skills/remotion-create",
@@ -1065,7 +1108,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "remotion-dev/skills/remotion-captions",
@@ -1089,7 +1133,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "remotion-dev/skills/remotion-markup",
@@ -1116,7 +1161,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "prisma/skills/prisma-client-api",
@@ -1140,7 +1186,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "leonxlnx/taste-skill/high-end-visual-design",
@@ -1164,7 +1211,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "juliusbrussee/caveman/caveman-compress",
@@ -1191,7 +1239,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obra/superpowers/brainstorming",
@@ -1217,7 +1266,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "pbakaus/impeccable/impeccable",
@@ -1242,7 +1292,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/pr-to-video",
@@ -1266,7 +1317,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/skill-creator",
@@ -1292,7 +1344,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "shadcn-ui/ui/shadcn",
@@ -1316,7 +1369,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "leonxlnx/taste-skill/minimalist-ui",
@@ -1340,7 +1394,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "microsoft/azure-skills/azure-rbac",
@@ -1363,7 +1418,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "leonxlnx/taste-skill/stitch-design-taste",
@@ -1386,7 +1442,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "supabase/agent-skills/supabase",
@@ -1412,7 +1469,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "stablyai/orca/orchestration",
@@ -1438,7 +1496,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "obra/superpowers/systematic-debugging",
@@ -1462,7 +1521,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/review-animations",
@@ -1486,7 +1546,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/animation-vocabulary",
@@ -1511,7 +1572,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obra/superpowers/writing-plans",
@@ -1534,7 +1596,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/improve-animations",
@@ -1558,7 +1621,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/writing-great-skills",
@@ -1582,7 +1646,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "heygen-com/hyperframes/style-sampling",
@@ -1605,7 +1670,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/find-animation-opportunities",
@@ -1629,7 +1695,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "coreyhaines31/marketingskills/copywriting",
@@ -1653,7 +1720,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obra/superpowers/subagent-driven-development",
@@ -1677,7 +1745,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "coreyhaines31/marketingskills/seo-audit",
@@ -1700,7 +1769,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "emilkowalski/skills/pick-ui-library",
@@ -1724,7 +1794,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/pptx",
@@ -1749,7 +1820,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obra/superpowers/dispatching-parallel-agents",
@@ -1773,7 +1845,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "obra/superpowers/writing-skills",
@@ -1798,7 +1871,8 @@
      "global-install"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obra/superpowers/using-git-worktrees",
@@ -1824,7 +1898,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "anthropics/skills/pdf",
@@ -1847,7 +1922,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "microsoft/playwright-cli/playwright-cli",
@@ -1873,7 +1949,8 @@
      "global-install"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/docx",
@@ -1898,7 +1975,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "mattpocock/skills/diagnose",
@@ -1921,7 +1999,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/webapp-testing",
@@ -1947,7 +2026,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/xlsx",
@@ -1973,7 +2053,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "tt-a1i/archify/archify",
@@ -1997,7 +2078,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "firebase/agent-skills/firebase-data-connect",
@@ -2021,7 +2103,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "coreyhaines31/marketingskills/ai-seo",
@@ -2044,7 +2127,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "coreyhaines31/marketingskills/programmatic-seo",
@@ -2067,7 +2151,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/skills/canvas-design",
@@ -2091,7 +2176,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "obsidianmd/obsidian-skills/obsidian-markdown",
@@ -2114,7 +2200,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "addyosmani/agent-skills/security-and-hardening",
@@ -2138,7 +2225,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "addyosmani/agent-skills/git-workflow-and-versioning",
@@ -2161,7 +2249,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "addyosmani/agent-skills/ci-cd-and-automation",
@@ -2187,7 +2276,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill/banner-design",
@@ -2212,7 +2302,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "github/awesome-copilot/git-commit",
@@ -2235,7 +2326,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "jane-o-o-o-o/agent-pulse-skill/agent-pulse",
@@ -2263,7 +2355,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "firecrawl/firecrawl-workflows/firecrawl-research-papers",
@@ -2288,7 +2381,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "callstackincubator/agent-skills/react-native-best-practices",
@@ -2312,7 +2406,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "software-mansion/argent/argent-react-native-profiler",
@@ -2337,7 +2432,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "firecrawl/firecrawl-workflows/firecrawl-knowledge-base",
@@ -2362,7 +2458,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "jimliu/baoyu-skills/baoyu-markdown-to-html",
@@ -2386,7 +2483,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "jimliu/baoyu-skills/baoyu-url-to-markdown",
@@ -2411,7 +2509,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "jimliu/baoyu-skills/baoyu-format-markdown",
@@ -2434,7 +2533,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "elevenlabs/skills/text-to-speech",
@@ -2460,7 +2560,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "higgsfield-ai/skills/higgsfield-game-generation",
@@ -2485,7 +2586,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "cloudai-x/threejs-skills/threejs-geometry",
@@ -2510,7 +2612,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "cloudai-x/threejs-skills/threejs-interaction",
@@ -2534,7 +2637,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/game-feel",
@@ -2558,7 +2662,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux",
@@ -2582,7 +2687,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "cloudai-x/threejs-skills/threejs-loaders",
@@ -2606,7 +2712,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "jimliu/baoyu-skills/baoyu-youtube-transcript",
@@ -2632,7 +2739,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "openclaw/openclaw/summarize",
@@ -2658,7 +2766,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/level-design",
@@ -2681,7 +2790,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/performance-optimization",
@@ -2705,7 +2815,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/audio-design",
@@ -2729,7 +2840,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/create-game-assets",
@@ -2755,7 +2867,8 @@
      "runs-scripts"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/camera-systems",
@@ -2779,7 +2892,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ai",
@@ -2802,7 +2916,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/save-systems",
@@ -2825,7 +2940,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/input-systems",
@@ -2848,7 +2964,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "elevenlabs/skills/speech-to-text",
@@ -2874,7 +2991,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-physics",
@@ -2898,7 +3016,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-3d-essentials",
@@ -2922,7 +3041,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "anthropics/claude-plugins-official/claude-md-improver",
@@ -2948,7 +3068,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/unity-physics",
@@ -2972,7 +3093,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "earthtojake/text-to-cad/cad",
@@ -2995,7 +3117,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "rohitg00/agentmemory/remember",
@@ -3018,7 +3141,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "blader/humanizer/humanizer",
@@ -3041,7 +3165,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "nomadamas/k-skill/hwp",
@@ -3065,7 +3190,8 @@
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "tw93/waza/read",
@@ -3093,7 +3219,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "firecrawl/anydoc/convert-documents-to-markdown",
@@ -3119,7 +3246,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "dontbesilent2025/dbskill/dbs-install-skill",
@@ -3148,7 +3276,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "affaan-m/ecc/hermes-imports",
@@ -3172,7 +3301,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "dontbesilent2025/dbskill/dbs-bridge",
@@ -3200,7 +3330,8 @@
     "level": "low",
     "flags": []
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "belt-sh/cli/belt",
@@ -3227,7 +3358,8 @@
      "api-key"
     ]
    },
-   "via": "skills.sh"
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "k-dense-ai/scientific-agent-skills/markitdown",
@@ -3255,7 +3387,8 @@
     ]
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "Yeachan-Heo/oh-my-codex/ask",
@@ -3282,7 +3415,8 @@
     "flags": []
    },
    "via": "github",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "feiskyer/claude-code-settings/codex-skill",
@@ -3311,7 +3445,8 @@
     ]
    },
    "via": "github",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "axtonliu/ai-pair/ai-pair",
@@ -3339,7 +3474,8 @@
     "flags": []
    },
    "via": "github",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
    "id": "cathrynlavery/codex-skill/codex",
@@ -3365,7 +3501,8 @@
     "flags": []
    },
    "via": "github",
-   "collectedAt": "2026-12-02"
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
   }
  ]
 }

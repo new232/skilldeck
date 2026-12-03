@@ -312,6 +312,8 @@ def enrich(it: dict) -> dict:
 
 def main() -> int:
     today = dt.date.today().isoformat()
+    # 이번 수집에서 처음 들어온 스킬은 모두 같은 시각을 받아요 (홈의 '새로 들어온 스킬' 줄)
+    run_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     old = json.loads(DATA.read_text(encoding="utf-8"))
     old_items = {it["id"]: it for it in old["items"]}
     dry = os.environ.get("DRY_RUN") == "1"
@@ -357,6 +359,7 @@ def main() -> int:
     for s in picked[:MAX_ITEMS] + gh_extra:
         if s["id"] in old_items:
             base = {**old_items[s["id"]]}
+            base.setdefault("firstSeen", base.get("collectedAt", today))
             if skills_sh_ok:
                 base["installs"] = s.get("installs", base["installs"])
             items.append(base if dry else enrich(base))
@@ -382,7 +385,7 @@ def main() -> int:
             "installs": s.get("installs", 0), "stars": info["stars"],
             "ko": entry["ko"].strip(), "en": entry["en"].strip(), "desc": desc[:240], "topics": entry["topics"][:3],
             "tools": entry["tools"], "official": s["source"].lower() in OFFICIAL, "scripts": info["scripts"],
-            "risk": info["risk"], "via": "github" if s in gh_extra else "skills.sh", "collectedAt": today,
+            "risk": info["risk"], "via": "github" if s in gh_extra else "skills.sh", "collectedAt": today, "firstSeen": run_at,
         })
         added.append(entry["ko"])
 

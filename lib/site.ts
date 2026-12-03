@@ -18,3 +18,6 @@ export const SITE = {
   /** 약관 시행일 */
   termsEffective: "2026-12-02",
 };
+
+/** 사이트가 하위 경로에 있을 때의 앞부분 (예: /skilldeck). Link·router는 알아서 붙이지만, 그냥 <a>나 스크립트 주소엔 직접 붙여야 해요 */
+export const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";

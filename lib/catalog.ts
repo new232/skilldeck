@@ -14,6 +14,8 @@ export type Skill = {
   official: boolean;
   scripts: boolean;
   collectedAt: string;
+  /** 처음 목록에 들어온 시각 (같은 수집 회차는 같은 값) */
+  firstSeen?: string;
   /** 저장소 GitHub 별 수 */
   stars?: number;
   /** 자동 보안 검사 결과 */

@@ -66,7 +66,10 @@ export default async function LangLayout({ children, params }: { children: React
               <span className="logo-text">{SITE.name[lang]}</span>
             </Link>
             <nav className="nav" aria-label="Main">
-              <Link href={`/${lang}/`}>{t.navExplore}</Link>
+              {/* 휴대폰에서는 로고가 같은 곳으로 가니까 숨겨요 */}
+              <Link href={`/${lang}/`} className="hide-xs">
+                {t.navExplore}
+              </Link>
               <Link href={`/${lang}/bundles/`}>{t.navBundles}</Link>
               <Link href={`/${lang}/requests/`}>{lang === "ko" ? "요청" : "Requests"}</Link>
               <Link href={`/${lang}/about/`} className="hide-sm hide-md">
@@ -94,7 +97,10 @@ export default async function LangLayout({ children, params }: { children: React
             </div>
             <nav className="footer-col" aria-label={t.footerAbout}>
               <strong>{t.footerAbout}</strong>
-              <Link href={`/${lang}/`}>{t.navExplore}</Link>
+              {/* 휴대폰에서는 로고가 같은 곳으로 가니까 숨겨요 */}
+              <Link href={`/${lang}/`} className="hide-xs">
+                {t.navExplore}
+              </Link>
               <Link href={`/${lang}/bundles/`}>{t.navBundles}</Link>
               <Link href={`/${lang}/requests/`}>{bt[lang].board}</Link>
               <Link href={`/${lang}/about/`}>{t.navAbout}</Link>

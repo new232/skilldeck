@@ -13,6 +13,7 @@ export type Scope = "skills" | "requests";
 
 type Option =
   | { kind: "recent"; label: string }
+  | { kind: "trend"; label: string }
   | { kind: "query"; label: string }
   | { kind: "topic"; tag: string; count: number }
   | { kind: "skill"; id: string; slug: string; label: string; sub: string };
@@ -25,11 +26,13 @@ export type SearchBoxHandle = { focus: () => void };
  */
 export const SearchBox = forwardRef<SearchBoxHandle, {
   lang: Lang;
+  /** 많이 찾는 검색어 (빈 검색창을 눌렀을 때 보여줘요) */
+  trends?: string[];
   value: string;
   onChange: (v: string) => void;
   onSubmit: (q: string, scope: Scope) => void;
   onPickTopic: (tag: string) => void;
-}>(function SearchBox({ lang, value, onChange, onSubmit, onPickTopic }, ref) {
+}>(function SearchBox({ lang, trends = [], value, onChange, onSubmit, onPickTopic }, ref) {
   const t = dict[lang];
   const router = useRouter();
   const [scope, setScope] = useState<Scope>("skills");
@@ -54,7 +57,11 @@ export const SearchBox = forwardRef<SearchBoxHandle, {
 
   const options = useMemo<Option[]>(() => {
     const q = value.trim();
-    if (!q) return recent.map((label) => ({ kind: "recent" as const, label }));
+    if (!q) {
+      const rs = recent.map((label) => ({ kind: "recent" as const, label }));
+      const ts = trends.filter((x) => !recent.includes(x)).slice(0, 6).map((label) => ({ kind: "trend" as const, label }));
+      return [...rs, ...ts];
+    }
     const { analysis, hits } = search(skills, q);
     const lower = q.toLowerCase();
     const topicSet = new Set(analysis.topics);
@@ -62,13 +69,13 @@ export const SearchBox = forwardRef<SearchBoxHandle, {
     const topics = [...topicSet].slice(0, 3).map((tag) => ({ kind: "topic" as const, tag, count: skills.filter((s) => s.topics.includes(tag)).length }));
     const sk = scope === "skills" ? hits.slice(0, 4).map((h) => ({ kind: "skill" as const, id: h.skill.id, slug: slugOf(h.skill), label: title(h.skill, lang), sub: `${h.skill.source}/${h.skill.skillId}` })) : [];
     return [{ kind: "query" as const, label: q }, ...topics, ...sk];
-  }, [value, recent, scope, lang]);
+  }, [value, recent, scope, lang, trends]);
 
   useEffect(() => setActive(-1), [value, open]);
 
   const choose = (o: Option) => {
     setOpen(false);
-    if (o.kind === "recent" || o.kind === "query") {
+    if (o.kind === "recent" || o.kind === "trend" || o.kind === "query") {
       onChange(o.label);
       onSubmit(o.label, scope);
     } else if (o.kind === "topic") onPickTopic(o.tag);
@@ -79,6 +86,7 @@ export const SearchBox = forwardRef<SearchBoxHandle, {
   const optId = (i: number) => `${listId}-opt-${i}`;
   const groupLabel: Record<Option["kind"], string> = {
     recent: lang === "ko" ? "최근 검색" : "Recent",
+    trend: lang === "ko" ? "요즘 많이 찾는" : "Trending",
     query: lang === "ko" ? "검색" : "Search",
     topic: lang === "ko" ? "주제" : "Topics",
     skill: lang === "ko" ? "스킬 바로가기" : "Go to skill",
@@ -200,6 +208,14 @@ export const SearchBox = forwardRef<SearchBoxHandle, {
                       <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" aria-hidden="true">
                         <circle cx="10" cy="10" r="7" />
                         <path d="M10 6v4l3 2" />
+                      </svg>
+                      <span>{o.label}</span>
+                    </>
+                  )}
+                  {o.kind === "trend" && (
+                    <>
+                      <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M3 14l5-5 3 3 6-6M12 6h5v5" />
                       </svg>
                       <span>{o.label}</span>
                     </>

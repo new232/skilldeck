@@ -8,22 +8,41 @@ import { skills } from "@/lib/catalog";
 import { AGENT_FILTERS, EMPTY_FILTERS, matches, panelCount, pushRecent, readFilters, writeFilters, type Filters } from "@/lib/filters";
 import { dict, topicName, TOPICS, type Lang } from "@/lib/i18n";
 import { search, type Hit } from "@/lib/search";
+import { logSearch, trendModels, useTrends } from "@/lib/trends";
 import { FilterPanel, type FilterPanelHandle } from "./search/FilterPanel";
 import { SearchBox, type Scope, type SearchBoxHandle } from "./search/SearchBox";
 import { SkillCard } from "./SkillCard";
 
 type Sort = "relevance" | "installs" | "stars";
-const PAGE = 24;
-const HOME_PREVIEW = 8; // 검색 전 홈에서는 두 줄만 보여주고 꾸러미·사용법이 바로 보이게 (Figma 시안 A)
+const PAGE = 24; // 무한 스크롤: 바닥 근처에 오면 24개씩 더 붙여요
+const HOME_PREVIEW = 8; // 검색 전 홈: 카드 두 줄 → 꾸러미 → 사용법. "모두 보기"를 누르면 무한 스크롤
 
 /**
  * 비핸스 홈처럼: 히어로 바로 아래 고정 검색 바
  * [필터] [검색 대상 ▾ | 검색창 + 제안] [정렬]  /  아래 줄에 주제 칩
  */
-export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading: React.ReactNode; aside?: React.ReactNode }) {
+type Props = { lang: Lang; heading: React.ReactNode; aside?: React.ReactNode; children?: React.ReactNode };
+
+export function SearchExperience(props: Props) {
+  return <SearchView {...props} params={useSearchParams()} />;
+}
+
+const NO_PARAMS = new URLSearchParams();
+/** 미리 만든 HTML에 들어가는 첫 화면 (검색 전 상태). 자바스크립트가 뜨기 전에도 카드가 보여요. */
+export function SearchFallback(props: Props) {
+  return <SearchView {...props} params={NO_PARAMS} />;
+}
+
+/**
+ * children: 검색·필터 전에만 보이는 홈 둘러보기 영역 (꾸러미, 사용법). 카드 미리보기 아래에 붙어요.
+ */
+function SearchView({ lang, heading, aside, children, params }: Props & { params: URLSearchParams }) {
   const t = dict[lang];
   const router = useRouter();
-  const params = useSearchParams();
+  const trends = useTrends(lang);
+  const models = trends ? trendModels(trends) : [];
+  const [stuck, setStuck] = useState(false);
+  const stickRef = useRef<HTMLDivElement>(null);
   const urlQ = params.get("q") ?? "";
   const filters = readFilters(params);
   const pSort = params.get("sort");
@@ -33,14 +52,20 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
   const searching = Boolean(urlQ.trim());
   const filtering = panelCount(filters) > 0;
   const browsing = !searching && !filtering;
-  const [limit, setLimit] = useState(browsing ? HOME_PREVIEW : PAGE);
+  const [limit, setLimit] = useState(PAGE);
+  const [expanded, setExpanded] = useState(false);
+  const preview = browsing && !expanded;
+  const sentinelRef = useRef<HTMLDivElement>(null);
   const boxRef = useRef<SearchBoxHandle>(null);
   const panelRef = useRef<FilterPanelHandle>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => setDraft(urlQ), [urlQ]);
   const filterKey = params.toString();
-  useEffect(() => setLimit(browsing ? HOME_PREVIEW : PAGE), [filterKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    setLimit(PAGE);
+    setExpanded(false);
+  }, [filterKey]);
 
   // "/" 키로 검색창에 바로 들어가기
   useEffect(() => {
@@ -54,6 +79,30 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  // 바닥 600px 전에 다음 묶음을 붙여요. 붙인 뒤에도 보이면 다시 불러요.
+  const total = useRef(0);
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || preview || limit >= total.current) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) setLimit((n) => Math.min(n + PAGE, total.current));
+      },
+      { rootMargin: "600px 0px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [limit, filterKey, preview]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 검색 바가 위에 붙으면 주제 줄을 접어 한 줄로 (화면을 덜 가려요)
+  useEffect(() => {
+    const el = stickRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => setStuck(!e.isIntersecting && e.boundingClientRect.top < 80), { rootMargin: "-65px 0px 0px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
   const replace = (mut: (sp: URLSearchParams) => void, scroll = false) => {
     const sp = new URLSearchParams(params.toString());
     mut(sp);
@@ -65,6 +114,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
   const setSort = (s: Sort) => replace((sp) => (s === "relevance" ? sp.delete("sort") : sp.set("sort", s)));
   const submit = (q: string, scope: Scope) => {
     pushRecent(q);
+    logSearch(q, lang);
     if (scope === "requests") {
       router.push(`/${lang}/requests/${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ""}`);
       return;
@@ -99,13 +149,15 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
     return list;
   }, [base, filterKey, effectiveSort]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  total.current = shown.length;
+
   const notices: string[] = [];
   if (analysis?.models.includes("Hermes")) notices.push(t.hintHermes);
   const others = analysis?.models.filter((m) => m !== "Hermes") ?? [];
   if (others.length) notices.push(t.hintGeneral(others.join(", ")));
   if (analysis?.unknownModel) notices.push(t.hintUnknown(analysis.unknownModel));
 
-  const title = searching ? t.resultsFor(urlQ) : filters.topics.length === 1 && !filtering ? topicName(filters.topics[0], lang) : filtering ? (lang === "ko" ? "필터 결과" : "Filtered") : t.popular;
+  const title = searching ? t.resultsFor(urlQ) : filters.topics.length === 1 && panelCount(filters) === 1 ? topicName(filters.topics[0], lang) : filtering ? (lang === "ko" ? "필터 결과" : "Filtered") : t.popular;
   const nPanel = panelCount(filters);
   const chipTopics = Object.keys(TOPICS).filter((k) => (topicCounts.get(k) ?? 0) > 0 || filters.topics.includes(k));
 
@@ -124,27 +176,43 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
           <div className="hero-copy">
             {heading}
             <div className="examples">
-              <span className="examples-label">{t.tryThese}</span>
-              {t.examples.map((ex) => (
-                <button
-                  key={ex}
-                  type="button"
-                  className="chip"
-                  onClick={() => {
-                    setDraft(ex);
-                    submit(ex, "skills");
-                  }}
-                >
-                  {ex}
-                </button>
-              ))}
+              {trends && trends.length > 0 ? (
+                <>
+                  <span className="examples-label">{lang === "ko" ? "요즘 많이 찾는" : "Trending"}</span>
+                  {trends.slice(0, 6).map((r) => (
+                    <button key={r.q} type="button" className="chip trend" onClick={() => submit(r.q, "skills")}>
+                      {r.q}
+                    </button>
+                  ))}
+                  {models.length > 0 && (
+                    <span className="trend-models">
+                      {lang === "ko" ? "많이 찾는 모델" : "Top models"}
+                      {models.map((m) => (
+                        <button key={m.name} type="button" className="chip model" onClick={() => submit(lang === "ko" ? `${m.name} 모델에 맞는 스킬` : `skills for ${m.name}`, "skills")} translate="no">
+                          {m.name}
+                        </button>
+                      ))}
+                    </span>
+                  )}
+                </>
+              ) : (
+                <>
+                  <span className="examples-label">{t.tryThese}</span>
+                  {t.examples.slice(0, 4).map((ex) => (
+                    <button key={ex} type="button" className="chip" onClick={() => submit(ex, "skills")}>
+                      {ex}
+                    </button>
+                  ))}
+                </>
+              )}
             </div>
           </div>
           {aside && <div className="hero-aside">{aside}</div>}
         </div>
       </section>
 
-      <div className="filterbar">
+      <div ref={stickRef} aria-hidden="true" />
+      <div className={`filterbar${stuck ? " is-stuck" : ""}`}>
         <div className="wrap-wide">
           <div className="filterbar-main">
             <button type="button" className={`filter-btn${nPanel ? " on" : ""}`} onClick={() => panelRef.current?.open()} aria-haspopup="dialog">
@@ -154,7 +222,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
               <span>{lang === "ko" ? "필터" : "Filters"}</span>
               {nPanel > 0 && <span className="filter-count">{nPanel}</span>}
             </button>
-            <SearchBox ref={boxRef} lang={lang} value={draft} onChange={setDraft} onSubmit={submit} onPickTopic={(tag) => setFilters({ ...filters, topics: [tag] })} />
+            <SearchBox ref={boxRef} lang={lang} trends={trends?.map((r) => r.q)} value={draft} onChange={setDraft} onSubmit={submit} onPickTopic={(tag) => setFilters({ ...filters, topics: [tag] })} />
             <label className="sort-select">
               <span className="sr-only">{t.sortBy}</span>
               <select id="sort" value={effectiveSort} onChange={(e) => setSort(e.target.value as Sort)}>
@@ -244,7 +312,7 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
           </div>
         ) : (
           <div className="tiles">
-            {shown.slice(0, limit).map((h) => (
+            {shown.slice(0, preview ? HOME_PREVIEW : limit).map((h) => (
               <SkillCard key={h.skill.id} skill={h.skill} lang={lang} reasons={searching ? h.reasons : undefined} />
             ))}
           </div>
@@ -262,14 +330,35 @@ export function SearchExperience({ lang, heading, aside }: { lang: Lang; heading
           </div>
         )}
 
-        {shown.length > limit && (
+        {preview && shown.length > HOME_PREVIEW && (
           <div className="load-more">
-            <button type="button" className="btn-outline" onClick={() => setLimit((n) => (n < PAGE ? PAGE : n + PAGE))}>
-              {browsing && limit === HOME_PREVIEW ? (lang === "ko" ? `스킬 ${shown.length}개 모두 보기` : `See all ${shown.length} skills`) : `${t.loadMore} (${shown.length - limit})`}
+            <button type="button" className="btn-outline" onClick={() => setExpanded(true)}>
+              {lang === "ko" ? `스킬 ${shown.length}개 모두 보기` : `See all ${shown.length} skills`}
             </button>
           </div>
         )}
+
+        {!preview && shown.length > PAGE && (
+          <div className="scroll-end" ref={sentinelRef} role="status">
+            {shown.length > limit ? (
+              <>
+                <span className="scroll-dots" aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                {lang === "ko" ? `${shown.length}개 중 ${limit}개` : `${limit} of ${shown.length}`}
+              </>
+            ) : lang === "ko" ? (
+              `${shown.length}개를 모두 봤어요`
+            ) : (
+              `That's all ${shown.length}`
+            )}
+          </div>
+        )}
       </section>
+
+      {preview && children}
     </>
   );
 }

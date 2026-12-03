@@ -29,7 +29,9 @@ def qs(page: Page) -> dict[str, list[str]]:
 
 
 def no_overflow(page: Page) -> bool:
-    return page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+    # 휴대폰 흉내 모드에서는 내용이 넘치면 innerWidth도 같이 커지므로, 정한 화면 폭과 비교해요
+    width = page.viewport_size["width"] if page.viewport_size else 375
+    return page.evaluate(f"document.documentElement.scrollWidth <= {width} + 1")
 
 
 with sync_playwright() as p:
@@ -78,6 +80,16 @@ with sync_playwright() as p:
     page.reload()
     page.wait_for_load_state("networkidle")
     check("정렬 → 새로고침해도 유지", page.locator("#sort").input_value() == "stars")
+
+    # 4-0. 무한 스크롤: 더 보기 버튼 없이 바닥에 가면 이어서 붙어요
+    page.goto(BASE + "/ko/")
+    page.wait_for_load_state("networkidle")
+    check("홈: 카드 8개 → 모두 보기 버튼", page.locator(".tiles .tile").count() == 8 and page.locator(".load-more button").count() == 1)
+    page.locator(".load-more button").click()
+    first = page.locator(".tiles .tile").count()
+    page.locator(".scroll-end").scroll_into_view_if_needed()
+    page.wait_for_function(f"document.querySelectorAll('.tiles .tile').length > {first}")
+    check("무한 스크롤: 바닥에서 더 불러옴", page.locator(".tiles .tile").count() > first and page.locator(".load-more").count() == 0 and page.locator(".bundle-grid").count() == 0, str(first))
 
     # 4-1. 비핸스식 검색: 입력하면 제안이 펼쳐지고, 최근 검색이 남아요
     page.goto(BASE + "/ko/")

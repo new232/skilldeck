@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LogoMark } from "@/components/Logo";
+import { BASE } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = { title: "페이지를 찾을 수 없어요 · Page not found" };
@@ -10,7 +11,7 @@ export default function GlobalNotFound() {
     <html lang="ko">
       <body>
         <main className="nf">
-          <a href="/ko/" className="logo" aria-label="스킬덱 홈">
+          <a href={`${BASE}/ko/`} className="logo" aria-label="스킬덱 홈">
             <LogoMark size={40} />
           </a>
           <p className="nf-code">404</p>
@@ -20,18 +21,18 @@ export default function GlobalNotFound() {
             <br />
             <span lang="en">This page isn’t in the deck. Try searching for what you want to do.</span>
           </p>
-          <form action="/ko/" method="get" className="searchbar nf-search" role="search">
+          <form action={`${BASE}/ko/`} method="get" className="searchbar nf-search" role="search">
             <input type="search" name="q" placeholder="예: 토큰 줄이는 스킬…" aria-label="스킬 검색" autoComplete="off" />
             <button type="submit" className="btn">
               찾기
             </button>
           </form>
           <p className="nf-links">
-            <a href="/ko/">한국어 홈</a>
-            <a href="/en/" lang="en">
+            <a href={`${BASE}/ko/`}>한국어 홈</a>
+            <a href={`${BASE}/en/`} lang="en">
               English home
             </a>
-            <a href="/ko/requests/">요청 게시판</a>
+            <a href={`${BASE}/ko/requests/`}>요청 게시판</a>
           </p>
         </main>
       </body>
