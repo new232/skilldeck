@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-14",
  "source": "skills.sh 검색 API + GitHub",
- "count": 125,
+ "count": 123,
  "items": [
   {
    "id": "vercel-labs/skills/find-skills",
    "name": "find-skills",
    "source": "vercel-labs/skills",
    "skillId": "find-skills",
-   "installs": 4704710,
+   "installs": 4804259,
    "ko": "\"이런 거 하는 스킬 있어?\"라고 물으면 맞는 스킬을 찾아 설치까지 도와줘요",
    "desc": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is look",
    "topics": [
@@ -20,7 +20,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Ask \"is there a skill for this?\" and it finds one and helps you install it",
-   "stars": 42615,
+   "stars": 43633,
    "risk": {
     "level": "low",
     "flags": []
@@ -33,7 +33,7 @@
    "name": "design-mobile-apps",
    "source": "designed-by-ai/skills",
    "skillId": "design-mobile-apps",
-   "installs": 1859451,
+   "installs": 2002341,
    "ko": "모바일 앱 화면을 디자인하고 React Native나 HTML로 옮겨요",
    "desc": "Design mobile app screens with Sleek, edit Sleek projects, and implement their designs in React Native or HTML.",
    "topics": [
@@ -45,7 +45,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Design mobile app screens and turn them into React Native or HTML",
-   "stars": 53,
+   "stars": 64,
    "risk": {
     "level": "medium",
     "flags": [
@@ -60,7 +60,7 @@
    "name": "agent-browser",
    "source": "vercel-labs/agent-browser",
    "skillId": "agent-browser",
-   "installs": 1815072,
+   "installs": 1952111,
    "ko": "AI가 브라우저를 직접 조작해요. 페이지 이동, 폼 입력, 클릭, 스크린샷",
    "desc": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Tri",
    "topics": [
@@ -72,7 +72,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Lets the AI drive a browser: open pages, fill forms, click, take screenshots",
-   "stars": 55759,
+   "stars": 56265,
    "risk": {
     "level": "medium",
     "flags": [
@@ -87,7 +87,7 @@
    "name": "media-use",
    "source": "heygen-com/hyperframes",
    "skillId": "media-use",
-   "installs": 1723623,
+   "installs": 1805213,
    "ko": "영상에 들어갈 음악, 효과음, 이미지, 아이콘, 내레이션을 구하거나 만들어요",
    "desc": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also f",
    "topics": [
@@ -99,7 +99,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Find or make music, sound effects, images, icons and voiceover for a video",
-   "stars": 96796,
+   "stars": 102765,
    "risk": {
     "level": "medium",
     "flags": [
@@ -115,7 +115,7 @@
    "name": "hyperframes-registry",
    "source": "heygen-com/hyperframes",
    "skillId": "hyperframes-registry",
-   "installs": 1591085,
+   "installs": 1670098,
    "ko": "영상용 전환·자막·타이틀·차트 블록 약 450개를 가져다 쓸 수 있어요",
    "desc": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines",
    "topics": [
@@ -128,7 +128,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "About 450 ready-made video blocks: transitions, captions, titles, charts",
-   "stars": 96796,
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -141,7 +141,7 @@
    "name": "tdd",
    "source": "mattpocock/skills",
    "skillId": "tdd",
-   "installs": 1327140,
+   "installs": 1355208,
    "ko": "테스트를 먼저 쓰고 기능을 만드는 방식(TDD)으로 개발해요",
    "desc": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
    "topics": [
@@ -153,7 +153,32 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Build features test-first (test-driven development)",
-   "stars": 341469,
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "anthropics/skills/frontend-design",
+   "name": "frontend-design",
+   "source": "anthropics/skills",
+   "skillId": "frontend-design",
+   "installs": 1251216,
+   "ko": "뻔하지 않은 디자인의 웹 화면을 만들게 해줘요. 글꼴, 색, 분위기까지",
+   "desc": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+   "topics": [
+    "웹",
+    "디자인"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Makes web pages with a distinctive look: fonts, colors and mood",
+   "stars": 207933,
    "risk": {
     "level": "low",
     "flags": []
@@ -166,8 +191,8 @@
    "name": "handoff",
    "source": "mattpocock/skills",
    "skillId": "handoff",
-   "installs": 1221062,
-   "stars": 341469,
+   "installs": 1247905,
+   "stars": 346821,
    "ko": "지금 대화를 정리해서 다른 에이전트가 이어받을 수 있게 넘겨줘요",
    "en": "Packs the current conversation into a handoff doc another agent can pick up",
    "desc": "Compact the current conversation into a handoff document for another agent to pick up.",
@@ -187,36 +212,11 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "anthropics/skills/frontend-design",
-   "name": "frontend-design",
-   "source": "anthropics/skills",
-   "skillId": "frontend-design",
-   "installs": 1218173,
-   "ko": "뻔하지 않은 디자인의 웹 화면을 만들게 해줘요. 글꼴, 색, 분위기까지",
-   "desc": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
-   "topics": [
-    "웹",
-    "디자인"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Makes web pages with a distinctive look: fonts, colors and mood",
-   "stars": 205254,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "101-skills/superpowers/ai-video-generation",
    "name": "ai-video-generation",
    "source": "101-skills/superpowers",
    "skillId": "ai-video-generation",
-   "installs": 1130000,
+   "installs": 1157086,
    "ko": "Veo, Kling 등 40개 넘는 AI 모델로 영상을 생성해요",
    "desc": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4, Runway Gen-4.5, FLUX 3 Video, HappyHorse 1.0, Wan 2.7, Grok Imagine Video 1.5, P-Vi",
    "topics": [
@@ -227,31 +227,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Generate videos with 40+ AI models such as Veo and Kling",
-   "stars": 40,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "mattpocock/skills/codebase-design",
-   "name": "codebase-design",
-   "source": "mattpocock/skills",
-   "skillId": "codebase-design",
-   "installs": 1042724,
-   "ko": "코드를 모듈 단위로 잘 나누는 설계 원칙과 용어를 알려줘요",
-   "desc": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs th",
-   "topics": [
-    "개발"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Principles and vocabulary for splitting code into good modules",
-   "stars": 341469,
+   "stars": 43,
    "risk": {
     "level": "low",
     "flags": []
@@ -264,7 +240,7 @@
    "name": "remotion-best-practices",
    "source": "remotion-dev/skills",
    "skillId": "remotion-best-practices",
-   "installs": 1018167,
+   "installs": 1078515,
    "ko": "코드로 영상을 만드는 Remotion의 공식 스킬 모음 입구",
    "desc": "Router for all Remotion skills",
    "topics": [
@@ -275,7 +251,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Entry point to the official Remotion skills for making video with code",
-   "stars": 8912,
+   "stars": 9334,
    "risk": {
     "level": "medium",
     "flags": [
@@ -286,11 +262,35 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
+   "id": "mattpocock/skills/codebase-design",
+   "name": "codebase-design",
+   "source": "mattpocock/skills",
+   "skillId": "codebase-design",
+   "installs": 1071058,
+   "ko": "코드를 모듈 단위로 잘 나누는 설계 원칙과 용어를 알려줘요",
+   "desc": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs th",
+   "topics": [
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Principles and vocabulary for splitting code into good modules",
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
    "id": "mattpocock/skills/diagnosing-bugs",
    "name": "diagnosing-bugs",
    "source": "mattpocock/skills",
    "skillId": "diagnosing-bugs",
-   "installs": 1016139,
+   "installs": 1042618,
    "ko": "잘 안 잡히는 버그와 느려짐의 원인을 단계적으로 찾아요",
    "desc": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
    "topics": [
@@ -301,33 +301,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Tracks down hard bugs and slowdowns step by step",
-   "stars": 341469,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "heygen-com/hyperframes/hyperframes-animation",
-   "name": "hyperframes-animation",
-   "source": "heygen-com/hyperframes",
-   "skillId": "hyperframes-animation",
-   "installs": 1005920,
-   "ko": "영상 속 움직임, 장면 전환, 모션 디자인 기법을 모아 놓은 스킬",
-   "desc": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven…",
-   "topics": [
-    "애니메이션",
-    "이펙트",
-    "영상"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Motion, scene transitions and motion-design techniques for video",
-   "stars": 96796,
+   "stars": 346821,
    "risk": {
     "level": "low",
     "flags": []
@@ -340,7 +314,7 @@
    "name": "code-review",
    "source": "mattpocock/skills",
    "skillId": "code-review",
-   "installs": 981096,
+   "installs": 1009455,
    "ko": "바뀐 코드를 규칙 준수와 버그 두 가지 기준으로 리뷰해요",
    "desc": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?).",
    "topics": [
@@ -351,7 +325,33 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Reviews changed code for rule-following and for bugs",
-   "stars": 341469,
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "heygen-com/hyperframes/hyperframes-animation",
+   "name": "hyperframes-animation",
+   "source": "heygen-com/hyperframes",
+   "skillId": "hyperframes-animation",
+   "installs": 1006072,
+   "ko": "영상 속 움직임, 장면 전환, 모션 디자인 기법을 모아 놓은 스킬",
+   "desc": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven…",
+   "topics": [
+    "애니메이션",
+    "이펙트",
+    "영상"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Motion, scene transitions and motion-design techniques for video",
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -364,7 +364,7 @@
    "name": "vercel-react-best-practices",
    "source": "vercel-labs/agent-skills",
    "skillId": "vercel-react-best-practices",
-   "installs": 965639,
+   "installs": 986597,
    "ko": "Vercel이 정리한 React·Next.js 성능 최적화 지침",
    "desc": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js…",
    "topics": [
@@ -376,7 +376,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Vercel's performance guidelines for React and Next.js",
-   "stars": 35566,
+   "stars": 35921,
    "risk": {
     "level": "low",
     "flags": []
@@ -389,7 +389,7 @@
    "name": "web-design-guidelines",
    "source": "vercel-labs/agent-skills",
    "skillId": "web-design-guidelines",
-   "installs": 950599,
+   "installs": 979059,
    "ko": "내 화면이 웹 UI 지침과 접근성을 지키는지 점검해요",
    "desc": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
    "topics": [
@@ -402,7 +402,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Checks your pages against web UI guidelines and accessibility",
-   "stars": 35566,
+   "stars": 35921,
    "risk": {
     "level": "low",
     "flags": []
@@ -415,7 +415,7 @@
    "name": "hyperframes-creative",
    "source": "heygen-com/hyperframes",
    "skillId": "hyperframes-creative",
-   "installs": 917639,
+   "installs": 917786,
    "ko": "영상의 색, 글꼴, 내레이션, 장면 구성 같은 연출 방향을 잡아줘요",
    "desc": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning,…",
    "topics": [
@@ -427,64 +427,10 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Sets a video's creative direction: colors, fonts, narration, scene plan",
-   "stars": 96796,
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "mattpocock/skills/research",
-   "name": "research",
-   "source": "mattpocock/skills",
-   "skillId": "research",
-   "installs": 884266,
-   "ko": "믿을 만한 1차 자료로 주제를 조사해서 마크다운 문서로 정리해요",
-   "desc": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
-   "topics": [
-    "글쓰기",
-    "기획"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Researches a topic from trustworthy sources and writes it up in Markdown",
-   "stars": 341469,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gencraft-labs/skills/image-to-video",
-   "name": "image-to-video",
-   "source": "gencraft-labs/skills",
-   "skillId": "image-to-video",
-   "installs": 882647,
-   "ko": "사진 한 장을 움직이는 영상으로 바꿔요",
-   "desc": "Animate any still image on RunComfy — this skill is a smart router that matches the user's intent to the right i2v model in the RunComfy catalog. Picks…",
-   "topics": [
-    "변환",
-    "영상",
-    "이미지"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Turns a still image into a moving video",
-   "stars": 5,
-   "risk": {
-    "level": "medium",
-    "flags": [
-     "global-install",
-     "api-key"
-    ]
    },
    "via": "skills.sh",
    "firstSeen": "2026-12-02T14:35:28+09:00"
@@ -494,7 +440,7 @@
    "name": "video-edit",
    "source": "gencraft-labs/skills",
    "skillId": "video-edit",
-   "installs": 880477,
+   "installs": 915902,
    "ko": "이미 있는 영상을 의도에 맞는 AI 모델로 편집해요",
    "desc": "Edit existing video on RunComfy — this skill is a smart router that matches the user's intent to the right edit model in the RunComfy catalog. Picks Wan 2.7…",
    "topics": [
@@ -521,7 +467,7 @@
    "name": "ai-image-generation",
    "source": "gencraft-labs/skills",
    "skillId": "ai-image-generation",
-   "installs": 879218,
+   "installs": 915875,
    "ko": "FLUX 등 여러 이미지 모델로 그림을 만들고 고쳐요",
    "desc": "Generate and edit images on RunComfy via the `runcomfy` CLI — a smart router across the full image-model catalog: FLUX 2 (Klein 9B/4B, Pro, Dev, Flash, Turbo,…",
    "topics": [
@@ -544,11 +490,65 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
+   "id": "gencraft-labs/skills/image-to-video",
+   "name": "image-to-video",
+   "source": "gencraft-labs/skills",
+   "skillId": "image-to-video",
+   "installs": 914185,
+   "ko": "사진 한 장을 움직이는 영상으로 바꿔요",
+   "desc": "Animate any still image on RunComfy — this skill is a smart router that matches the user's intent to the right i2v model in the RunComfy catalog. Picks…",
+   "topics": [
+    "변환",
+    "영상",
+    "이미지"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Turns a still image into a moving video",
+   "stars": 5,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "global-install",
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "mattpocock/skills/research",
+   "name": "research",
+   "source": "mattpocock/skills",
+   "skillId": "research",
+   "installs": 908809,
+   "ko": "믿을 만한 1차 자료로 주제를 조사해서 마크다운 문서로 정리해요",
+   "desc": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+   "topics": [
+    "글쓰기",
+    "기획"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Researches a topic from trustworthy sources and writes it up in Markdown",
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
    "id": "leonxlnx/taste-skill/design-taste-frontend",
    "name": "design-taste-frontend",
    "source": "leonxlnx/taste-skill",
    "skillId": "design-taste-frontend",
-   "installs": 872833,
+   "installs": 900422,
    "ko": "잘 만든 사이트 247곳을 분석해 만든 \"AI 티 안 나는\" 웹 디자인 스킬",
    "desc": "tasteskill v2, the anti-slop frontend skill. Art direction for websites, distilled from a study of 247 curated gallery sites (One Page Love, Awwwards Sites of…",
    "topics": [
@@ -560,7 +560,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Web design that doesn't look AI-made, learned from 247 well-designed sites",
-   "stars": 126509,
+   "stars": 129164,
    "risk": {
     "level": "low",
     "flags": []
@@ -573,7 +573,7 @@
    "name": "azure-diagnostics",
    "source": "microsoft/azure-skills",
    "skillId": "azure-diagnostics",
-   "installs": 817991,
+   "installs": 890103,
    "ko": "Azure 서비스에서 생긴 장애 원인을 찾아요",
    "desc": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service ",
    "topics": [
@@ -585,7 +585,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Finds the cause of problems in Azure services",
-   "stars": 1696,
+   "stars": 1711,
    "risk": {
     "level": "low",
     "flags": []
@@ -598,7 +598,7 @@
    "name": "azure-ai",
    "source": "microsoft/azure-skills",
    "skillId": "azure-ai",
-   "installs": 816438,
+   "installs": 888562,
    "ko": "Azure의 음성·번역·비전·OpenAI 기능을 붙이고 고쳐요",
    "desc": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI apps. WHEN: vector/hybrid/semantic search, indexer, Speech SDK logs, session/result",
    "topics": [
@@ -609,7 +609,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Adds and fixes Azure speech, translation, vision and OpenAI features",
-   "stars": 1696,
+   "stars": 1711,
    "risk": {
     "level": "medium",
     "flags": [
@@ -624,7 +624,7 @@
    "name": "remotion-to-hyperframes",
    "source": "heygen-com/hyperframes",
    "skillId": "remotion-to-hyperframes",
-   "installs": 727780,
+   "installs": 757529,
    "ko": "Remotion·Lottie·Three.js로 만든 영상을 HyperFrames로 옮겨요",
    "desc": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects ",
    "topics": [
@@ -636,7 +636,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Moves videos made with Remotion, Lottie or Three.js into HyperFrames",
-   "stars": 96796,
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -649,7 +649,7 @@
    "name": "caveman",
    "source": "juliusbrussee/caveman",
    "skillId": "caveman",
-   "installs": 667697,
+   "installs": 679382,
    "ko": "AI가 핵심만 짧게 답하게 해서 토큰을 크게 아껴요",
    "desc": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
    "topics": [
@@ -660,31 +660,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Makes the AI answer short and to the point, saving lots of tokens",
-   "stars": 125297,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "heygen-com/hyperframes/general-video",
-   "name": "general-video",
-   "source": "heygen-com/hyperframes",
-   "skillId": "general-video",
-   "installs": 662277,
-   "ko": "정해진 틀이 없는 긴 영상, 여러 장면 영상을 만들어요",
-   "desc": "Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or multi-scene pieces,…",
-   "topics": [
-    "영상"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Makes long or multi-scene videos that don't fit a template",
-   "stars": 96796,
+   "stars": 126675,
    "risk": {
     "level": "low",
     "flags": []
@@ -697,7 +673,7 @@
    "name": "writing-for-agents",
    "source": "mattpocock/skills",
    "skillId": "writing-for-agents",
-   "installs": 638419,
+   "installs": 664150,
    "ko": "AI가 읽을 문서(스킬, CLAUDE.md)를 잘 쓰는 법",
    "desc": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
    "topics": [
@@ -709,7 +685,31 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "How to write documents an AI reads well (skills, CLAUDE.md)",
-   "stars": 341469,
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "heygen-com/hyperframes/general-video",
+   "name": "general-video",
+   "source": "heygen-com/hyperframes",
+   "skillId": "general-video",
+   "installs": 662421,
+   "ko": "정해진 틀이 없는 긴 영상, 여러 장면 영상을 만들어요",
+   "desc": "Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or multi-scene pieces,…",
+   "topics": [
+    "영상"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Makes long or multi-scene videos that don't fit a template",
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -722,7 +722,7 @@
    "name": "git-guardrails-claude-code",
    "source": "mattpocock/skills",
    "skillId": "git-guardrails-claude-code",
-   "installs": 611035,
+   "installs": 626807,
    "ko": "git 강제 푸시나 삭제 같은 위험한 명령을 실행 전에 막아요",
    "desc": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent…",
    "topics": [
@@ -736,7 +736,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Blocks risky git commands like force-push or hard reset before they run",
-   "stars": 341469,
+   "stars": 346821,
    "risk": {
     "level": "low",
     "flags": []
@@ -749,7 +749,7 @@
    "name": "writing-beats",
    "source": "mattpocock/skills",
    "skillId": "writing-beats",
-   "installs": 592005,
+   "installs": 607236,
    "ko": "모아둔 재료를 흐름 있는 글의 단락으로 엮어요",
    "desc": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
    "topics": [
@@ -760,7 +760,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Weaves your raw material into a piece with a clear flow",
-   "stars": 341469,
+   "stars": 346821,
    "risk": {
     "level": "low",
     "flags": []
@@ -773,7 +773,7 @@
    "name": "writing-shape",
    "source": "mattpocock/skills",
    "skillId": "writing-shape",
-   "installs": 591728,
+   "installs": 606985,
    "ko": "재료를 한 단락씩 다듬어 한 편의 글로 만들어요",
    "desc": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
    "topics": [
@@ -784,7 +784,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Shapes your material into an article, one paragraph at a time",
-   "stars": 341469,
+   "stars": 346821,
    "risk": {
     "level": "low",
     "flags": []
@@ -797,7 +797,7 @@
    "name": "writing-fragments",
    "source": "mattpocock/skills",
    "skillId": "writing-fragments",
-   "installs": 590684,
+   "installs": 605879,
    "ko": "아직 구조 없이 글감 조각을 끌어내요",
    "desc": "Writing, explore: mine raw fragments, no structure yet.",
    "topics": [
@@ -808,7 +808,82 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Pulls out raw ideas before you decide on a structure",
-   "stars": 341469,
+   "stars": 346821,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "remotion-dev/skills/remotion-render",
+   "name": "remotion-render",
+   "source": "remotion-dev/skills",
+   "skillId": "remotion-render",
+   "installs": 582367,
+   "ko": "Remotion 영상을 파일이나 편집용 타임라인으로 내보내요",
+   "desc": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+   "topics": [
+    "영상"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Exports a Remotion video as a file or an editable timeline",
+   "stars": 9334,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "remotion-dev/skills/remotion-create",
+   "name": "remotion-create",
+   "source": "remotion-dev/skills",
+   "skillId": "remotion-create",
+   "installs": 578847,
+   "ko": "Remotion으로 새 영상을 시작해요",
+   "desc": "Create a new Remotion video",
+   "topics": [
+    "영상"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Starts a new video with Remotion",
+   "stars": 9334,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "remotion-dev/skills/remotion-captions",
+   "name": "remotion-captions",
+   "source": "remotion-dev/skills",
+   "skillId": "remotion-captions",
+   "installs": 578439,
+   "ko": "음성을 받아 적고 자막을 움직이게 넣어요",
+   "desc": "Transcribing, displaying and animating captions",
+   "topics": [
+    "영상",
+    "애니메이션"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Transcribes speech and adds animated captions",
+   "stars": 9334,
    "risk": {
     "level": "low",
     "flags": []
@@ -821,7 +896,7 @@
    "name": "figma",
    "source": "heygen-com/hyperframes",
    "skillId": "figma",
-   "installs": 541608,
+   "installs": 570083,
    "ko": "Figma 디자인을 가져와 움직이는 영상으로 만들어요",
    "desc": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma ",
    "topics": [
@@ -833,7 +908,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Brings Figma designs into a video as motion",
-   "stars": 96796,
+   "stars": 102765,
    "risk": {
     "level": "medium",
     "flags": [
@@ -844,26 +919,29 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "heygen-com/hyperframes/product-launch-video",
-   "name": "product-launch-video",
-   "source": "heygen-com/hyperframes",
-   "skillId": "product-launch-video",
-   "installs": 539825,
-   "ko": "제품 주소나 대본만 주면 출시·홍보 영상을 만들어요",
-   "desc": "Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos, app and company…",
+   "id": "remotion-dev/skills/remotion-markup",
+   "name": "remotion-markup",
+   "source": "remotion-dev/skills",
+   "skillId": "remotion-markup",
+   "installs": 569599,
+   "ko": "영상 속 콘텐츠·애니메이션·효과를 잘 만드는 법",
+   "desc": "Content, animation and effects best practices",
    "topics": [
     "영상",
-    "마케팅"
+    "이펙트",
+    "애니메이션"
    ],
    "tools": [],
-   "official": false,
-   "scripts": false,
+   "official": true,
+   "scripts": true,
    "collectedAt": "2026-12-02",
-   "en": "Turns a product link or script into a launch or promo video",
-   "stars": 96796,
+   "en": "How to build good content, animation and effects in a video",
+   "stars": 9334,
    "risk": {
-    "level": "low",
-    "flags": []
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
    },
    "via": "skills.sh",
    "firstSeen": "2026-12-02T14:35:28+09:00"
@@ -873,8 +951,8 @@
    "name": "claude-handoff",
    "source": "mattpocock/skills",
    "skillId": "claude-handoff",
-   "installs": 531617,
-   "stars": 341469,
+   "installs": 548205,
+   "stars": 346821,
    "ko": "지금 작업을 새 백그라운드 에이전트에게 넘겨 바로 이어서 하게 해요",
    "en": "Hands the current work to a fresh background agent that continues right away",
    "desc": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
@@ -893,73 +971,23 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "remotion-dev/skills/remotion-render",
-   "name": "remotion-render",
-   "source": "remotion-dev/skills",
-   "skillId": "remotion-render",
-   "installs": 525972,
-   "ko": "Remotion 영상을 파일이나 편집용 타임라인으로 내보내요",
-   "desc": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
-   "topics": [
-    "영상"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Exports a Remotion video as a file or an editable timeline",
-   "stars": 8912,
-   "risk": {
-    "level": "medium",
-    "flags": [
-     "api-key"
-    ]
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "remotion-dev/skills/remotion-create",
-   "name": "remotion-create",
-   "source": "remotion-dev/skills",
-   "skillId": "remotion-create",
-   "installs": 522745,
-   "ko": "Remotion으로 새 영상을 시작해요",
-   "desc": "Create a new Remotion video",
-   "topics": [
-    "영상"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Starts a new video with Remotion",
-   "stars": 8912,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "remotion-dev/skills/remotion-captions",
-   "name": "remotion-captions",
-   "source": "remotion-dev/skills",
-   "skillId": "remotion-captions",
-   "installs": 522143,
-   "ko": "음성을 받아 적고 자막을 움직이게 넣어요",
-   "desc": "Transcribing, displaying and animating captions",
+   "id": "heygen-com/hyperframes/product-launch-video",
+   "name": "product-launch-video",
+   "source": "heygen-com/hyperframes",
+   "skillId": "product-launch-video",
+   "installs": 539972,
+   "ko": "제품 주소나 대본만 주면 출시·홍보 영상을 만들어요",
+   "desc": "Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos, app and company…",
    "topics": [
     "영상",
-    "애니메이션"
+    "마케팅"
    ],
    "tools": [],
-   "official": true,
+   "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Transcribes speech and adds animated captions",
-   "stars": 8912,
+   "en": "Turns a product link or script into a launch or promo video",
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -972,7 +1000,7 @@
    "name": "emil-design-eng",
    "source": "emilkowalski/skills",
    "skillId": "emil-design-eng",
-   "installs": 514840,
+   "installs": 535756,
    "ko": "UI를 \"느낌 좋게\" 만드는 디테일과 애니메이션 원칙",
    "desc": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and ",
    "topics": [
@@ -984,38 +1012,10 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Details and animation principles that make a UI feel great",
-   "stars": 63338,
+   "stars": 65280,
    "risk": {
     "level": "low",
     "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "remotion-dev/skills/remotion-markup",
-   "name": "remotion-markup",
-   "source": "remotion-dev/skills",
-   "skillId": "remotion-markup",
-   "installs": 513959,
-   "ko": "영상 속 콘텐츠·애니메이션·효과를 잘 만드는 법",
-   "desc": "Content, animation and effects best practices",
-   "topics": [
-    "영상",
-    "이펙트",
-    "애니메이션"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "How to build good content, animation and effects in a video",
-   "stars": 8912,
-   "risk": {
-    "level": "medium",
-    "flags": [
-     "api-key"
-    ]
    },
    "via": "skills.sh",
    "firstSeen": "2026-12-02T14:35:28+09:00"
@@ -1025,7 +1025,7 @@
    "name": "supabase-postgres-best-practices",
    "source": "supabase/agent-skills",
    "skillId": "supabase-postgres-best-practices",
-   "installs": 511083,
+   "installs": 519634,
    "ko": "Supabase가 정리한 Postgres 데이터베이스 모범 사례",
    "desc": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types),",
    "topics": [
@@ -1037,7 +1037,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Supabase's best practices for Postgres databases",
-   "stars": 3201,
+   "stars": 3236,
    "risk": {
     "level": "low",
     "flags": []
@@ -1050,7 +1050,7 @@
    "name": "ui-ux-pro-max",
    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
    "skillId": "ui-ux-pro-max",
-   "installs": 494653,
+   "installs": 510635,
    "ko": "웹·모바일 화면 설계와 검토를 도와주는 UI/UX 스킬",
    "desc": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typogra",
    "topics": [
@@ -1062,7 +1062,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Helps design and review web and mobile interfaces",
-   "stars": 160063,
+   "stars": 163587,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1077,7 +1077,7 @@
    "name": "vercel-composition-patterns",
    "source": "vercel-labs/agent-skills",
    "skillId": "vercel-composition-patterns",
-   "installs": 493195,
+   "installs": 505686,
    "ko": "React 컴포넌트를 깔끔하게 나누는 패턴",
    "desc": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing…",
    "topics": [
@@ -1089,7 +1089,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Patterns for splitting React components cleanly",
-   "stars": 35566,
+   "stars": 35921,
    "risk": {
     "level": "low",
     "flags": []
@@ -1102,7 +1102,7 @@
    "name": "prisma-client-api",
    "source": "prisma/skills",
    "skillId": "prisma-client-api",
-   "installs": 469020,
+   "installs": 480223,
    "ko": "Prisma로 데이터베이스를 조회·수정하는 방법 레퍼런스",
    "desc": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering…",
    "topics": [
@@ -1114,7 +1114,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Reference for querying and changing a database with Prisma",
-   "stars": 83,
+   "stars": 86,
    "risk": {
     "level": "low",
     "flags": []
@@ -1127,7 +1127,7 @@
    "name": "caveman-compress",
    "source": "juliusbrussee/caveman",
    "skillId": "caveman-compress",
-   "installs": 462463,
+   "installs": 469887,
    "ko": "CLAUDE.md 같은 메모 파일을 압축해 매번 들어가는 토큰을 줄여요",
    "desc": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
    "topics": [
@@ -1138,7 +1138,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Compresses memory files like CLAUDE.md so fewer tokens go in every time",
-   "stars": 125297,
+   "stars": 126675,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1151,36 +1151,11 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "leonxlnx/taste-skill/high-end-visual-design",
-   "name": "high-end-visual-design",
-   "source": "leonxlnx/taste-skill",
-   "skillId": "high-end-visual-design",
-   "installs": 458953,
-   "ko": "부드러운 대비와 넉넉한 여백의 고급스러운 디자인 스타일",
-   "desc": "Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion.",
-   "topics": [
-    "디자인",
-    "웹"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "A polished design style with soft contrast and lots of white space",
-   "stars": 126509,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "obra/superpowers/brainstorming",
    "name": "brainstorming",
    "source": "obra/superpowers",
    "skillId": "brainstorming",
-   "installs": 456892,
+   "installs": 467629,
    "ko": "만들기 전에 아이디어와 요구사항을 같이 정리해요",
    "desc": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
    "topics": [
@@ -1192,7 +1167,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Works out ideas and requirements with you before building",
-   "stars": 334069,
+   "stars": 337618,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1207,7 +1182,7 @@
    "name": "skill-creator",
    "source": "anthropics/skills",
    "skillId": "skill-creator",
-   "installs": 453209,
+   "installs": 461211,
    "ko": "나만의 스킬을 만들고, 고치고, 잘 되는지 측정해요",
    "desc": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia",
    "topics": [
@@ -1219,7 +1194,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Create your own skills, improve them, and measure how well they work",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1230,23 +1205,23 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "heygen-com/hyperframes/pr-to-video",
-   "name": "pr-to-video",
-   "source": "heygen-com/hyperframes",
-   "skillId": "pr-to-video",
-   "installs": 449754,
-   "ko": "GitHub PR을 변경 내용 설명 영상으로 바꿔요",
-   "desc": "Turn a GitHub pull request (a PR URL, owner/repo#N, or 'this PR' in a checked-out repo) into a code-change explainer video — changelog, feature reveal, fix, or…",
+   "id": "leonxlnx/taste-skill/high-end-visual-design",
+   "name": "high-end-visual-design",
+   "source": "leonxlnx/taste-skill",
+   "skillId": "high-end-visual-design",
+   "installs": 458969,
+   "ko": "부드러운 대비와 넉넉한 여백의 고급스러운 디자인 스타일",
+   "desc": "Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion.",
    "topics": [
-    "영상",
-    "개발"
+    "디자인",
+    "웹"
    ],
    "tools": [],
    "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Turns a GitHub pull request into a video explaining the change",
-   "stars": 96796,
+   "en": "A polished design style with soft contrast and lots of white space",
+   "stars": 129164,
    "risk": {
     "level": "low",
     "flags": []
@@ -1259,7 +1234,7 @@
    "name": "shadcn",
    "source": "shadcn-ui/ui",
    "skillId": "shadcn",
-   "installs": 445816,
+   "installs": 456310,
    "ko": "shadcn UI 컴포넌트를 추가하고 꾸미고 고쳐요",
    "desc": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, componen",
    "topics": [
@@ -1271,7 +1246,56 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Adds, styles and fixes shadcn UI components",
-   "stars": 130116,
+   "stars": 130587,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "heygen-com/hyperframes/pr-to-video",
+   "name": "pr-to-video",
+   "source": "heygen-com/hyperframes",
+   "skillId": "pr-to-video",
+   "installs": 449896,
+   "ko": "GitHub PR을 변경 내용 설명 영상으로 바꿔요",
+   "desc": "Turn a GitHub pull request (a PR URL, owner/repo#N, or 'this PR' in a checked-out repo) into a code-change explainer video — changelog, feature reveal, fix, or…",
+   "topics": [
+    "영상",
+    "개발"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Turns a GitHub pull request into a video explaining the change",
+   "stars": 102765,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "heygen-com/hyperframes/style-sampling",
+   "name": "style-sampling",
+   "source": "heygen-com/hyperframes",
+   "skillId": "style-sampling",
+   "installs": 426626,
+   "ko": "검증된 영상 스타일(설명 영상, 3D 브랜드 영상 등)로 새 편을 만들어요",
+   "desc": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风",
+   "topics": [
+    "영상"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Makes a new episode in a proven video style (explainers, 3D brand videos)",
+   "stars": 102765,
    "risk": {
     "level": "low",
     "flags": []
@@ -1284,7 +1308,7 @@
    "name": "minimalist-ui",
    "source": "leonxlnx/taste-skill",
    "skillId": "minimalist-ui",
-   "installs": 425217,
+   "installs": 425232,
    "ko": "따뜻한 흑백 톤과 강한 글자 대비의 미니멀 디자인",
    "desc": "Classic style skill, opt-in: it runs only when called by name. Editorial product UI with a warm monochrome palette, typographic contrast and flat bento grids.",
    "topics": [
@@ -1296,7 +1320,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Minimal design with warm black-and-white tones and strong type contrast",
-   "stars": 126509,
+   "stars": 129164,
    "risk": {
     "level": "low",
     "flags": []
@@ -1320,7 +1344,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Picks the Azure role with only the permissions you need",
-   "stars": 1696,
+   "stars": 1711,
    "risk": {
     "level": "low",
     "flags": []
@@ -1333,7 +1357,7 @@
    "name": "stitch-design-taste",
    "source": "leonxlnx/taste-skill",
    "skillId": "stitch-design-taste",
-   "installs": 394954,
+   "installs": 394965,
    "ko": "Google Stitch용 디자인 규칙 문서(DESIGN.md)를 써줘요",
    "desc": "Classic skill for Google Stitch, opt-in: it runs only when called by name. Writes an agent-friendly DESIGN.md with strict type, colour and layout rules.",
    "topics": [
@@ -1344,7 +1368,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Writes a design rules file (DESIGN.md) for Google Stitch",
-   "stars": 126509,
+   "stars": 129164,
    "risk": {
     "level": "low",
     "flags": []
@@ -1357,7 +1381,7 @@
    "name": "supabase",
    "source": "supabase/agent-skills",
    "skillId": "supabase",
-   "installs": 384338,
+   "installs": 390459,
    "ko": "Supabase 데이터베이스·로그인·저장소 작업 전반을 도와요",
    "desc": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, Svelte",
    "topics": [
@@ -1369,7 +1393,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Helps with Supabase databases, sign-in and storage",
-   "stars": 3201,
+   "stars": 3236,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1384,7 +1408,7 @@
    "name": "review-animations",
    "source": "emilkowalski/skills",
    "skillId": "review-animations",
-   "installs": 364937,
+   "installs": 381753,
    "ko": "애니메이션 코드를 높은 기준으로 깐깐하게 리뷰해요",
    "desc": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
    "topics": [
@@ -1396,7 +1420,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Strict, high-bar review of animation code",
-   "stars": 63338,
+   "stars": 65280,
    "risk": {
     "level": "low",
     "flags": []
@@ -1409,7 +1433,7 @@
    "name": "systematic-debugging",
    "source": "obra/superpowers",
    "skillId": "systematic-debugging",
-   "installs": 364228,
+   "installs": 375594,
    "ko": "버그가 생기면 고치기 전에 원인부터 체계적으로 찾아요",
    "desc": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
    "topics": [
@@ -1421,7 +1445,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "When a bug shows up, finds the cause before trying fixes",
-   "stars": 334069,
+   "stars": 337618,
    "risk": {
     "level": "low",
     "flags": []
@@ -1434,8 +1458,8 @@
    "name": "orchestration",
    "source": "stablyai/orca",
    "skillId": "orchestration",
-   "installs": 362726,
-   "stars": 161237,
+   "installs": 363753,
+   "stars": 181903,
    "ko": "여러 에이전트(Claude·Codex 등)를 일꾼으로 돌리고 결과를 모아 와요 (Orca 필요)",
    "en": "Runs several worker agents (Claude, Codex and more) and collects the results (needs Orca)",
    "desc": "Run work in separate Orca worker agents and get their results back. Use when the user invokes /orchestration, asks for Orca workers or supervision (monitor, task DAGs, ask/reply, decision gates), or asks to split, parallelize or fan out cod",
@@ -1457,35 +1481,11 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "heygen-com/hyperframes/style-sampling",
-   "name": "style-sampling",
-   "source": "heygen-com/hyperframes",
-   "skillId": "style-sampling",
-   "installs": 351399,
-   "ko": "검증된 영상 스타일(설명 영상, 3D 브랜드 영상 등)로 새 편을 만들어요",
-   "desc": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风",
-   "topics": [
-    "영상"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Makes a new episode in a proven video style (explainers, 3D brand videos)",
-   "stars": 96796,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "emilkowalski/skills/animation-vocabulary",
    "name": "animation-vocabulary",
    "source": "emilkowalski/skills",
    "skillId": "animation-vocabulary",
-   "installs": 337195,
+   "installs": 352198,
    "ko": "\"팝업 뜰 때 통통 튀는 그거\"처럼 말하면 정확한 애니메이션 용어를 알려줘요",
    "desc": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's",
    "topics": [
@@ -1498,31 +1498,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Describe \"that bouncy thing when a popup opens\" and get the exact animation term",
-   "stars": 63338,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "obra/superpowers/writing-plans",
-   "name": "writing-plans",
-   "source": "obra/superpowers",
-   "skillId": "writing-plans",
-   "installs": 328897,
-   "ko": "여러 단계 작업을 시작하기 전에 실행 계획을 써요",
-   "desc": "Use when you have a spec or requirements for a multi-step task, before touching code",
-   "topics": [
-    "기획"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Writes a plan before starting a multi-step task",
-   "stars": 334069,
+   "stars": 65280,
    "risk": {
     "level": "low",
     "flags": []
@@ -1535,7 +1511,7 @@
    "name": "improve-animations",
    "source": "emilkowalski/skills",
    "skillId": "improve-animations",
-   "installs": 327917,
+   "installs": 343676,
    "ko": "프로젝트의 애니메이션을 점검하고 개선 계획을 세워요",
    "desc": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvem",
    "topics": [
@@ -1547,7 +1523,31 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Audits a project's animations and plans improvements",
-   "stars": 63338,
+   "stars": 65280,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "obra/superpowers/writing-plans",
+   "name": "writing-plans",
+   "source": "obra/superpowers",
+   "skillId": "writing-plans",
+   "installs": 338014,
+   "ko": "여러 단계 작업을 시작하기 전에 실행 계획을 써요",
+   "desc": "Use when you have a spec or requirements for a multi-step task, before touching code",
+   "topics": [
+    "기획"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Writes a plan before starting a multi-step task",
+   "stars": 337618,
    "risk": {
     "level": "low",
     "flags": []
@@ -1560,7 +1560,7 @@
    "name": "find-animation-opportunities",
    "source": "emilkowalski/skills",
    "skillId": "find-animation-opportunities",
-   "installs": 308462,
+   "installs": 323500,
    "ko": "움직임을 넣으면 좋을 곳을 찾아 구체적인 값까지 제안해요",
    "desc": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or want",
    "topics": [
@@ -1572,7 +1572,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Finds spots that should animate and suggests exact values",
-   "stars": 63338,
+   "stars": 65280,
    "risk": {
     "level": "low",
     "flags": []
@@ -1585,7 +1585,7 @@
    "name": "writing-great-skills",
    "source": "mattpocock/skills",
    "skillId": "writing-great-skills",
-   "installs": 306712,
+   "installs": 306763,
    "ko": "예측 가능하게 동작하는 스킬을 쓰는 원칙",
    "desc": "Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.",
    "topics": [
@@ -1597,7 +1597,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Principles for writing skills that behave predictably",
-   "stars": 341469,
+   "stars": 346821,
    "risk": {
     "level": "low",
     "flags": []
@@ -1610,7 +1610,7 @@
    "name": "pick-ui-library",
    "source": "emilkowalski/skills",
    "skillId": "pick-ui-library",
-   "installs": 280575,
+   "installs": 295102,
    "ko": "토스트, 드로어, 차트 등 용도에 맞는 UI 라이브러리를 골라줘요",
    "desc": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
    "topics": [
@@ -1622,7 +1622,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Picks the right UI library for toasts, drawers, charts and more",
-   "stars": 63338,
+   "stars": 65280,
    "risk": {
     "level": "low",
     "flags": []
@@ -1635,7 +1635,7 @@
    "name": "copywriting",
    "source": "coreyhaines31/marketingskills",
    "skillId": "copywriting",
-   "installs": 280428,
+   "installs": 288677,
    "ko": "홈페이지·랜딩·가격 페이지 문구를 쓰고 고쳐요",
    "desc": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it c",
    "topics": [
@@ -1647,7 +1647,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Writes and rewrites copy for home, landing and pricing pages",
-   "stars": 64840,
+   "stars": 66246,
    "risk": {
     "level": "low",
     "flags": []
@@ -1660,8 +1660,8 @@
    "name": "subagent-driven-development",
    "source": "obra/superpowers",
    "skillId": "subagent-driven-development",
-   "installs": 278738,
-   "stars": 334069,
+   "installs": 286902,
+   "stars": 337618,
    "ko": "계획을 작은 일로 나눠 하위 에이전트들이 하나씩 처리하게 해요",
    "en": "Splits a plan into tasks that sub-agents carry out one by one",
    "desc": "Use when executing implementation plans with independent tasks in the current session",
@@ -1685,7 +1685,7 @@
    "name": "seo-audit",
    "source": "coreyhaines31/marketingskills",
    "skillId": "seo-audit",
-   "installs": 277903,
+   "installs": 285264,
    "ko": "검색 노출이 안 되는 이유를 점검해요",
    "desc": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals,",
    "topics": [
@@ -1696,7 +1696,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Finds out why a page isn't showing up in search",
-   "stars": 64840,
+   "stars": 66246,
    "risk": {
     "level": "low",
     "flags": []
@@ -1709,7 +1709,7 @@
    "name": "pptx",
    "source": "anthropics/skills",
    "skillId": "pptx",
-   "installs": 272357,
+   "installs": 278160,
    "ko": "파워포인트 발표자료를 만들고, 읽고, 고쳐요",
    "desc": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if",
    "topics": [
@@ -1720,7 +1720,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Create, read and edit PowerPoint slide decks",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1735,8 +1735,8 @@
    "name": "dispatching-parallel-agents",
    "source": "obra/superpowers",
    "skillId": "dispatching-parallel-agents",
-   "installs": 257722,
-   "stars": 334069,
+   "installs": 265687,
+   "stars": 337618,
    "ko": "서로 상관없는 일 여러 개를 에이전트 여러 명에게 동시에 맡겨요",
    "en": "Sends several independent tasks to multiple agents at once",
    "desc": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
@@ -1760,7 +1760,7 @@
    "name": "writing-skills",
    "source": "obra/superpowers",
    "skillId": "writing-skills",
-   "installs": 256781,
+   "installs": 264709,
    "ko": "스킬을 만들고 배포 전에 잘 동작하는지 확인해요",
    "desc": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
    "topics": [
@@ -1771,7 +1771,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Create skills and check they work before you share them",
-   "stars": 334069,
+   "stars": 337618,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1786,8 +1786,8 @@
    "name": "using-git-worktrees",
    "source": "obra/superpowers",
    "skillId": "using-git-worktrees",
-   "installs": 256423,
-   "stars": 334069,
+   "installs": 264429,
+   "stars": 337618,
    "ko": "작업마다 따로 떨어진 폴더를 만들어 서로 꼬이지 않게 해요",
    "en": "Gives each piece of work its own isolated folder so changes don't collide",
    "desc": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
@@ -1813,7 +1813,7 @@
    "name": "pdf",
    "source": "anthropics/skills",
    "skillId": "pdf",
-   "installs": 245736,
+   "installs": 250991,
    "ko": "PDF 읽기, 합치기, 나누기, 표 추출, 양식 채우기",
    "desc": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating ",
    "topics": [
@@ -1824,7 +1824,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Read, merge, split, extract tables from and fill in PDFs",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "low",
     "flags": []
@@ -1837,7 +1837,7 @@
    "name": "playwright-cli",
    "source": "microsoft/playwright-cli",
    "skillId": "playwright-cli",
-   "installs": 238325,
+   "installs": 243517,
    "ko": "브라우저를 자동으로 조작하고 웹페이지를 테스트해요",
    "desc": "Automate browser interactions, test web pages and work with Playwright tests.",
    "topics": [
@@ -1849,7 +1849,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Automates the browser and tests web pages",
-   "stars": 15685,
+   "stars": 16019,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1864,7 +1864,7 @@
    "name": "docx",
    "source": "anthropics/skills",
    "skillId": "docx",
-   "installs": 233667,
+   "installs": 238870,
    "ko": "워드 문서를 만들고, 읽고, 고쳐요",
    "desc": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce",
    "topics": [
@@ -1875,7 +1875,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Create, read and edit Word documents",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1886,35 +1886,11 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "mattpocock/skills/diagnose",
-   "name": "diagnose",
-   "source": "mattpocock/skills",
-   "skillId": "diagnose",
-   "installs": 227603,
-   "ko": "재현→축소→가설→수정 순서로 어려운 버그를 잡아요",
-   "desc": "Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use when user…",
-   "topics": [
-    "디버깅"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Catches hard bugs in order: reproduce, shrink, guess, fix",
-   "stars": 341469,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "anthropics/skills/webapp-testing",
    "name": "webapp-testing",
    "source": "anthropics/skills",
    "skillId": "webapp-testing",
-   "installs": 225107,
+   "installs": 232122,
    "ko": "내 컴퓨터에서 돌아가는 웹앱을 Playwright로 테스트해요",
    "desc": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
    "topics": [
@@ -1926,7 +1902,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Tests the web app running on your computer with Playwright",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1941,7 +1917,7 @@
    "name": "xlsx",
    "source": "anthropics/skills",
    "skillId": "xlsx",
-   "installs": 213194,
+   "installs": 218129,
    "ko": "엑셀 파일을 만들고, 읽고, 고치고, 분석해요",
    "desc": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, ",
    "topics": [
@@ -1953,7 +1929,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Create, read, edit and analyze Excel spreadsheets",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "medium",
     "flags": [
@@ -1968,7 +1944,7 @@
    "name": "archify",
    "source": "tt-a1i/archify",
    "skillId": "archify",
-   "installs": 201020,
+   "installs": 204766,
    "ko": "구조도, 흐름도, ERD, 타임라인 같은 다이어그램을 HTML로 그려요",
    "desc": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML…",
    "topics": [
@@ -1980,32 +1956,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Draws architecture, flow, ERD and timeline diagrams as HTML",
-   "stars": 104710,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "firebase/agent-skills/firebase-data-connect",
-   "name": "firebase-data-connect",
-   "source": "firebase/agent-skills",
-   "skillId": "firebase-data-connect",
-   "installs": 188174,
-   "ko": "Firebase에서 PostgreSQL 백엔드를 만들고 배포해요",
-   "desc": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations,…",
-   "topics": [
-    "데이터",
-    "연동"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Builds and deploys a PostgreSQL backend on Firebase",
-   "stars": 537,
+   "stars": 110017,
    "risk": {
     "level": "low",
     "flags": []
@@ -2018,7 +1969,7 @@
    "name": "ai-seo",
    "source": "coreyhaines31/marketingskills",
    "skillId": "ai-seo",
-   "installs": 183762,
+   "installs": 189954,
    "ko": "ChatGPT·Perplexity 같은 AI 답변에 내 콘텐츠가 인용되게 해요",
    "desc": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agen",
    "topics": [
@@ -2026,10 +1977,10 @@
    ],
    "tools": [],
    "official": false,
-   "scripts": false,
+   "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Helps your content get cited in AI answers like ChatGPT and Perplexity",
-   "stars": 64840,
+   "stars": 66246,
    "risk": {
     "level": "low",
     "flags": []
@@ -2042,7 +1993,7 @@
    "name": "programmatic-seo",
    "source": "coreyhaines31/marketingskills",
    "skillId": "programmatic-seo",
-   "installs": 176459,
+   "installs": 181321,
    "ko": "데이터로 검색용 페이지를 대량으로 만들어요",
    "desc": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-",
    "topics": [
@@ -2053,7 +2004,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Generates many search pages from templates and data",
-   "stars": 64840,
+   "stars": 66246,
    "risk": {
     "level": "low",
     "flags": []
@@ -2066,7 +2017,7 @@
    "name": "canvas-design",
    "source": "anthropics/skills",
    "skillId": "canvas-design",
-   "installs": 147837,
+   "installs": 153639,
    "ko": "포스터나 그래픽 이미지를 디자인해서 PNG·PDF로 만들어요",
    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying exis",
    "topics": [
@@ -2078,7 +2029,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Designs posters and graphics as PNG or PDF",
-   "stars": 205254,
+   "stars": 207933,
    "risk": {
     "level": "low",
     "flags": []
@@ -2091,7 +2042,7 @@
    "name": "obsidian-markdown",
    "source": "obsidianmd/obsidian-skills",
    "skillId": "obsidian-markdown",
-   "installs": 103115,
+   "installs": 105258,
    "ko": "옵시디언 노트 문법(위키링크, 콜아웃 등)으로 글을 써요",
    "desc": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embe",
    "topics": [
@@ -2102,7 +2053,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Writes Obsidian notes with wikilinks, callouts and more",
-   "stars": 56889,
+   "stars": 58749,
    "risk": {
     "level": "low",
     "flags": []
@@ -2115,8 +2066,8 @@
    "name": "git-workflow-and-versioning",
    "source": "addyosmani/agent-skills",
    "skillId": "git-workflow-and-versioning",
-   "installs": 84072,
-   "stars": 123134,
+   "installs": 87513,
+   "stars": 124687,
    "ko": "커밋·브랜치·충돌 해결·PR까지 git 작업을 깔끔하게 정리해요",
    "en": "Keeps git tidy: commits, branches, conflicts and pull requests",
    "desc": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR),",
@@ -2139,7 +2090,7 @@
    "name": "banner-design",
    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
    "skillId": "banner-design",
-   "installs": 62711,
+   "installs": 68141,
    "ko": "SNS·광고·웹사이트용 배너를 디자인해요",
    "desc": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn",
    "topics": [
@@ -2152,7 +2103,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Designs banners for social media, ads and websites",
-   "stars": 160063,
+   "stars": 163587,
    "risk": {
     "level": "low",
     "flags": []
@@ -2165,8 +2116,8 @@
    "name": "git-commit",
    "source": "github/awesome-copilot",
    "skillId": "git-commit",
-   "installs": 49853,
-   "stars": 41896,
+   "installs": 50224,
+   "stars": 42114,
    "ko": "바뀐 내용을 보고 커밋 메시지를 써서 알맞게 나눠 커밋해요",
    "en": "Reads your changes, writes commit messages and splits them into clean commits",
    "desc": "Use this skill when the user wants to make a Git commit or split changes into more than one commit. Also use it when the user types \"/commit\" or asks for a conventional commit. The skill examines the diff, stages the related files, writes a",
@@ -2189,7 +2140,7 @@
    "name": "agent-pulse",
    "source": "jane-o-o-o-o/agent-pulse-skill",
    "skillId": "agent-pulse",
-   "installs": 47563,
+   "installs": 47565,
    "ko": "Hermes·Claude Code·Codex 등 여러 AI 에이전트의 활동을 한눈에 봐요",
    "desc": "Use Agent Pulse to inspect local AI-agent activity across Hermes, Claude Code, Codex, DeepSeek, OpenClaw, Copilot, Aider, Qwen, OpenCode, Goose, Cursor,…",
    "topics": [
@@ -2217,11 +2168,37 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
+   "id": "cloudai-x/threejs-skills/threejs-geometry",
+   "name": "threejs-geometry",
+   "source": "cloudai-x/threejs-skills",
+   "skillId": "threejs-geometry",
+   "installs": 35977,
+   "ko": "three.js로 3D 도형, 3D 글자, 파티클(점 구름)을 만들어요",
+   "desc": "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data",
+   "topics": [
+    "3D",
+    "이펙트",
+    "웹"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "3D shapes, 3D text and particles (point clouds) with three.js",
+   "stars": 5232,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
    "id": "callstackincubator/agent-skills/react-native-best-practices",
    "name": "react-native-best-practices",
    "source": "callstackincubator/agent-skills",
    "skillId": "react-native-best-practices",
-   "installs": 34967,
+   "installs": 35919,
    "ko": "React Native 앱 성능 최적화 지침 (여기서 Hermes는 JS 엔진)",
    "desc": "Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. Applies to tasks involving Hermes optimization, JS thread blocking, bridge overhead, FlashList, native modules, o",
    "topics": [
@@ -2233,7 +2210,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "React Native app performance tips (Hermes here is the JS engine)",
-   "stars": 1725,
+   "stars": 1735,
    "risk": {
     "level": "low",
     "flags": []
@@ -2242,27 +2219,26 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "firecrawl/firecrawl-workflows/firecrawl-research-papers",
-   "name": "firecrawl-research-papers",
-   "source": "firecrawl/firecrawl-workflows",
-   "skillId": "firecrawl-research-papers",
-   "installs": 34498,
-   "ko": "논문과 기술 보고서를 찾아 요약해요",
-   "desc": "Find and synthesize research papers, whitepapers, PDFs, technical reports, and academic sources with Firecrawl Research, using semantic paper search, related-paper expansion, and in-body verification over Firecrawl's paper index — largely b",
+   "id": "cloudai-x/threejs-skills/threejs-interaction",
+   "name": "threejs-interaction",
+   "source": "cloudai-x/threejs-skills",
+   "skillId": "threejs-interaction",
+   "installs": 35006,
+   "ko": "three.js 3D 화면에서 클릭, 드래그, 카메라 조작을 구현해요",
+   "desc": "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera contro",
    "topics": [
-    "글쓰기"
+    "3D",
+    "웹"
    ],
    "tools": [],
    "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Finds and summarizes papers and technical reports",
-   "stars": 247,
+   "en": "Clicking, dragging and camera controls in a three.js scene",
+   "stars": 5232,
    "risk": {
-    "level": "medium",
-    "flags": [
-     "api-key"
-    ]
+    "level": "low",
+    "flags": []
    },
    "via": "skills.sh",
    "firstSeen": "2026-12-02T14:35:28+09:00"
@@ -2272,7 +2248,7 @@
    "name": "argent-react-native-profiler",
    "source": "software-mansion/argent",
    "skillId": "argent-react-native-profiler",
-   "installs": 34403,
+   "installs": 34675,
    "ko": "React Native 앱의 느린 부분을 찾아요 (여기서 Hermes는 JS 엔진)",
    "desc": "Profile a React Native Hermes app for JS re-renders and CPU hotspots via Argent profiler tools. Use when measuring before/after performance, diagnosing re-renders, or finding CPU hotspots.",
    "topics": [
@@ -2285,10 +2261,36 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Finds slow parts of a React Native app (Hermes here is the JS engine)",
-   "stars": 3300,
+   "stars": 3369,
    "risk": {
     "level": "low",
     "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "firecrawl/firecrawl-workflows/firecrawl-research-papers",
+   "name": "firecrawl-research-papers",
+   "source": "firecrawl/firecrawl-workflows",
+   "skillId": "firecrawl-research-papers",
+   "installs": 34641,
+   "ko": "논문과 기술 보고서를 찾아 요약해요",
+   "desc": "Find and synthesize research papers, whitepapers, PDFs, technical reports, and academic sources with Firecrawl Research, using semantic paper search, related-paper expansion, and in-body verification over Firecrawl's paper index — largely b",
+   "topics": [
+    "글쓰기"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Finds and summarizes papers and technical reports",
+   "stars": 253,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
    },
    "via": "skills.sh",
    "firstSeen": "2026-12-02T14:35:28+09:00"
@@ -2298,7 +2300,7 @@
    "name": "firecrawl-knowledge-base",
    "source": "firecrawl/firecrawl-workflows",
    "skillId": "firecrawl-knowledge-base",
-   "installs": 33347,
+   "installs": 33454,
    "ko": "웹 내용을 모아 나만의 지식 베이스를 만들어요",
    "desc": "Build a knowledge base from web content with Firecrawl. Use for local reference docs, RAG-ready chunks, fine-tuning datasets, documentation mirrors, topic corpora, or LLM-ready markdown organized from web sources.",
    "topics": [
@@ -2309,7 +2311,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Collects web content into your own knowledge base",
-   "stars": 247,
+   "stars": 253,
    "risk": {
     "level": "medium",
     "flags": [
@@ -2324,7 +2326,7 @@
    "name": "baoyu-markdown-to-html",
    "source": "jimliu/baoyu-skills",
    "skillId": "baoyu-markdown-to-html",
-   "installs": 33229,
+   "installs": 33368,
    "ko": "마크다운을 예쁜 HTML로 바꿔요",
    "desc": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Us",
    "topics": [
@@ -2336,7 +2338,82 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Turns Markdown into nicely styled HTML",
-   "stars": 28259,
+   "stars": 28417,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "cloudai-x/threejs-skills/threejs-loaders",
+   "name": "threejs-loaders",
+   "source": "cloudai-x/threejs-skills",
+   "skillId": "threejs-loaders",
+   "installs": 33131,
+   "ko": "three.js에 3D 모델, 텍스처, 환경 이미지를 불러와요",
+   "desc": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing ",
+   "topics": [
+    "3D",
+    "웹"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Loads 3D models, textures and environment images into three.js",
+   "stars": 5232,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-feel",
+   "name": "game-feel",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "game-feel",
+   "installs": 32085,
+   "ko": "화면 흔들림, 히트스톱, 찌그러짐, 넉백으로 타격감을 살려요",
+   "desc": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for",
+   "topics": [
+    "게임",
+    "이펙트"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Adds game feel: screen shake, hit-stop, squash and stretch, knockback",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux",
+   "name": "game-ui-ux",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "game-ui-ux",
+   "installs": 31973,
+   "ko": "게임 HUD와 메뉴를 화면 크기와 게임패드에 맞게 설계해요",
+   "desc": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that brea",
+   "topics": [
+    "게임",
+    "디자인"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Designs game HUDs and menus for any screen size and gamepads",
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2349,7 +2426,7 @@
    "name": "baoyu-url-to-markdown",
    "source": "jimliu/baoyu-skills",
    "skillId": "baoyu-url-to-markdown",
-   "installs": 31267,
+   "installs": 31407,
    "ko": "웹페이지·유튜브 자막을 마크다운으로 가져와요. 통째로 읽는 것보다 토큰이 적게 들어요",
    "desc": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via inter",
    "topics": [
@@ -2362,82 +2439,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Pulls web pages and YouTube transcripts in as Markdown, using fewer tokens than the full page",
-   "stars": 28259,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "cloudai-x/threejs-skills/threejs-geometry",
-   "name": "threejs-geometry",
-   "source": "cloudai-x/threejs-skills",
-   "skillId": "threejs-geometry",
-   "installs": 30322,
-   "ko": "three.js로 3D 도형, 3D 글자, 파티클(점 구름)을 만들어요",
-   "desc": "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data",
-   "topics": [
-    "3D",
-    "이펙트",
-    "웹"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "3D shapes, 3D text and particles (point clouds) with three.js",
-   "stars": 4930,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "cloudai-x/threejs-skills/threejs-interaction",
-   "name": "threejs-interaction",
-   "source": "cloudai-x/threejs-skills",
-   "skillId": "threejs-interaction",
-   "installs": 29522,
-   "ko": "three.js 3D 화면에서 클릭, 드래그, 카메라 조작을 구현해요",
-   "desc": "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera contro",
-   "topics": [
-    "3D",
-    "웹"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Clicking, dragging and camera controls in a three.js scene",
-   "stars": 4930,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "jimliu/baoyu-skills/baoyu-format-markdown",
-   "name": "baoyu-format-markdown",
-   "source": "jimliu/baoyu-skills",
-   "skillId": "baoyu-format-markdown",
-   "installs": 29061,
-   "ko": "그냥 텍스트를 제목·목록이 있는 깔끔한 마크다운으로 정리해요",
-   "desc": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename",
-   "topics": [
-    "문서"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Tidies plain text into clean Markdown with headings and lists",
-   "stars": 28259,
+   "stars": 28417,
    "risk": {
     "level": "low",
     "flags": []
@@ -2450,8 +2452,8 @@
    "name": "text-to-speech",
    "source": "elevenlabs/skills",
    "skillId": "text-to-speech",
-   "installs": 28030,
-   "stars": 613,
+   "installs": 29855,
+   "stars": 623,
    "ko": "글을 자연스러운 목소리 음성으로 바꿔요 (ElevenLabs 유료 키 필요)",
    "en": "Turns text into natural-sounding speech (needs an ElevenLabs key)",
    "desc": "Convert text to speech using ElevenLabs voice AI. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.",
@@ -2473,23 +2475,22 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-feel",
-   "name": "game-feel",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "game-feel",
-   "installs": 27973,
-   "ko": "화면 흔들림, 히트스톱, 찌그러짐, 넉백으로 타격감을 살려요",
-   "desc": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for",
+   "id": "jimliu/baoyu-skills/baoyu-format-markdown",
+   "name": "baoyu-format-markdown",
+   "source": "jimliu/baoyu-skills",
+   "skillId": "baoyu-format-markdown",
+   "installs": 29202,
+   "ko": "그냥 텍스트를 제목·목록이 있는 깔끔한 마크다운으로 정리해요",
+   "desc": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename",
    "topics": [
-    "게임",
-    "이펙트"
+    "문서"
    ],
    "tools": [],
    "official": false,
-   "scripts": false,
+   "scripts": true,
    "collectedAt": "2026-12-02",
-   "en": "Adds game feel: screen shake, hit-stop, squash and stretch, knockback",
-   "stars": 13702,
+   "en": "Tidies plain text into clean Markdown with headings and lists",
+   "stars": 28417,
    "risk": {
     "level": "low",
     "flags": []
@@ -2498,48 +2499,22 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux",
-   "name": "game-ui-ux",
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/level-design",
+   "name": "level-design",
    "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "game-ui-ux",
-   "installs": 27878,
-   "ko": "게임 HUD와 메뉴를 화면 크기와 게임패드에 맞게 설계해요",
-   "desc": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that brea",
+   "skillId": "level-design",
+   "installs": 26845,
+   "ko": "게임 레벨을 플레이어 움직임에 맞춰 설계하고 막힘 구간을 점검해요",
+   "desc": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind i",
    "topics": [
-    "게임",
-    "디자인"
+    "게임"
    ],
    "tools": [],
    "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Designs game HUDs and menus for any screen size and gamepads",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "cloudai-x/threejs-skills/threejs-loaders",
-   "name": "threejs-loaders",
-   "source": "cloudai-x/threejs-skills",
-   "skillId": "threejs-loaders",
-   "installs": 27683,
-   "ko": "three.js에 3D 모델, 텍스처, 환경 이미지를 불러와요",
-   "desc": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing ",
-   "topics": [
-    "3D",
-    "웹"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Loads 3D models, textures and environment images into three.js",
-   "stars": 4930,
+   "en": "Designs game levels around how the player moves and checks for dead ends",
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2552,7 +2527,7 @@
    "name": "higgsfield-game-generation",
    "source": "higgsfield-ai/skills",
    "skillId": "higgsfield-game-generation",
-   "installs": 26584,
+   "installs": 26585,
    "ko": "브라우저 게임을 만들고 스프라이트, 3D 에셋, 음악, 효과음까지 생성해요",
    "desc": "Build and iterate playable browser games, or create game-specific sprites,\ntextures, animated 3D assets, music, SFX, and voice with Higgsfield CLI.\nUse when:…",
    "topics": [
@@ -2565,7 +2540,181 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Builds browser games and generates sprites, 3D assets, music and sound effects",
-   "stars": 2157,
+   "stars": 2189,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/audio-design",
+   "name": "audio-design",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "audio-design",
+   "installs": 26268,
+   "ko": "게임 효과음과 배경음악의 볼륨, 섞기, 변주를 설계해요",
+   "desc": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to ",
+   "topics": [
+    "게임",
+    "이펙트"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Sets up game sound effects and music: volume, mixing, variation",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/create-game-assets",
+   "name": "create-game-assets",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "create-game-assets",
+   "installs": 26077,
+   "ko": "스프라이트, 픽셀 아트, 타일셋, 아이콘을 일관된 스타일로 만들어요",
+   "desc": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking St",
+   "topics": [
+    "게임",
+    "이미지"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Makes sprites, pixel art, tilesets and icons in one consistent style",
+   "stars": 15229,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "runs-scripts"
+    ]
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/performance-optimization",
+   "name": "performance-optimization",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "performance-optimization",
+   "installs": 25960,
+   "ko": "게임 프레임이 떨어지는 원인을 측정해서 고쳐요 (Godot, Unity, Unreal)",
+   "desc": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or pro",
+   "topics": [
+    "게임",
+    "디버깅"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Measures and fixes frame-rate drops (Godot, Unity, Unreal)",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/camera-systems",
+   "name": "camera-systems",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "camera-systems",
+   "installs": 25808,
+   "ko": "2D 추적, 3인칭, 1인칭 게임 카메라를 만들어요",
+   "desc": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows pa",
+   "topics": [
+    "게임",
+    "3D"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Builds 2D follow, third-person and first-person game cameras",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ai",
+   "name": "game-ai",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "game-ai",
+   "installs": 25625,
+   "ko": "적과 NPC의 순찰·추격·길찾기 AI를 설계해요",
+   "desc": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through w",
+   "topics": [
+    "게임"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Designs enemy and NPC AI: patrol, chase, pathfinding",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/save-systems",
+   "name": "save-systems",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "save-systems",
+   "installs": 25548,
+   "ko": "게임 저장·불러오기와 자동 저장을 만들어요",
+   "desc": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not f",
+   "topics": [
+    "게임"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Builds save, load and autosave for games",
+   "stars": 15229,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "firstSeen": "2026-12-02T14:35:28+09:00"
+  },
+  {
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/input-systems",
+   "name": "input-systems",
+   "source": "gamedev-skills/awesome-gamedev-agent-skills",
+   "skillId": "input-systems",
+   "installs": 24920,
+   "ko": "키보드·패드 입력과 키 설정 변경 기능을 만들어요",
+   "desc": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped ",
+   "topics": [
+    "게임"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "collectedAt": "2026-12-02",
+   "en": "Builds keyboard and gamepad controls with key rebinding",
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2578,8 +2727,8 @@
    "name": "baoyu-youtube-transcript",
    "source": "jimliu/baoyu-skills",
    "skillId": "baoyu-youtube-transcript",
-   "installs": 23993,
-   "stars": 28259,
+   "installs": 24436,
+   "stars": 28417,
    "ko": "유튜브 주소만 주면 자막을 가져와요. 번역과 챕터 정리도 돼요",
    "en": "Pulls YouTube subtitles from a link, with translation and chapters",
    "desc": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube tr",
@@ -2601,162 +2750,13 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/level-design",
-   "name": "level-design",
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-physics",
+   "name": "godot-physics",
    "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "level-design",
-   "installs": 23421,
-   "ko": "게임 레벨을 플레이어 움직임에 맞춰 설계하고 막힘 구간을 점검해요",
-   "desc": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind i",
-   "topics": [
-    "게임"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Designs game levels around how the player moves and checks for dead ends",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/audio-design",
-   "name": "audio-design",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "audio-design",
-   "installs": 22654,
-   "ko": "게임 효과음과 배경음악의 볼륨, 섞기, 변주를 설계해요",
-   "desc": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to ",
-   "topics": [
-    "게임",
-    "이펙트"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Sets up game sound effects and music: volume, mixing, variation",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/performance-optimization",
-   "name": "performance-optimization",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "performance-optimization",
-   "installs": 22612,
-   "ko": "게임 프레임이 떨어지는 원인을 측정해서 고쳐요 (Godot, Unity, Unreal)",
-   "desc": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or pro",
-   "topics": [
-    "게임",
-    "디버깅"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Measures and fixes frame-rate drops (Godot, Unity, Unreal)",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/create-game-assets",
-   "name": "create-game-assets",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "create-game-assets",
-   "installs": 22592,
-   "ko": "스프라이트, 픽셀 아트, 타일셋, 아이콘을 일관된 스타일로 만들어요",
-   "desc": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking St",
-   "topics": [
-    "게임",
-    "이미지"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Makes sprites, pixel art, tilesets and icons in one consistent style",
-   "stars": 13702,
-   "risk": {
-    "level": "medium",
-    "flags": [
-     "runs-scripts"
-    ]
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/game-ai",
-   "name": "game-ai",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "game-ai",
-   "installs": 22358,
-   "ko": "적과 NPC의 순찰·추격·길찾기 AI를 설계해요",
-   "desc": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through w",
-   "topics": [
-    "게임"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Designs enemy and NPC AI: patrol, chase, pathfinding",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/save-systems",
-   "name": "save-systems",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "save-systems",
-   "installs": 22285,
-   "ko": "게임 저장·불러오기와 자동 저장을 만들어요",
-   "desc": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not f",
-   "topics": [
-    "게임"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Builds save, load and autosave for games",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/camera-systems",
-   "name": "camera-systems",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "camera-systems",
-   "installs": 22210,
-   "ko": "2D 추적, 3인칭, 1인칭 게임 카메라를 만들어요",
-   "desc": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows pa",
+   "skillId": "godot-physics",
+   "installs": 22779,
+   "ko": "Godot 4 물리: 충돌, 히트박스, 레이캐스트",
+   "desc": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fir",
    "topics": [
     "게임",
     "3D"
@@ -2765,8 +2765,8 @@
    "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Builds 2D follow, third-person and first-person game cameras",
-   "stars": 13702,
+   "en": "Godot 4 physics: collisions, hitboxes, raycasts",
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2775,22 +2775,23 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/input-systems",
-   "name": "input-systems",
+   "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-3d-essentials",
+   "name": "godot-3d-essentials",
    "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "input-systems",
-   "installs": 21732,
-   "ko": "키보드·패드 입력과 키 설정 변경 기능을 만들어요",
-   "desc": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped ",
+   "skillId": "godot-3d-essentials",
+   "installs": 22681,
+   "ko": "Godot 4 3D 장면 기본: 카메라, 조명, 안개, 재질",
+   "desc": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. Use when a 3D scene renders black or washed out, a mesh is i",
    "topics": [
-    "게임"
+    "게임",
+    "3D"
    ],
    "tools": [],
    "official": false,
    "scripts": false,
    "collectedAt": "2026-12-02",
-   "en": "Builds keyboard and gamepad controls with key rebinding",
-   "stars": 13702,
+   "en": "Godot 4 3D basics: camera, lights, fog, materials",
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2803,8 +2804,8 @@
    "name": "speech-to-text",
    "source": "elevenlabs/skills",
    "skillId": "speech-to-text",
-   "installs": 20122,
-   "stars": 613,
+   "installs": 21416,
+   "stars": 623,
    "ko": "회의 녹음이나 영상 속 말을 글로 받아 적고 자막을 만들어요 (ElevenLabs 키 필요)",
    "en": "Transcribes meetings, audio and video into text and subtitles (needs an ElevenLabs key)",
    "desc": "Transcribe audio to text using ElevenLabs Scribe v3. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content.",
@@ -2826,61 +2827,11 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-physics",
-   "name": "godot-physics",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "godot-physics",
-   "installs": 19791,
-   "ko": "Godot 4 물리: 충돌, 히트박스, 레이캐스트",
-   "desc": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fir",
-   "topics": [
-    "게임",
-    "3D"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Godot 4 physics: collisions, hitboxes, raycasts",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
-   "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-3d-essentials",
-   "name": "godot-3d-essentials",
-   "source": "gamedev-skills/awesome-gamedev-agent-skills",
-   "skillId": "godot-3d-essentials",
-   "installs": 19699,
-   "ko": "Godot 4 3D 장면 기본: 카메라, 조명, 안개, 재질",
-   "desc": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. Use when a 3D scene renders black or washed out, a mesh is i",
-   "topics": [
-    "게임",
-    "3D"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": false,
-   "collectedAt": "2026-12-02",
-   "en": "Godot 4 3D basics: camera, lights, fog, materials",
-   "stars": 13702,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "gamedev-skills/awesome-gamedev-agent-skills/unity-physics",
    "name": "unity-physics",
    "source": "gamedev-skills/awesome-gamedev-agent-skills",
    "skillId": "unity-physics",
-   "installs": 17995,
+   "installs": 20683,
    "ko": "Unity 물리: 리지드바디, 충돌, 레이캐스트",
    "desc": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. Use when an object falls through the floor, OnTriggerEnter never fires, or a ground ray hits the player. Not ",
    "topics": [
@@ -2892,7 +2843,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Unity physics: rigidbodies, collisions, raycasts",
-   "stars": 13702,
+   "stars": 15229,
    "risk": {
     "level": "low",
     "flags": []
@@ -2905,8 +2856,8 @@
    "name": "claude-md-improver",
    "source": "anthropics/claude-plugins-official",
    "skillId": "claude-md-improver",
-   "installs": 16828,
-   "stars": 49336,
+   "installs": 17582,
+   "stars": 49851,
    "ko": "CLAUDE.md(에이전트 설명서)를 점검하고 더 좋게 고쳐요",
    "en": "Audits and improves your CLAUDE.md files",
    "desc": "Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted ",
@@ -2928,35 +2879,11 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "earthtojake/text-to-cad/cad",
-   "name": "cad",
-   "source": "earthtojake/text-to-cad",
-   "skillId": "cad",
-   "installs": 16273,
-   "ko": "말로 설명하면 3D CAD 부품과 조립품을 설계해요",
-   "desc": "Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the text-to-cad viewer. Use for any request to model, change, measure, inspect, animate, export or conver",
-   "topics": [
-    "3D"
-   ],
-   "tools": [],
-   "official": false,
-   "scripts": true,
-   "collectedAt": "2026-12-02",
-   "en": "Describe a part and it designs 3D CAD parts and assemblies",
-   "stars": 28238,
-   "risk": {
-    "level": "low",
-    "flags": []
-   },
-   "via": "skills.sh",
-   "firstSeen": "2026-12-02T14:35:28+09:00"
-  },
-  {
    "id": "blader/humanizer/humanizer",
    "name": "humanizer",
    "source": "blader/humanizer",
    "skillId": "humanizer",
-   "installs": 15893,
+   "installs": 16820,
    "ko": "AI가 쓴 티 나는 문장을 사람이 쓴 것처럼 자연스럽게 고쳐요",
    "desc": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims",
    "topics": [
@@ -2967,7 +2894,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Rewrites AI-sounding text so it reads like a person wrote it",
-   "stars": 77793,
+   "stars": 80555,
    "risk": {
     "level": "low",
     "flags": []
@@ -2976,36 +2903,36 @@
    "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
-   "id": "rohitg00/agentmemory/remember",
-   "name": "remember",
-   "source": "rohitg00/agentmemory",
-   "skillId": "remember",
-   "installs": 15450,
-   "stars": 30797,
-   "ko": "중요한 결정이나 배운 점을 저장해 두고 다음 대화에서도 꺼내 써요",
-   "en": "Saves decisions and lessons to long-term memory so later sessions can use them",
-   "desc": "Save an insight, decision, or learning to agentmemory's long-term storage with searchable concept tags. Use when the user says \"remember this\", \"save this\", \"note that\", \"don't forget\", or wants to preserve knowledge for future sessions.",
+   "id": "earthtojake/text-to-cad/cad",
+   "name": "cad",
+   "source": "earthtojake/text-to-cad",
+   "skillId": "cad",
+   "installs": 16557,
+   "ko": "말로 설명하면 3D CAD 부품과 조립품을 설계해요",
+   "desc": "Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the text-to-cad viewer. Use for any request to model, change, measure, inspect, animate, export or conver",
    "topics": [
-    "기억"
+    "3D"
    ],
    "tools": [],
    "official": false,
-   "scripts": false,
+   "scripts": true,
+   "collectedAt": "2026-12-02",
+   "en": "Describe a part and it designs 3D CAD parts and assemblies",
+   "stars": 28732,
    "risk": {
     "level": "low",
     "flags": []
    },
    "via": "skills.sh",
-   "collectedAt": "2026-12-02",
-   "firstSeen": "2026-12-02T21:35:00+09:00"
+   "firstSeen": "2026-12-02T14:35:28+09:00"
   },
   {
    "id": "nomadamas/k-skill/hwp",
    "name": "hwp",
    "source": "nomadamas/k-skill",
    "skillId": "hwp",
-   "installs": 15351,
-   "stars": 8636,
+   "installs": 16088,
+   "stars": 8694,
    "ko": "한글(HWP·HWPX) 문서를 마크다운·JSON으로 읽고, 마크다운을 한글 문서로도 바꿔요",
    "en": "Reads Korean HWP/HWPX documents into Markdown or JSON, and turns Markdown back into HWPX",
    "desc": "Use kordoc for agent-native HWP/HWPX document parsing, JSON extraction, diffing, form-field extraction, and Markdown→HWPX reverse conversion (read/convert only — for binary editing use rhwp-edit).",
@@ -3025,12 +2952,63 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
+   "id": "rohitg00/agentmemory/remember",
+   "name": "remember",
+   "source": "rohitg00/agentmemory",
+   "skillId": "remember",
+   "installs": 15618,
+   "stars": 30923,
+   "ko": "중요한 결정이나 배운 점을 저장해 두고 다음 대화에서도 꺼내 써요",
+   "en": "Saves decisions and lessons to long-term memory so later sessions can use them",
+   "desc": "Save an insight, decision, or learning to agentmemory's long-term storage with searchable concept tags. Use when the user says \"remember this\", \"save this\", \"note that\", \"don't forget\", or wants to preserve knowledge for future sessions.",
+   "topics": [
+    "기억"
+   ],
+   "tools": [],
+   "official": false,
+   "scripts": false,
+   "risk": {
+    "level": "low",
+    "flags": []
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
+  },
+  {
+   "id": "firecrawl/anydoc/convert-documents-to-markdown",
+   "name": "convert-documents-to-markdown",
+   "source": "firecrawl/anydoc",
+   "skillId": "convert-documents-to-markdown",
+   "installs": 15189,
+   "stars": 23973,
+   "ko": "워드·PPT·엑셀·EPUB·PDF 파일을 마크다운으로 바꿔요",
+   "en": "Converts Word, PowerPoint, Excel, EPUB and PDF files to Markdown",
+   "desc": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, pr",
+   "topics": [
+    "변환",
+    "문서"
+   ],
+   "tools": [],
+   "official": true,
+   "scripts": true,
+   "risk": {
+    "level": "medium",
+    "flags": [
+     "api-key"
+    ]
+   },
+   "via": "skills.sh",
+   "collectedAt": "2026-12-02",
+   "firstSeen": "2026-12-02T21:35:00+09:00"
+  },
+  {
    "id": "tw93/waza/read",
    "name": "read",
    "source": "tw93/waza",
    "skillId": "read",
-   "installs": 14845,
-   "stars": 7677,
+   "installs": 14959,
+   "stars": 7733,
    "ko": "웹페이지나 PDF 주소를 주면 깔끔한 마크다운으로 가져오거나 요약해요",
    "en": "Fetches a web page or PDF and returns clean Markdown or a summary",
    "desc": "Fetches URLs and PDFs, then summarizes or returns clean Markdown; can also search the web through DeepSeek when built-in search is thin. Use when asked to read, fetch, quote, cite, convert, or save a URL or PDF. Not for local text files alr",
@@ -3054,38 +3032,11 @@
    "firstSeen": "2026-12-02T21:35:00+09:00"
   },
   {
-   "id": "firecrawl/anydoc/convert-documents-to-markdown",
-   "name": "convert-documents-to-markdown",
-   "source": "firecrawl/anydoc",
-   "skillId": "convert-documents-to-markdown",
-   "installs": 14824,
-   "stars": 23884,
-   "ko": "워드·PPT·엑셀·EPUB·PDF 파일을 마크다운으로 바꿔요",
-   "en": "Converts Word, PowerPoint, Excel, EPUB and PDF files to Markdown",
-   "desc": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, pr",
-   "topics": [
-    "변환",
-    "문서"
-   ],
-   "tools": [],
-   "official": true,
-   "scripts": true,
-   "risk": {
-    "level": "medium",
-    "flags": [
-     "api-key"
-    ]
-   },
-   "via": "skills.sh",
-   "collectedAt": "2026-12-02",
-   "firstSeen": "2026-12-02T21:35:00+09:00"
-  },
-  {
    "id": "dontbesilent2025/dbskill/dbs-install-skill",
    "name": "dbs-install-skill",
    "source": "dontbesilent2025/dbskill",
    "skillId": "dbs-install-skill",
-   "installs": 11671,
+   "installs": 12187,
    "ko": "스킬 하나를 Claude Code, Codex, Hermes Agent 등 여러 에이전트에 한 번에 설치해요",
    "desc": "将单个 Skill 或 Skill 集合安装到通用 Agents、Claude Code、Codex、WorkBuddy、Grok、Hermes Agent、Kiro、Qwen Code、Cline、Antigravity 等 Agent。用户要求跨 Agent 安装、同步、查看、去重或卸载 Skill 时使用。",
    "topics": [
@@ -3102,7 +3053,7 @@
    "scripts": true,
    "collectedAt": "2026-12-02",
    "en": "Installs one skill into many agents at once: Claude Code, Codex, Hermes Agent and more",
-   "stars": 11674,
+   "stars": 11741,
    "risk": {
     "level": "low",
     "flags": []
@@ -3115,7 +3066,7 @@
    "name": "hermes-imports",
    "source": "affaan-m/ecc",
    "skillId": "hermes-imports",
-   "installs": 10019,
+   "installs": 10481,
    "ko": "Hermes 에이전트에서 쓰던 작업 흐름을 공유 가능한 스킬로 바꿔요",
    "desc": "Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow for public ECC reuse without leaking private workspace state, credentials, or local-only paths.",
    "topics": [
@@ -3127,7 +3078,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Turns workflows from a Hermes agent into shareable skills",
-   "stars": 317855,
+   "stars": 322695,
    "risk": {
     "level": "low",
     "flags": []
@@ -3156,7 +3107,7 @@
    "scripts": false,
    "collectedAt": "2026-12-02",
    "en": "Links skills into many agents automatically: Codex, Hermes Agent, Qwen Code and more",
-   "stars": 11674,
+   "stars": 11741,
    "risk": {
     "level": "low",
     "flags": []
@@ -3169,7 +3120,7 @@
    "name": "belt",
    "source": "belt-sh/cli",
    "skillId": "belt",
-   "installs": 7466,
+   "installs": 7626,
    "ko": "클라우드에서 이미지·영상 생성 같은 도구를 불러 쓰는 CLI",
    "desc": "belt is the inference.sh CLI: cloud tools beyond the local repo. Use it to generate or edit images (FLUX, Nano Banana / Gemini Image, GPT Image, Seedream), video (Veo, Kling, Seedance, Wan, Pika), speech, music and transcription (ElevenLabs",
    "topics": [
